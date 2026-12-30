@@ -2,128 +2,107 @@ import { faBars } from '@fortawesome/free-solid-svg-icons/faBars';
 import { faClose } from '@fortawesome/free-solid-svg-icons/faClose';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import classNames from 'classnames';
-import type React from 'react';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+
 import { LanguageSwitcher } from '../../components/LanguageSwitcher';
 import { Logo } from '../../components/Logo';
 import { ThemeSwitcher } from '../../components/ThemeSwitcher';
-import { getNavigationData } from '../../data/navigation';
+import { SECTION } from '../../enums';
 
-import { scrollTo } from '../../utils';
-import './index.scss';
+const LINKS = [
+    { section: SECTION.TIMELINE, labelKey: 'navigation.timeline' },
+    { section: SECTION.SKILLS, labelKey: 'navigation.skills' },
+    { section: SECTION.PORTFOLIO, labelKey: 'navigation.portfolio' },
+    { section: SECTION.VIEWS_AND_IDEAS, labelKey: 'navigation.viewsAndIdeas' },
+];
 
-const scrollbarWidth = (() => {
-    const outer = document.createElement('div');
-    outer.style.visibility = 'hidden';
-    outer.style.overflow = 'scroll';
-    document.body.appendChild(outer);
+const ROUND_BUTTON =
+    'flex items-center justify-center rounded-full border-2 border-primary bg-button text-md text-white transition-all hover:text-primary';
 
-    const inner = document.createElement('div');
-    outer.appendChild(inner);
-
-    const width = outer.offsetWidth - inner.offsetWidth;
-
-    if (outer.parentNode) {
-        outer.parentNode.removeChild(outer);
-    }
-
-    return width;
-})();
-
-const setBodyStyles = (overflow = '', paddingRight = '') => {
-    document.body.style.overflow = overflow;
-    document.body.style.paddingRight = paddingRight;
-};
-
-export const Navigation: React.FC = () => {
-    const navRef = useRef<HTMLElement>(null); // Для доступа к элементу nav
-    const [isNavActive, setIsNavActive] = useState(false); // Состояние для адаптивного меню
+export const Navigation = () => {
     const { t } = useTranslation();
-    const navigationData = useMemo(() => getNavigationData(t), [t]);
+    const [isOpen, setIsOpen] = useState(false);
+    const close = () => setIsOpen(false);
 
     useEffect(() => {
-        if (isNavActive) {
-            setBodyStyles('hidden', `${scrollbarWidth}px`);
-        } else {
-            setBodyStyles();
-        }
+        if (!isOpen) return;
 
-        return () => setBodyStyles();
-    }, [isNavActive]);
-
-    useEffect(() => {
-        const handleKeyDown = (e: KeyboardEvent) => {
-            if (e.key === 'Escape' && isNavActive) {
-                setIsNavActive(false);
-            }
+        const handleKeyDown = (event: KeyboardEvent) => {
+            if (event.key === 'Escape') setIsOpen(false);
         };
 
+        // Lock the page scroll and compensate for the disappeared scrollbar
+        const { style } = document.body;
+        style.paddingRight = `${window.innerWidth - document.documentElement.clientWidth}px`;
+        style.overflow = 'hidden';
         document.addEventListener('keydown', handleKeyDown);
 
         return () => {
+            style.paddingRight = '';
+            style.overflow = '';
             document.removeEventListener('keydown', handleKeyDown);
         };
-    }, [isNavActive]);
-
-    const toggleAdaptiveNav = (): void => {
-        setIsNavActive((prev) => !prev);
-    };
-
-    const handleClickScrollTo = (event: React.SyntheticEvent<HTMLAnchorElement>, className: string): void => {
-        event.preventDefault();
-        setIsNavActive(false);
-        scrollTo(className);
-    };
-
-    const getLogo = (secondaryClassName: string) => (
-        <a
-            href="#"
-            aria-label="Logo"
-            className={`logo-link ${secondaryClassName}`}
-            onClick={(e) => handleClickScrollTo(e, 'section-hero')}
-        >
-            <Logo />
-        </a>
-    );
+    }, [isOpen]);
 
     return (
         <>
-            {getLogo('logo-link_position-main')}
+            <a href={`#${SECTION.HERO}`} aria-label="Logo" className="absolute top-10 left-[12px] z-10 md:left-10">
+                <Logo />
+            </a>
 
-            <button role="button" aria-label="Open navigation" className="nav-toggle" onClick={toggleAdaptiveNav}>
+            <button
+                type="button"
+                aria-label={t('a11y.openNavigation')}
+                aria-expanded={isOpen}
+                className={classNames(ROUND_BUTTON, 'fixed top-10 right-10 z-10 size-[50px]')}
+                onClick={() => setIsOpen(true)}
+            >
                 <FontAwesomeIcon icon={faBars} />
             </button>
 
-            <div className={classNames('nav-underlay', { 'nav-underlay_status-active': isNavActive })} />
+            <div
+                className={classNames(
+                    'fixed inset-0 z-10 bg-ink transition-[opacity,visibility]',
+                    isOpen ? 'opacity-70' : 'invisible opacity-0',
+                )}
+            />
 
-            <nav ref={navRef} className={classNames('section-nav', { 'section-nav_status-active': isNavActive })}>
+            <nav
+                inert={!isOpen}
+                className={classNames(
+                    'fixed top-0 right-0 bottom-0 z-15 flex w-100 flex-col bg-surface-1 p-10 transition-all',
+                    { 'translate-x-full': !isOpen },
+                )}
+            >
                 <button
-                    role="button"
-                    aria-label="Close navigation"
-                    className="section-nav__close"
-                    onClick={toggleAdaptiveNav}
+                    type="button"
+                    aria-label={t('a11y.closeNavigation')}
+                    className={classNames(ROUND_BUTTON, 'absolute top-9 right-10 size-[36px]')}
+                    onClick={close}
                 >
                     <FontAwesomeIcon icon={faClose} />
                 </button>
 
-                {getLogo('logo-link_position-aside')}
+                <a href={`#${SECTION.HERO}`} aria-label="Logo" className="mx-auto mb-15 block" onClick={close}>
+                    <Logo />
+                </a>
 
-                <ul className="section-nav__list">
-                    {navigationData.map((item) => (
-                        <li key={item.className} className="section-nav__item">
+                <ul className="mb-20 divide-y divide-primary border-y border-primary">
+                    {LINKS.map(({ section, labelKey }) => (
+                        <li key={section}>
                             <a
-                                href="#"
-                                onClick={(e) => handleClickScrollTo(e, item.className)}
-                                className="section-nav__link"
+                                href={`#${section}`}
+                                onClick={close}
+                                className="block p-4 text-md transition-all hover:bg-surface-0"
                             >
-                                {item.label}
+                                {t(labelKey)}
                             </a>
                         </li>
                     ))}
                 </ul>
 
-                <div className="section-nav__settings">
+                <div className="mt-auto flex justify-between gap-4">
                     <LanguageSwitcher />
                     <ThemeSwitcher />
                 </div>

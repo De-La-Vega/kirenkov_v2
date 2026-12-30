@@ -2,7 +2,7 @@ import type { TFunction } from 'i18next';
 
 import type { TViewsAndIdeasItem } from '../models';
 import { VIEWS_AND_IDEAS } from './ids';
-import { getGallery } from './viewsAndIdeasGallery';
+import { getImage } from './images';
 
 export const getViewsAndIdeasData = (t: TFunction): TViewsAndIdeasItem[] => [
     {
@@ -14,7 +14,7 @@ export const getViewsAndIdeasData = (t: TFunction): TViewsAndIdeasItem[] => [
             t('viewsAndIdeas.tags.productivity'),
             t('viewsAndIdeas.tags.publication'),
         ],
-        image: getGallery(t)[VIEWS_AND_IDEAS.Id1],
+        image: getImage('views-and-ideas/views_and_ideas_id_1', t(`viewsAndIdeas.list.${VIEWS_AND_IDEAS.Id1}.label`)),
     },
     {
         id: VIEWS_AND_IDEAS.Id2,
@@ -25,14 +25,14 @@ export const getViewsAndIdeasData = (t: TFunction): TViewsAndIdeasItem[] => [
             t('viewsAndIdeas.tags.development'),
             t('viewsAndIdeas.tags.publication'),
         ],
-        image: getGallery(t)[VIEWS_AND_IDEAS.Id2],
+        image: getImage('views-and-ideas/views_and_ideas_id_2', t(`viewsAndIdeas.list.${VIEWS_AND_IDEAS.Id2}.label`)),
     },
     {
         id: VIEWS_AND_IDEAS.Id3,
         link: 'https://vitaliy-kirenkov.medium.com/sliding-underline-in-navigation-b95399fc4601',
         label: t(`viewsAndIdeas.list.${VIEWS_AND_IDEAS.Id3}.label`),
         tags: [t('viewsAndIdeas.tags.development'), t('viewsAndIdeas.tags.ui'), t('viewsAndIdeas.tags.article')],
-        image: getGallery(t)[VIEWS_AND_IDEAS.Id3],
+        image: getImage('views-and-ideas/views_and_ideas_id_3', t(`viewsAndIdeas.list.${VIEWS_AND_IDEAS.Id3}.label`)),
     },
     {
         id: VIEWS_AND_IDEAS.Id4,
@@ -43,7 +43,7 @@ export const getViewsAndIdeasData = (t: TFunction): TViewsAndIdeasItem[] => [
             t('viewsAndIdeas.tags.consulting'),
             t('viewsAndIdeas.tags.interview'),
         ],
-        image: getGallery(t)[VIEWS_AND_IDEAS.Id4],
+        image: getImage('views-and-ideas/views_and_ideas_id_4', t(`viewsAndIdeas.list.${VIEWS_AND_IDEAS.Id4}.label`)),
     },
     {
         id: VIEWS_AND_IDEAS.Id5,
@@ -54,7 +54,7 @@ export const getViewsAndIdeasData = (t: TFunction): TViewsAndIdeasItem[] => [
             t('viewsAndIdeas.tags.blogging'),
             t('viewsAndIdeas.tags.interview'),
         ],
-        image: getGallery(t)[VIEWS_AND_IDEAS.Id5],
+        image: getImage('views-and-ideas/views_and_ideas_id_5', t(`viewsAndIdeas.list.${VIEWS_AND_IDEAS.Id5}.label`)),
     },
     {
         id: VIEWS_AND_IDEAS.Id6,
@@ -65,6 +65,6 @@ export const getViewsAndIdeasData = (t: TFunction): TViewsAndIdeasItem[] => [
             t('viewsAndIdeas.tags.consulting'),
             t('viewsAndIdeas.tags.article'),
         ],
-        image: getGallery(t)[VIEWS_AND_IDEAS.Id6],
+        image: getImage('views-and-ideas/views_and_ideas_id_6', t(`viewsAndIdeas.list.${VIEWS_AND_IDEAS.Id6}.label`)),
     },
 ];

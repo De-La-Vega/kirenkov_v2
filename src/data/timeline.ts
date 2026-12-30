@@ -6,10 +6,10 @@ import type { TFunction } from 'i18next';
 import yt_thumbnail from '../assets/timeline-photos/thumbnail-defa.jpeg';
 import { TIMELINE_INFORMATION_TYPE, TIMELINE_ITEM_POSITION } from '../enums';
 import type { TTimelineItem } from '../models';
-import { translateObject } from '../utils';
+import { translateObject } from '../utils/translateObject';
 import { TIMELINE } from './ids';
 
-import { getGallery } from './timelineGallery';
+import { getImage } from './images';
 
 export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
@@ -18,7 +18,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id1}`),
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 0,
-        image: getGallery(t)[TIMELINE.Id1],
+        image: getImage('timeline-photos/timeline_id_1', t(`timeline.list.${TIMELINE.Id1}.heading`)),
     },
     {
         id: TIMELINE.Id2,
@@ -27,7 +27,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         informationType: TIMELINE_INFORMATION_TYPE.EDUCATION,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 0,
-        image: getGallery(t)[TIMELINE.Id2],
+        image: getImage('timeline-photos/timeline_id_2', t(`timeline.list.${TIMELINE.Id2}.heading`)),
     },
     {
         id: TIMELINE.Id3,
@@ -36,7 +36,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         informationType: TIMELINE_INFORMATION_TYPE.EDUCATION,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 0,
-        image: getGallery(t)[TIMELINE.Id3],
+        image: getImage('timeline-photos/timeline_id_3', t(`timeline.list.${TIMELINE.Id3}.heading`)),
     },
     {
         id: TIMELINE.Id4,
@@ -61,7 +61,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 0,
-        image: getGallery(t)[TIMELINE.Id6],
+        image: getImage('timeline-photos/timeline_id_6', t(`timeline.list.${TIMELINE.Id6}.heading`)),
     },
     {
         id: TIMELINE.Id7,
@@ -70,7 +70,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         informationType: TIMELINE_INFORMATION_TYPE.EDUCATION,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 1,
-        image: getGallery(t)[TIMELINE.Id7],
+        image: getImage('timeline-photos/timeline_id_7', t(`timeline.list.${TIMELINE.Id7}.heading`)),
     },
     {
         id: TIMELINE.Id8,
@@ -79,14 +79,14 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         informationType: TIMELINE_INFORMATION_TYPE.HOBBY,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 1,
-        image: getGallery(t)[TIMELINE.Id8],
+        image: getImage('timeline-photos/timeline_id_8', t(`timeline.list.${TIMELINE.Id8}.heading`)),
     },
     {
         id: TIMELINE.Id12,
         dateRange: [1988, 1994],
         content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id12}`),
         position: TIMELINE_ITEM_POSITION.RIGHT,
-        image: getGallery(t)[TIMELINE.Id12],
+        image: getImage('timeline-photos/timeline_id_12', t(`timeline.list.${TIMELINE.Id12}.heading`)),
     },
     {
         id: TIMELINE.Id13,
@@ -94,7 +94,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id13}`),
         informationType: TIMELINE_INFORMATION_TYPE.EDUCATION,
         position: TIMELINE_ITEM_POSITION.RIGHT,
-        image: getGallery(t)[TIMELINE.Id13],
+        image: getImage('timeline-photos/timeline_id_13', t(`timeline.list.${TIMELINE.Id13}.heading`)),
     },
     {
         id: TIMELINE.Id14,
@@ -102,7 +102,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id14}`),
         informationType: TIMELINE_INFORMATION_TYPE.EDUCATION,
         position: TIMELINE_ITEM_POSITION.RIGHT,
-        image: getGallery(t)[TIMELINE.Id14],
+        image: getImage('timeline-photos/timeline_id_14', t(`timeline.list.${TIMELINE.Id14}.heading`)),
     },
     {
         id: TIMELINE.Id15,
@@ -110,7 +110,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id15}`),
         informationType: TIMELINE_INFORMATION_TYPE.EDUCATION,
         position: TIMELINE_ITEM_POSITION.RIGHT,
-        image: getGallery(t)['timeline-id-15'],
+        image: getImage('timeline-photos/timeline_id_15', t(`timeline.list.${TIMELINE.Id15}.heading`)),
     },
     {
         id: TIMELINE.Id16,
@@ -131,7 +131,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id18}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
-        image: getGallery(t)[TIMELINE.Id18],
+        image: getImage('timeline-photos/timeline_id_18', t(`timeline.list.${TIMELINE.Id18}.heading`)),
     },
 
     {
@@ -162,7 +162,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id22}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
-        image: getGallery(t)[TIMELINE.Id22],
+        image: getImage('timeline-photos/timeline_id_22', t(`timeline.list.${TIMELINE.Id22}.heading`)),
     },
     {
         id: TIMELINE.Id23,
@@ -177,7 +177,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id24}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
-        image: getGallery(t)[TIMELINE.Id24],
+        image: getImage('timeline-photos/timeline_id_24', t(`timeline.list.${TIMELINE.Id24}.heading`)),
     },
     {
         id: TIMELINE.Id25,
@@ -192,7 +192,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id26}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
-        image: getGallery(t)[TIMELINE.Id26],
+        image: getImage('timeline-photos/timeline_id_26', t(`timeline.list.${TIMELINE.Id26}.heading`)),
     },
     {
         id: TIMELINE.Id27,
@@ -207,7 +207,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id28}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
-        image: getGallery(t)[TIMELINE.Id28],
+        image: getImage('timeline-photos/timeline_id_28', t(`timeline.list.${TIMELINE.Id28}.heading`)),
     },
     {
         id: TIMELINE.Id29,
@@ -222,7 +222,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id30}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
-        image: getGallery(t)[TIMELINE.Id30],
+        image: getImage('timeline-photos/timeline_id_30', t(`timeline.list.${TIMELINE.Id30}.heading`)),
     },
     {
         id: TIMELINE.Id31,
@@ -268,7 +268,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         informationType: TIMELINE_INFORMATION_TYPE.HOBBY,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 1,
-        image: getGallery(t)[TIMELINE.Id9],
+        image: getImage('timeline-photos/timeline_id_9', t(`timeline.list.${TIMELINE.Id9}.heading`)),
     },
     {
         id: TIMELINE.Id10,
@@ -277,7 +277,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         informationType: TIMELINE_INFORMATION_TYPE.HOBBY,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 1,
-        image: getGallery(t)[TIMELINE.Id10],
+        image: getImage('timeline-photos/timeline_id_10', t(`timeline.list.${TIMELINE.Id10}.heading`)),
     },
     {
         id: TIMELINE.Id11,
@@ -294,7 +294,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         informationType: TIMELINE_INFORMATION_TYPE.HOBBY,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 1,
-        image: getGallery(t)[TIMELINE.Id36],
+        image: getImage('timeline-photos/timeline_id_36', t(`timeline.list.${TIMELINE.Id36}.heading`)),
     },
     {
         id: TIMELINE.Id37,
@@ -303,7 +303,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         informationType: TIMELINE_INFORMATION_TYPE.HOBBY,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 1,
-        image: getGallery(t)[TIMELINE.Id37],
+        image: getImage('timeline-photos/timeline_id_37', t(`timeline.list.${TIMELINE.Id37}.heading`)),
     },
     {
         id: TIMELINE.Id38,

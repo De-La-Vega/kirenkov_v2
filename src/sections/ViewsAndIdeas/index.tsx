@@ -1,45 +1,37 @@
-import type React from 'react';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
+
 import { Badges } from '../../components/Badges';
-import { Heading } from '../../components/Heading';
-import Image from '../../components/Image';
+import { Image } from '../../components/Image';
+import { Section } from '../../components/Section';
 import { getViewsAndIdeasData } from '../../data/viewsAndIdeas';
-import { ID } from '../../enums';
+import { SECTION } from '../../enums';
 
-import './index.scss';
-
-export const ViewsAndIdeas: React.FC = () => {
+export const ViewsAndIdeas = () => {
     const { t } = useTranslation();
-    const viewsAndIdeasData = useMemo(() => getViewsAndIdeasData(t), [t]);
+    const items = useMemo(() => getViewsAndIdeasData(t), [t]);
 
     return (
-        <section className="g-outer section-views-and-ideas" aria-labelledby={ID.VIEWS_AND_IDEAS}>
-            <div className="g-inner">
-                <Heading primaryText={t('navigation.viewsAndIdeas')} id={ID.VIEWS_AND_IDEAS} />
-
-                <ul className="views-and-ideas-list">
-                    {viewsAndIdeasData.map((item) => (
-                        <li key={item.id} className="views-and-ideas-list__item">
-                            <article>
-                                <a
-                                    className="views-and-ideas-list__link"
-                                    href={item.link}
-                                    target="_blank"
-                                    rel="noreferrer"
-                                    aria-label={`${item.label}, ${t('viewsAndIdeas.semanticDescriptions.link')}`}
-                                >
-                                    <Image className="views-and-ideas-list__image" imageObj={item.image} />
-
-                                    <Badges list={item.tags} />
-
-                                    <h2 className="views-and-ideas-list__label">{item.label}</h2>
-                                </a>
-                            </article>
-                        </li>
-                    ))}
-                </ul>
-            </div>
-        </section>
+        <Section id={SECTION.VIEWS_AND_IDEAS} title={t('navigation.viewsAndIdeas')} className="bg-surface-1">
+            <ul className="grid grid-cols-[repeat(2,47.5%)] gap-x-[5%] gap-y-10 lg:grid-cols-[repeat(3,30%)]">
+                {items.map(({ id, link, image, label, tags }) => (
+                    <li key={id}>
+                        <a
+                            href={link}
+                            target="_blank"
+                            rel="noreferrer"
+                            aria-label={`${label}, ${t('viewsAndIdeas.semanticDescriptions.link')}`}
+                            className="block transition-all hover:text-text-secondary"
+                        >
+                            <div className="group mb-2 h-50 overflow-hidden rounded-[4px] bg-surface-2 shadow-[0_0_20px_0_#0000ff10]">
+                                <Image image={image} cover />
+                            </div>
+                            <Badges list={tags} />
+                            <h3 className="mt-4 text-md leading-normal font-semibold">{label}</h3>
+                        </a>
+                    </li>
+                ))}
+            </ul>
+        </Section>
     );
 };

@@ -39,9 +39,10 @@ export enum LANGUAGE {
     RU = 'ru',
 }
 
-export enum ID {
-    TIMELINE = 'TIMELINE',
-    SKILLS = 'SKILLS',
-    PORTFOLIO = 'PORTFOLIO',
-    VIEWS_AND_IDEAS = 'VIEWS_AND_IDEAS',
+export enum SECTION {
+    HERO = 'hero',
+    TIMELINE = 'timeline',
+    SKILLS = 'skills',
+    PORTFOLIO = 'portfolio',
+    VIEWS_AND_IDEAS = 'views-and-ideas',
 }

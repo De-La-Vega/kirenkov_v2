@@ -1,19 +1,20 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
 
-import 'normalize.css';
-import './index.scss';
-import 'photoswipe/dist/photoswipe.css';
-import { Main } from './Main';
+import 'photoswipe/style.css';
+import './index.css';
 import './i18n';
 
 import { ThemeProvider } from './components/ThemeSwitcher/ThemeContext';
+import { Main } from './Main';
 
-const root = ReactDOM.createRoot(document.getElementById('root') as HTMLElement);
-root.render(
-    <React.StrictMode>
+const root = document.getElementById('root');
+if (!root) throw new Error('Root element is missing');
+
+createRoot(root).render(
+    <StrictMode>
         <ThemeProvider>
             <Main />
         </ThemeProvider>
-    </React.StrictMode>,
+    </StrictMode>,
 );

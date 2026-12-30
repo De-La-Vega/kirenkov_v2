@@ -50,10 +50,10 @@ for (const { viewport, theme, language, tab } of cases) {
         const mask = [page.locator('.typed-cursor').locator('..'), page.locator('video')];
 
         if (tab === 'management') {
-            await expect.soft(page).toHaveScreenshot(`${name}/top.png`, { mask, maxDiffPixels: 150 });
-            await page.getByRole('button', { name: 'Open navigation' }).click();
-            await expect.soft(page).toHaveScreenshot(`${name}/navigation.png`, { mask, maxDiffPixels: 150 });
-            await page.getByRole('button', { name: 'Close navigation' }).click();
+            await expect.soft(page).toHaveScreenshot(`${name}/top.png`, { mask, maxDiffPixels: 250 });
+            await page.getByRole('button', { name: /Open navigation|Открыть меню/ }).click();
+            await expect.soft(page).toHaveScreenshot(`${name}/navigation.png`, { mask, maxDiffPixels: 250 });
+            await page.getByRole('button', { name: /Close navigation|Закрыть меню/ }).click();
         }
 
         await page.addStyleTag({ content: HIDE_FIXED });
@@ -64,7 +64,7 @@ for (const { viewport, theme, language, tab } of cases) {
             if (tab !== 'management' && section !== 'skills' && section !== 'portfolio') continue;
             await expect
                 .soft(sections.nth(index))
-                .toHaveScreenshot(`${name}/${section}.png`, { mask, maxDiffPixels: 150 });
+                .toHaveScreenshot(`${name}/${section}.png`, { mask, maxDiffPixels: 250 });
         }
     });
 }

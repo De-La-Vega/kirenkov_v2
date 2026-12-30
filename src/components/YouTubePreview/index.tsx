@@ -1,32 +1,41 @@
 import { faYoutube } from '@fortawesome/free-brands-svg-icons/faYoutube';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import classNames from 'classnames';
-import type React from 'react';
+import { useTranslation } from 'react-i18next';
 
 import type { TVideo } from '../../models';
-
-import './index.scss';
 
 type TProps = {
     video: TVideo;
     className?: string;
 };
 
-export const YouTubePreview: React.FC<TProps> = ({ video, className }) => (
-    <a
-        className={classNames('youtube-preview', className)}
-        href={`https://youtu.be/${video.id}`}
-        target="_blank"
-        rel="noreferrer"
-        aria-label="Video Thumbnail"
-    >
-        <img
-            src={video.thumbnail}
-            width={video.width}
-            height={video.height}
-            alt="Video Thumbnail"
-            className="youtube-preview__thumbnail"
-        />
-        <FontAwesomeIcon icon={faYoutube} className="youtube-preview__play-icon" />
-    </a>
-);
+export const YouTubePreview = ({ video, className }: TProps) => {
+    const { t } = useTranslation();
+
+    return (
+        <a
+            href={`https://youtu.be/${video.id}`}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={t('a11y.playVideo')}
+            className={classNames(
+                'group relative overflow-hidden before:absolute before:inset-0 before:z-1 before:bg-black/38',
+                className,
+            )}
+        >
+            <img
+                src={video.thumbnail}
+                width={video.width}
+                height={video.height}
+                alt=""
+                loading="lazy"
+                className="h-auto max-w-full transition-transform ease-out group-hover:scale-110"
+            />
+            <FontAwesomeIcon
+                icon={faYoutube}
+                className="absolute top-1/2 left-1/2 z-2 -translate-1/2 text-[48px] text-youtube"
+            />
+        </a>
+    );
+};

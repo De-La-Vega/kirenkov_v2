@@ -45,7 +45,7 @@ const TimelineItem = forwardRef<HTMLDivElement, TProps>(({ item, height, offsetT
                 </p>
             </div>
 
-            {image && <GalleryWrapper data={[image]} itemClassName="timeline-item__image" />}
+            {image && <GalleryWrapper images={[image]} itemClassName="timeline-item__image" />}
 
             {video && <YouTubePreview video={video} className="timeline-item__video" />}
         </div>

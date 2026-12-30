@@ -1,24 +1,26 @@
-import type React from 'react';
 import { useTranslation } from 'react-i18next';
 
-import './index.scss';
+const CAREER_START_YEAR = 2007;
 
-export const YearsOfExperience: React.FC = () => {
+export const YearsOfExperience = () => {
     const { t } = useTranslation();
 
     return (
-        <section className="g-outer years-of-experience">
-            <div className="years-of-experience__container">
-                <div className="years-of-experience__num">
-                    <div className="years-of-experience__num-text">
-                        {new Date().getFullYear() - 2007}
-                        <span>+</span>
-                    </div>
-                    <div className="years-of-experience__marquee">{t('yearsOfExperience.aboutMe')}</div>
+        <section className="relative overflow-hidden bg-surface-1 py-25 text-center leading-none font-medium uppercase">
+            <div className="relative mb-20 font-normal">
+                <div className="flex items-center justify-center text-[25rem] leading-[15.625rem] tracking-[-2rem] sm:text-[37.5rem] sm:leading-[28.125rem]">
+                    {new Date().getFullYear() - CAREER_START_YEAR}
+                    <span className="text-[4.375rem] sm:text-[6.25rem]">+</span>
                 </div>
-                <div className="years-of-experience__years">{t('yearsOfExperience.years')}</div>
-                <div className="years-of-experience__experience">{t('yearsOfExperience.experience')}</div>
+                <div
+                    className="absolute top-1/2 animate-marquee text-[12.5rem] leading-[1.15] font-medium whitespace-nowrap opacity-5 sm:text-[18.75rem]"
+                    aria-hidden="true"
+                >
+                    {t('yearsOfExperience.aboutMe')}
+                </div>
             </div>
+            <div className="text-[5rem] sm:text-[8.125rem]">{t('yearsOfExperience.years')}</div>
+            <div className="text-[2.8125rem] sm:text-[4.375rem]">{t('yearsOfExperience.experience')}</div>
         </section>
     );
 };

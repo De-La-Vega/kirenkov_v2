@@ -1,27 +1,23 @@
-import type React from 'react';
-import { useMemo } from 'react';
+import { useTranslation } from 'react-i18next';
 
 import { COLOR_THEME } from '../../enums';
 import { Switcher } from '../Switcher';
 
 import { useTheme } from './ThemeContext';
 
-export const ThemeSwitcher: React.FC = () => {
-    const { toggleTheme, theme } = useTheme();
+export const ThemeSwitcher = () => {
+    const { t } = useTranslation();
+    const { theme, setTheme } = useTheme();
 
-    const handleChange = () => toggleTheme();
-
-    const options = useMemo(
-        () => [
-            { value: COLOR_THEME.DARK, labelKey: 'systemInformation.theme.dark', isActive: theme === COLOR_THEME.DARK },
-            {
-                value: COLOR_THEME.LIGHT,
-                labelKey: 'systemInformation.theme.light',
-                isActive: theme === COLOR_THEME.LIGHT,
-            },
-        ],
-        [theme],
+    return (
+        <Switcher
+            label={t('systemInformation.theme.label')}
+            value={theme}
+            options={[
+                { value: COLOR_THEME.DARK, label: t('systemInformation.theme.dark') },
+                { value: COLOR_THEME.LIGHT, label: t('systemInformation.theme.light') },
+            ]}
+            onChange={setTheme}
+        />
     );
-
-    return <Switcher labelKey="systemInformation.theme.label" options={options} onChange={handleChange} />;
 };

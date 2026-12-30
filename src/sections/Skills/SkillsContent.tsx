@@ -1,60 +1,30 @@
 import classNames from 'classnames';
-import type React from 'react';
-import { Fragment } from 'react';
-import { Trans } from 'react-i18next';
 
 import { GalleryWrapper } from '../../components/GalleryWrapper';
-import { LinkText } from '../../components/LinkText';
-import { SKILLS_TYPE } from '../../enums';
+import { RichText } from '../../components/RichText';
 import type { TSkillsItem } from '../../models';
+import { ACCENT_CLASS } from '../../utils/accent';
 
-import './index.scss';
+export const SkillsContent = ({ item }: { item: TSkillsItem }) => (
+    <div
+        role="tabpanel"
+        aria-label={item.label}
+        className={classNames('border-2 border-accent p-10 max-sm:flex max-sm:flex-col', ACCENT_CLASS[item.type])}
+    >
+        <div className="mb-4 text-md leading-normal font-semibold lg:hidden">{item.label}</div>
 
-type TProps = {
-    item: TSkillsItem;
-};
+        {item.image && (
+            <GalleryWrapper images={[item.image]} itemClassName="float-right mb-5 ml-5 max-sm:self-center" />
+        )}
 
-export const SkillsContent: React.FC<TProps> = ({ item }) => {
-    const { content, image, type, imageGallery } = item;
-
-    return (
-        <div
-            role="tabpanel"
-            className={classNames('skills__content', {
-                'skills__content_type-management': type === SKILLS_TYPE.MANAGEMENT,
-                'skills__content_type-programming': type === SKILLS_TYPE.PROGRAMMING,
-                'skills__content_type-blogging': type === SKILLS_TYPE.BLOGGING,
-                'skills__content_type-consulting': type === SKILLS_TYPE.CONSULTING,
-            })}
-        >
-            <div className="skills__content-label">{item.label}</div>
-
-            {image && <GalleryWrapper data={[image]} itemClassName="skills__content-image" />}
-
-            <div className="skills__content-text">
-                {content.map((contentItem, contentItemIndex) => (
-                    <Fragment key={`${type}-container-${contentItemIndex}`}>
-                        <div className="text-subheading">{contentItem.label}</div>
-
-                        {contentItem.text.map((text, textIndex) => (
-                            <p key={`${type}-text-${textIndex}`}>
-                                <Trans
-                                    i18nKey={text}
-                                    components={{
-                                        youtube: <LinkText href="https://www.youtube.com/@prosto_razrabotka" />,
-                                    }}
-                                />
-                            </p>
-                        ))}
-                    </Fragment>
-                ))}
-            </div>
-
-            {imageGallery && imageGallery.length > 0 ? (
-                <div className="skills__content-gallery">
-                    <GalleryWrapper data={imageGallery} />
-                </div>
-            ) : null}
+        <div className="text-sm leading-normal">
+            <RichText content={item.content} />
         </div>
-    );
-};
+
+        {item.imageGallery && (
+            <div className="mt-5 grid grid-cols-[repeat(2,49%)] justify-items-center gap-x-[2%] gap-y-5 sm:grid-cols-[repeat(3,33%)] sm:gap-x-[0.5%] md:grid-cols-[repeat(4,21.25%)] md:gap-x-[5%] md:gap-y-10">
+                <GalleryWrapper images={item.imageGallery} />
+            </div>
+        )}
+    </div>
+);

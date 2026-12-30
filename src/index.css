@@ -1,0 +1,223 @@
+@import 'tailwindcss';
+
+@custom-variant dark ([data-theme='dark'] &);
+
+@theme {
+    --breakpoint-*: initial;
+    --breakpoint-sm: 36rem;
+    --breakpoint-md: 48rem;
+    --breakpoint-lg: 62rem;
+    --breakpoint-xl: 75rem;
+    --breakpoint-2xl: 87.5rem;
+
+    --font-sans: 'Inter', sans-serif;
+    --font-heading: 'Roboto', sans-serif;
+
+    --text-*: initial;
+    --text-3xs: 0.625rem;
+    --text-2xs: 0.75rem;
+    --text-xs: 0.875rem;
+    --text-sm: 1rem;
+    --text-md: 1.5rem;
+    --text-lg: 1.875rem;
+    --text-xl: 2.5rem;
+    --text-2xl: 5.625rem;
+
+    --color-*: initial;
+    --color-primary: #e8bf96;
+    --color-indigo: #52526c;
+    --color-ink: #1c1d20;
+    --color-button: #333337;
+    --color-gray: #999;
+    --color-white: #fff;
+    --color-black: #000;
+    --color-youtube: #f00;
+
+    --default-transition-duration: 0.2s;
+    --default-transition-timing-function: ease;
+
+    --animate-marquee: marquee 20s linear infinite;
+    --animate-bg-line: bg-line 8s linear infinite;
+    --animate-wiggle: wiggle 1s ease;
+
+    @keyframes marquee {
+        from {
+            transform: translate(100%, -50%);
+        }
+        to {
+            transform: translate(-100%, -50%);
+        }
+    }
+
+    @keyframes bg-line {
+        to {
+            transform: translateY(calc(100vh + 80px));
+        }
+    }
+
+    @keyframes wiggle {
+        20% {
+            transform: rotate(-7deg);
+        }
+        40% {
+            transform: rotate(7deg);
+        }
+        60% {
+            transform: rotate(-3deg);
+        }
+        80% {
+            transform: rotate(3deg);
+        }
+    }
+}
+
+/* Colors that depend on the theme */
+@theme inline {
+    --color-surface-0: var(--surface-0);
+    --color-surface-1: var(--surface-1);
+    --color-surface-2: var(--surface-2);
+    --color-tabs: var(--tabs);
+    --color-line: var(--line);
+    --color-text: var(--text);
+    --color-text-secondary: var(--text-secondary);
+    --color-text-heading: var(--text-heading);
+    --color-badge: var(--badge);
+    --color-accent: var(--accent);
+}
+
+:root {
+    --surface-0: #f9f9f9;
+    --surface-1: #f5f5f5;
+    --surface-2: #fbfaf7;
+    --tabs: #f3f3f3;
+    --line: #efefef;
+    --text: #1c1d20;
+    --text-secondary: #666;
+    --text-heading: #3c3636;
+    --badge: #f0ece9;
+
+    --accent-management: #2b4570;
+    --accent-programming: #43aa8b;
+    --accent-blogging: #d64933;
+    --accent-consulting: #9f87af;
+
+    /* Font Awesome 7 renders fixed-width icons by default */
+    --fa-width: auto;
+}
+
+[data-theme='dark'] {
+    --surface-0: #1c1d20;
+    --surface-1: #212125;
+    --surface-2: #262629;
+    --tabs: #262629;
+    --line: #27272b;
+    --text: #fff;
+    --text-secondary: #999;
+    --text-heading: #f0ece9;
+    --badge: #3c3636;
+
+    --accent-management: #acfcd9;
+    --accent-programming: #0acdff;
+    --accent-blogging: #c32f27;
+    --accent-consulting: #d1bce3;
+}
+
+@layer base {
+    /* The whole layout is sized in rem, so it scales with the viewport here */
+    html {
+        font-size: 14px;
+        line-height: 1.15;
+
+        @media (width >= 75rem) {
+            font-size: 15px;
+        }
+
+        @media (width >= 87.5rem) {
+            font-size: 16px;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            scroll-behavior: smooth;
+        }
+    }
+
+    body {
+        color: var(--text);
+        background-color: var(--surface-0);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    strong {
+        font-weight: 700;
+    }
+
+    button:not(:disabled) {
+        cursor: pointer;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+            /* biome-ignore lint/complexity/noImportantStyles: has to win over the utility classes */
+            animation: none !important;
+        }
+    }
+}
+
+/* Underline that collapses on hover; `--underline` overrides its color */
+@utility link-underline {
+    position: relative;
+    padding-bottom: 2px;
+    transition: 0.2s;
+
+    &::after {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 1px;
+        content: '';
+        background: var(--underline, var(--text));
+        transition: 0.2s;
+    }
+
+    &:hover {
+        color: var(--color-primary);
+
+        &::after {
+            width: 0%;
+            background: var(--color-primary);
+        }
+    }
+}
+
+/* Pill that fills with the primary color from the left on hover. The parent must create a stacking context. */
+@utility hover-fill {
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+        position: absolute;
+        inset-inline-end: 0;
+        top: 0;
+        z-index: -1;
+        width: 0;
+        height: 100%;
+        content: '';
+        background: var(--color-primary);
+        border-radius: 100px;
+        transition: 0.2s;
+    }
+
+    &:hover {
+        color: var(--color-ink);
+
+        &::before {
+            inset-inline: 0% auto;
+            width: 100%;
+        }
+    }
+}

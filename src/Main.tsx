@@ -1,4 +1,3 @@
-import type React from 'react';
 import { BgLines } from './components/BgLines';
 import { Overlay } from './components/Overlay';
 import { ScrollTop } from './components/ScrollTop';
@@ -11,7 +10,7 @@ import { Timeline } from './sections/Timeline';
 import { ViewsAndIdeas } from './sections/ViewsAndIdeas';
 import { YearsOfExperience } from './sections/YearsOfExperience';
 
-export const Main: React.FC = () => (
+export const Main = () => (
     <>
         <Overlay />
         <BgLines />

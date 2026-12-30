@@ -19,7 +19,7 @@ export type TTimelineItem = {
     };
     position: TIMELINE_ITEM_POSITION;
     level?: 0 | 1 | 2;
-    image?: TImageModel;
+    image?: TImage;
     video?: TVideo;
     informationType?: TIMELINE_INFORMATION_TYPE;
     icon?: IconDefinition;
@@ -42,7 +42,7 @@ type TItemCommon = {
     id: string;
     type: SKILLS_TYPE;
     label: string;
-    image?: TImageModel;
+    image?: TImage;
     icon: IconDefinition;
 };
 
@@ -53,7 +53,7 @@ export type TContentItem = {
 
 export type TSkillsItem = {
     content: TContentItem[];
-    imageGallery?: TImageModel[];
+    imageGallery?: TImage[];
 } & TItemCommon;
 
 export type TPortfolioItem = {
@@ -63,38 +63,26 @@ export type TPortfolioItem = {
     video?: TVideo;
 } & TItemCommon;
 
-export type TNavigationItem = {
-    label: string;
-    className: string;
-};
-
 export type TViewsAndIdeasItem = {
     id: string;
     link: string;
-    image: TImageModel;
+    image: TImage;
     label: string;
     tags: string[];
 };
 
-type TImageSizes = {
+type TImageFile = {
+    src: string;
     width: number;
     height: number;
 };
 
-type TImageSources = {
-    webp: string;
-    jpg: string;
-};
-
-type ImageVersion = {
-    sources: TImageSources;
-} & TImageSizes;
-
-export type TImageModel = {
-    id: string; // Уникальный идентификатор изображения
-    alt: string; // Название или описание изображения
-    preview: ImageVersion; // Превью версия для обычных экранов
-    previewRetina: ImageVersion; // Превью версия для Retina экранов
-    original: ImageVersion; // Увеличенная версия для обычных экранов
-    originalRetina: ImageVersion; // Увеличенная версия для Retina экранов
+export type TImage = {
+    id: string;
+    alt: string;
+    preview: TImageFile;
+    previewRetina: TImageFile;
+    /** Full-size version opened in the lightbox */
+    original: TImageFile;
+    originalRetina: TImageFile;
 };

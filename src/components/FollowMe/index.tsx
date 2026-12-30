@@ -4,13 +4,10 @@ import { faLinkedin } from '@fortawesome/free-brands-svg-icons/faLinkedin';
 import { faTwitter } from '@fortawesome/free-brands-svg-icons/faTwitter';
 import { faYoutube } from '@fortawesome/free-brands-svg-icons/faYoutube';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import type React from 'react';
-
+import classNames from 'classnames';
 import { useTranslation } from 'react-i18next';
 
-import './index.scss';
-
-const data = [
+const LINKS = [
     { label: 'LinkedIn', icon: faLinkedin, link: 'https://ru.linkedin.com/in/kirenkov' },
     { label: 'Facebook', icon: faFacebook, link: 'https://www.facebook.com/vitaliy.kirenkov' },
     { label: 'Twitter', icon: faTwitter, link: 'https://twitter.com/VitaliyKirenkov' },
@@ -18,24 +15,24 @@ const data = [
     { label: 'YouTube', icon: faYoutube, link: 'https://www.youtube.com/@prosto_razrabotka' },
 ];
 
-export const FollowMe: React.FC = () => {
+export const FollowMe = ({ listClassName }: { listClassName?: string }) => {
     const { t } = useTranslation();
 
     return (
-        <div className="follow-me">
-            <div className="follow-me__label">{t('systemInformation.subscribe')}</div>
+        <div>
+            <div className="mb-2 text-xs font-medium uppercase">{t('systemInformation.subscribe')}</div>
 
-            <ul className="follow-me__list">
-                {data.map((item) => (
-                    <li key={item.label} className="follow-me__item">
+            <ul className={classNames('flex gap-5', listClassName)}>
+                {LINKS.map(({ label, icon, link }) => (
+                    <li key={label}>
                         <a
-                            href={item.link}
+                            href={link}
                             target="_blank"
-                            className="follow-me__link"
                             rel="noreferrer"
-                            aria-label={item.label}
+                            aria-label={label}
+                            className="block text-md transition-all hover:scale-110 hover:text-primary focus:scale-110 focus:text-primary"
                         >
-                            <FontAwesomeIcon icon={item.icon} />
+                            <FontAwesomeIcon icon={icon} />
                         </a>
                     </li>
                 ))}

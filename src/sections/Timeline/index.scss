@@ -3,9 +3,12 @@
 $local-transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
 
 .section-timeline {
-    @include section-indent;
-
-    overflow: hidden;
+    --primary: var(--color-primary);
+    --color-gray-500: var(--color-gray);
+    --color-bg-level-0: var(--surface-0);
+    --color-bg-tabs: var(--tabs);
+    --color-text-primary: var(--text);
+    --color-black-800: var(--color-ink);
 }
 
 .timeline-years {

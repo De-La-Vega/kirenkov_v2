@@ -1,167 +1,83 @@
-import { faChevronDown } from '@fortawesome/free-solid-svg-icons/faChevronDown';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import classNames from 'classnames';
-import React, { useCallback, useEffect, useMemo } from 'react';
+import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Heading } from '../../components/Heading';
+
+import { Section } from '../../components/Section';
 import { getPortfolioData } from '../../data/portfolio';
-import { ID, LOCAL_STORAGE_KEY, SKILLS_TYPE } from '../../enums';
-import useLocalStorage from '../../useLocalStorage';
+import { LOCAL_STORAGE_KEY, SECTION, SKILLS_TYPE } from '../../enums';
+import { useStoredState } from '../../hooks/useStoredState';
+import { ACCENT_CLASS } from '../../utils/accent';
+
+import { PortfolioColumn } from './PortfolioColumn';
 import { PortfolioContent } from './PortfolioContent';
 import { PortfolioProject } from './PortfolioProject';
-import PortfolioTab from './PortfolioTab';
+import { PortfolioSelect } from './PortfolioSelect';
+import { PortfolioTab } from './PortfolioTab';
 
-import './index.scss';
-
-const PortfolioProjectMemo = React.memo(PortfolioProject);
-const PortfolioContentMemo = React.memo(PortfolioContent);
-const PortfolioTabMemo = React.memo(PortfolioTab);
-
-export const Portfolio: React.FC = () => {
+export const Portfolio = () => {
     const { t } = useTranslation();
-    const portfolioData = useMemo(() => getPortfolioData(t), [t]);
-
-    const [portfolioType, setPortfolioType] = useLocalStorage<SKILLS_TYPE>(
+    const portfolio = useMemo(() => getPortfolioData(t), [t]);
+    const [activeType, setActiveType] = useStoredState(
         LOCAL_STORAGE_KEY.ACTIVE_PORTFOLIO_TYPE,
         SKILLS_TYPE.MANAGEMENT,
+        Object.values(SKILLS_TYPE),
     );
-    const [selectedProjectID, setSelectedProjectID] = useLocalStorage<string | null>(
-        LOCAL_STORAGE_KEY.ACTIVE_PORTFOLIO_PROJECT,
-        null,
-    );
+    const [projectId, setProjectId] = useStoredState<string>(LOCAL_STORAGE_KEY.ACTIVE_PORTFOLIO_PROJECT, '');
 
-    const activeItem = useMemo(
-        () => portfolioData.find((item) => item.type === portfolioType),
-        [portfolioData, portfolioType],
-    );
-    const projects = activeItem?.projects || null;
-    const selectedProject = useMemo(
-        () => projects?.find((project) => project.id === selectedProjectID) || projects?.[0] || null,
-        [projects, selectedProjectID],
-    );
-
-    // Обновление выбранного проекта при инициализации
-    useEffect(() => {
-        if (selectedProject?.id && selectedProjectID !== selectedProject.id) {
-            setSelectedProjectID(selectedProject.id);
-        }
-    }, [selectedProject, selectedProjectID, setSelectedProjectID]);
-
-    const handlePortfolioTypeClick = useCallback(
-        (itemType: SKILLS_TYPE) => {
-            const activeTypeObj = portfolioData.find((item) => item.type === itemType);
-            const projectId = activeTypeObj?.projects?.[0]?.id || null;
-
-            setPortfolioType(itemType);
-            setSelectedProjectID(projectId);
-        },
-        [portfolioData, setPortfolioType, setSelectedProjectID],
-    );
-
-    const handlePortfolioProjectClick = useCallback(
-        (id: string) => {
-            setSelectedProjectID(id);
-        },
-        [setSelectedProjectID],
-    );
+    const activeItem = portfolio.find((item) => item.type === activeType);
+    const projects = activeItem?.projects;
+    const activeProject = projects?.find((project) => project.id === projectId) ?? projects?.[0];
 
     return (
-        <section className="g-outer section-portfolio" aria-labelledby={ID.PORTFOLIO}>
-            <div className="g-inner">
-                <Heading primaryText={t('navigation.portfolio')} id={ID.PORTFOLIO} />
+        <Section id={SECTION.PORTFOLIO} title={t('navigation.portfolio')}>
+            <div className={classNames('flex gap-10 max-lg:gap-5 max-md:flex-col', ACCENT_CLASS[activeType])}>
+                <PortfolioColumn title={t('portfolio.subheading.fieldOfActivity')} className="lg:basis-[24%]">
+                    <PortfolioSelect
+                        label={t('portfolio.subheading.fieldOfActivity')}
+                        value={activeType}
+                        options={portfolio.map(({ type, label }) => ({ value: type, label }))}
+                        onChange={setActiveType}
+                    />
+                    <div className="flex flex-col max-md:hidden" role="tablist">
+                        {portfolio.map(({ type, label, icon }) => (
+                            <PortfolioTab
+                                key={type}
+                                label={label}
+                                icon={icon}
+                                isActive={type === activeType}
+                                onClick={() => setActiveType(type)}
+                            />
+                        ))}
+                    </div>
+                </PortfolioColumn>
 
-                <div
-                    className={classNames('portfolio', {
-                        portfolio_management: portfolioType === SKILLS_TYPE.MANAGEMENT,
-                        portfolio_programming: portfolioType === SKILLS_TYPE.PROGRAMMING,
-                        portfolio_blogging: portfolioType === SKILLS_TYPE.BLOGGING,
-                        portfolio_consulting: portfolioType === SKILLS_TYPE.CONSULTING,
-                    })}
-                >
-                    <div className="portfolio__column portfolio__column_order-1">
-                        <div className="portfolio__column-heading" id="skillsHeading">
-                            {t('portfolio.subheading.fieldOfActivity')}
-                        </div>
-
-                        <div className="custom-select">
-                            <select
-                                aria-labelledby="skillsHeading"
-                                className="custom-select__list"
-                                name="portfolio-skills-list"
-                                value={portfolioType}
-                                onChange={(event) => handlePortfolioTypeClick(event.target.value as SKILLS_TYPE)}
-                            >
-                                {portfolioData.map((portfolioMainTab) => (
-                                    <option key={portfolioMainTab.type} value={portfolioMainTab.type}>
-                                        {portfolioMainTab.label}
-                                    </option>
-                                ))}
-                            </select>
-                            <FontAwesomeIcon icon={faChevronDown} className="custom-select__icon" />
-                        </div>
-
-                        <div className="portfolio-skills-list" role="tablist">
-                            {portfolioData.map((portfolioMainTab) => (
-                                <PortfolioTabMemo
-                                    key={portfolioMainTab.type}
-                                    itemType={portfolioMainTab.type}
-                                    isActive={portfolioType === portfolioMainTab.type}
-                                    onClick={() => handlePortfolioTypeClick(portfolioMainTab.type)}
-                                    label={portfolioMainTab.label}
-                                    icon={portfolioMainTab.icon}
+                {projects && activeProject && (
+                    <PortfolioColumn title={t('portfolio.subheading.projects')} className="md:basis-[24%]">
+                        <PortfolioSelect
+                            label={t('portfolio.subheading.projects')}
+                            value={activeProject.id}
+                            options={projects.map(({ id, label }) => ({ value: id, label }))}
+                            onChange={setProjectId}
+                        />
+                        <div className="flex flex-col max-md:hidden" role="tablist">
+                            {projects.map(({ id, label, classification }) => (
+                                <PortfolioTab
+                                    key={id}
+                                    label={label}
+                                    badges={classification}
+                                    isActive={id === activeProject.id}
+                                    onClick={() => setProjectId(id)}
                                 />
                             ))}
                         </div>
-                    </div>
+                    </PortfolioColumn>
+                )}
 
-                    {projects && (
-                        <div className="portfolio__column portfolio__column_order-2">
-                            <div className="portfolio__column-heading" id="projectsHeading">
-                                {t('portfolio.subheading.projects')}
-                            </div>
-
-                            {selectedProjectID && (
-                                <div className="custom-select">
-                                    <select
-                                        aria-labelledby="projectsHeading"
-                                        className="custom-select__list"
-                                        name="portfolio-projects-list"
-                                        value={selectedProjectID}
-                                        onChange={(event) => handlePortfolioProjectClick(event.target.value)}
-                                    >
-                                        {projects.map((project) => (
-                                            <option key={project.id} value={project.id}>
-                                                {project.label}
-                                            </option>
-                                        ))}
-                                    </select>
-                                    <FontAwesomeIcon icon={faChevronDown} className="custom-select__icon" />
-                                </div>
-                            )}
-
-                            <div className="portfolio-projects-list" role="tablist">
-                                {projects.map((project) => (
-                                    <PortfolioTabMemo
-                                        key={project.id}
-                                        itemType={portfolioType}
-                                        isActive={selectedProjectID === project.id}
-                                        onClick={() => handlePortfolioProjectClick(project.id)}
-                                        label={project.label}
-                                        classification={project.classification}
-                                    />
-                                ))}
-                            </div>
-                        </div>
-                    )}
-
-                    <div className="portfolio__column portfolio__column_order-3">
-                        <div className="portfolio__column-heading">{t('portfolio.subheading.details')}</div>
-
-                        {selectedProject && <PortfolioProjectMemo project={selectedProject} />}
-                        {activeItem?.content && <PortfolioContentMemo item={activeItem} />}
-                    </div>
-                </div>
+                <PortfolioColumn title={t('portfolio.subheading.details')} className="grow md:basis-[24%]">
+                    {activeProject && <PortfolioProject project={activeProject} />}
+                    {activeItem?.content && <PortfolioContent item={activeItem} />}
+                </PortfolioColumn>
             </div>
-        </section>
+        </Section>
     );
 };

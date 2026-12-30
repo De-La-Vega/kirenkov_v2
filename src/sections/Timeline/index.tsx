@@ -4,9 +4,9 @@ import type React from 'react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { Heading } from '../../components/Heading';
+import { Section } from '../../components/Section';
 import { getTimelineData } from '../../data/timeline';
-import { ID, TIMELINE_INFORMATION_TYPE, TIMELINE_ITEM_POSITION, TIMELINE_ITEM_TYPE } from '../../enums';
+import { SECTION, TIMELINE_INFORMATION_TYPE, TIMELINE_ITEM_POSITION, TIMELINE_ITEM_TYPE } from '../../enums';
 import type { TTimelineItem } from '../../models';
 
 import TimelineItem from './TimelineItem';
@@ -111,30 +111,26 @@ export const Timeline: React.FC = () => {
     }, [memoizedData, activeFilter]);
 
     return (
-        <section className="g-outer section-timeline" aria-labelledby={ID.TIMELINE}>
-            <div className="g-inner">
-                <Heading primaryText={t('navigation.timeline')} id={ID.TIMELINE} />
+        <Section id={SECTION.TIMELINE} title={t('navigation.timeline')} className="section-timeline overflow-hidden">
+            <ul className="timeline-filters">
+                {tabsConfig.map((tab) => (
+                    <li
+                        key={tab.labelKey}
+                        className={classNames('timeline-filters__item', {
+                            'timeline-filters__item_status-active': activeFilter === tab.value,
+                        })}
+                        onClick={() => toggleTab(tab.value)}
+                    >
+                        {tab.labelKey}
+                    </li>
+                ))}
+            </ul>
 
-                <ul className="timeline-filters">
-                    {tabsConfig.map((tab) => (
-                        <li
-                            key={tab.labelKey}
-                            className={classNames('timeline-filters__item', {
-                                'timeline-filters__item_status-active': activeFilter === tab.value,
-                            })}
-                            onClick={() => toggleTab(tab.value)}
-                        >
-                            {tab.labelKey}
-                        </li>
-                    ))}
-                </ul>
-
-                <div className="timeline">
-                    <div className="timeline-left">{dataLeft}</div>
-                    <div className="timeline-years">{years}</div>
-                    <div className="timeline-right">{dataRight}</div>
-                </div>
+            <div className="timeline">
+                <div className="timeline-left">{dataLeft}</div>
+                <div className="timeline-years">{years}</div>
+                <div className="timeline-right">{dataRight}</div>
             </div>
-        </section>
+        </Section>
     );
 };

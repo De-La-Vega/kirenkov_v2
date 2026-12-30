@@ -1,26 +1,39 @@
-import type React from 'react';
+import classNames from 'classnames';
 import { Gallery, Item } from 'react-photoswipe-gallery';
 
-import type { TImageModel } from '../../models';
-import Image from '../Image';
+import type { TImage } from '../../models';
+import { Image } from '../Image';
 
 type TProps = {
-    data: TImageModel[];
+    images: TImage[];
     itemClassName?: string;
 };
 
-export const GalleryWrapper: React.FC<TProps> = ({ data, itemClassName }) => (
+export const GalleryWrapper = ({ images, itemClassName }: TProps) => (
     <Gallery>
-        {data.map((image) => (
-            <Item
+        {images.map((image) => (
+            <Item<HTMLButtonElement>
                 key={image.id}
-                original={image.original.sources.webp}
-                originalSrcset={`${image.original.sources.webp} 600w, ${image.originalRetina.sources.webp} 1200w`}
-                thumbnail={image.preview.sources.webp}
+                original={image.original.src}
+                originalSrcset={`${image.original.src} 600w, ${image.originalRetina.src} 1200w`}
+                thumbnail={image.preview.src}
                 width={image.original.width}
                 height={image.original.height}
+                alt={image.alt}
             >
-                {({ ref, open }) => <Image className={itemClassName} ref={ref} imageObj={image} onClick={open} />}
+                {({ ref, open }) => (
+                    <button
+                        ref={ref}
+                        type="button"
+                        onClick={open}
+                        className={classNames(
+                            'group block overflow-hidden rounded-[4px] shadow-[0_0_20px_0_#0000ff10]',
+                            itemClassName,
+                        )}
+                    >
+                        <Image image={image} />
+                    </button>
+                )}
             </Item>
         ))}
     </Gallery>
