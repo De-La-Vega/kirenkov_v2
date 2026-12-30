@@ -75,3 +75,19 @@ test('shows the list in the language of the visitor and an article in its own', 
     await expect(page.getByRole('button', { name: 'Open navigation' })).toBeVisible();
     await expect(page.locator('html')).toHaveAttribute('lang', 'en');
 });
+
+test('the list has the language of the visitor before the script loads and can be switched', async ({ page }) => {
+    const heading = page.locator('h1:visible');
+    await preparePage(page, { app_language: 'ru' });
+    await page.route(/\/assets\/.*\.js/, (route) => route.abort());
+    await page.goto('/articles/');
+    await expect(heading).toHaveText('Статьи');
+    await expect(page).toHaveTitle('Статьи | Виталий Киренков');
+
+    await page.unroute(/\/assets\/.*\.js/);
+    await page.reload();
+    await page.getByRole('button', { name: 'Открыть меню' }).click();
+    await page.getByRole('button', { name: 'EN' }).click();
+    await expect(heading).toHaveText('Articles');
+    await expect(page).toHaveTitle('Articles | Vitaliy Kirenkov');
+});

@@ -10,7 +10,7 @@ import { Hero } from '.';
  * so that the page looks complete before React replaces it.
  */
 export const HeroShell = ({ language }: { language: LANGUAGE }) => (
-    <div data-hero-shell={language}>
+    <div data-hero-shell data-language={language}>
         <Overlay />
         <BgLines />
         <NavigationBar />

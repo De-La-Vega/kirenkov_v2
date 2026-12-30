@@ -174,12 +174,13 @@
     }
 }
 
-/* Static first screen, see HeroShell */
-html:lang(ru) [data-hero-shell='en'],
-html:not(:lang(ru)) [data-hero-shell='ru'] {
+/* Static parts that a page has in both languages, only the current one is shown */
+html:lang(ru) [data-language='en'],
+html:not(:lang(ru)) [data-language='ru'] {
     display: none;
 }
 
+/* Static first screen, see HeroShell */
 html[data-opens-below] [data-hero-shell] :is(main, a) {
     visibility: hidden;
 }

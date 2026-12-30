@@ -2,18 +2,18 @@ import type { ReactNode } from 'react';
 
 import { BgLines } from '../components/BgLines';
 import { Overlay } from '../components/Overlay';
-import { Footer } from '../sections/Footer';
+import { NavigationBar } from '../sections/Navigation/NavigationBar';
 
-/** Frame of the pages in /articles/. `controls` are the menu and the buttons fixed to the screen. */
-export const Layout = ({ controls, children }: { controls: ReactNode; children: ReactNode }) => (
+import { CONTROLS_ID } from './constants';
+
+/** Static frame of the pages in /articles/ */
+export const Layout = ({ children }: { children: ReactNode }) => (
     <>
         <Overlay />
         <BgLines />
-        {controls}
-
-        <main>
-            {children}
-            <Footer />
-        </main>
+        <div id={CONTROLS_ID}>
+            <NavigationBar homeUrl="/" />
+        </div>
+        {children}
     </>
 );

@@ -12,13 +12,13 @@ test('static first screen follows the language and stays hidden when the page op
 
     await page.route(/\/assets\/index-.*\.js/, (route) => route.abort());
     await page.reload();
-    await expect(page.locator('[data-hero-shell="ru"]')).toBeVisible();
+    await expect(page.locator('[data-hero-shell][data-language="ru"]')).toBeVisible();
     await expect(visibleTitle).toHaveCount(0);
 
     await page.goto('/?new');
     await expect(visibleTitle).toHaveText(/Виталий/);
 
     await page.goto('/?section#portfolio');
-    await expect(page.locator('[data-hero-shell="ru"]')).toBeVisible();
+    await expect(page.locator('[data-hero-shell][data-language="ru"]')).toBeVisible();
     await expect(visibleTitle).toHaveCount(0);
 });

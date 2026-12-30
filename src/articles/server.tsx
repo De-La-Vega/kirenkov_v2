@@ -5,13 +5,12 @@ import { I18nextProvider } from 'react-i18next';
 import type { TArticleRecord } from '../content/schema';
 import { createI18n } from '../createI18n';
 import { ARTICLES_URL, articleRecords, getArticle, getVersions } from '../data/articles';
-import { LANGUAGE } from '../enums';
+import { LANGUAGE, LOCAL_STORAGE_KEY } from '../enums';
+import { Footer } from '../sections/Footer';
 import { HeroShell } from '../sections/Hero/HeroShell';
-import { NavigationBar } from '../sections/Navigation/NavigationBar';
 
 import { ArticleList } from './ArticleList';
 import { ArticlePage } from './ArticlePage';
-import { CONTROLS_ID } from './constants';
 import { createRss, createSitemap } from './feeds';
 import { Layout } from './Layout';
 import { renderMarkdown } from './markdown';
@@ -32,6 +31,15 @@ const previews = import.meta.glob<string>('../media/articles/*.{webp,jpg,jpeg,pn
     query: '?w=1200&h=630&fit=cover&format=jpg',
     import: 'default',
 });
+
+const russian = createI18n(LANGUAGE.RU);
+/** Picks the language of the list before the first paint, see src/i18n.ts */
+const APPLY_LANGUAGE = `
+if (/^ru\\b/i.test(localStorage.getItem('${LOCAL_STORAGE_KEY.APP_LANGUAGE}') || navigator.language)) {
+    document.documentElement.lang = 'ru';
+    document.title = '${russian.t('articles.title')} | ${russian.t('hero.alt')}';
+}
+`;
 
 const toAbsolute = (path: string) => new URL(path, SITE_URL).href;
 const getUrl = (slug: string) => toAbsolute(`${ARTICLES_URL}${slug}/`);
@@ -70,20 +78,12 @@ const getStructuredData = ({ title, description, date, lang, slug }: TArticleRec
         author: { '@type': 'Person', name: AUTHOR, url: `${SITE_URL}/` },
     }).replaceAll('<', '\\u003c');
 
-const renderBody = (lang: string, children: ReactNode, id?: string) =>
-    renderToStaticMarkup(
-        <I18nextProvider i18n={createI18n(lang)}>
-            <Layout
-                controls={
-                    <div id={id}>
-                        <NavigationBar homeUrl="/" />
-                    </div>
-                }
-            >
-                {children}
-            </Layout>
-        </I18nextProvider>,
-    );
+const Main = ({ children }: { children: ReactNode }) => (
+    <main>
+        {children}
+        <Footer />
+    </main>
+);
 
 const getArticlePage = (record: TArticleRecord): TPage => {
     const { slug, lang, title, description, date, cover, tags } = record;
@@ -113,10 +113,17 @@ const getArticlePage = (record: TArticleRecord): TPage => {
                 />
             </Head>,
         ),
-        body: renderBody(
-            lang,
-            <ArticlePage article={article} html={renderMarkdown(bodies[`../content/articles/${slug}.md`])} />,
-            CONTROLS_ID,
+        body: renderToStaticMarkup(
+            <I18nextProvider i18n={createI18n(lang)}>
+                <Layout>
+                    <Main>
+                        <ArticlePage
+                            article={article}
+                            html={renderMarkdown(bodies[`../content/articles/${slug}.md`])}
+                        />
+                    </Main>
+                </Layout>
+            </I18nextProvider>,
         ),
     };
 };
@@ -135,9 +142,27 @@ const getListPage = (): TPage => {
                 image={toAbsolute('/og-image.jpg')}
             >
                 <meta property="og:type" content="website" />
+                <script
+                    // biome-ignore lint/security/noDangerouslySetInnerHtml: a constant
+                    dangerouslySetInnerHTML={{ __html: APPLY_LANGUAGE }}
+                />
             </Head>,
         ),
-        body: renderBody(LANGUAGE.EN, <ArticleList />),
+        body: renderToStaticMarkup(
+            <I18nextProvider i18n={createI18n(LANGUAGE.EN)}>
+                <Layout>
+                    {Object.values(LANGUAGE).map((language) => (
+                        <I18nextProvider key={language} i18n={createI18n(language)}>
+                            <div lang={language} data-language={language}>
+                                <Main>
+                                    <ArticleList />
+                                </Main>
+                            </div>
+                        </I18nextProvider>
+                    ))}
+                </Layout>
+            </I18nextProvider>,
+        ),
     };
 };
 

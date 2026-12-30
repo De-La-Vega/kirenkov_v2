@@ -5,37 +5,34 @@ import { I18nextProvider } from 'react-i18next';
 
 import '../index.css';
 
-import { ScrollTop } from '../components/ScrollTop';
-import { ThemeProvider } from '../components/ThemeSwitcher/ThemeContext';
 import { createI18n } from '../createI18n';
-import { Navigation } from '../sections/Navigation';
 
+import { Controls } from './Controls';
 import { CONTROLS_ID } from './constants';
 
 // Part of index.css
 config.autoAddCss = false;
 
 const controls = document.getElementById(CONTROLS_ID);
-const root = document.getElementById('root');
+if (!controls) throw new Error('Controls element is missing');
 
-if (controls) {
-    // An article stays static and in its own language, only the menu and the buttons come alive
-    createRoot(controls).render(
+const root = createRoot(controls);
+
+if (document.querySelector('[data-language]')) {
+    // Loaded on demand, because it applies the language of the visitor to the whole page
+    const { ListControls } = await import('./ListControls');
+    root.render(
         <StrictMode>
-            <I18nextProvider i18n={createI18n(document.documentElement.lang)}>
-                <ThemeProvider>
-                    <ScrollTop />
-                    <Navigation homeUrl="/" hasLanguageSwitcher={false} />
-                </ThemeProvider>
-            </I18nextProvider>
+            <ListControls />
         </StrictMode>,
     );
-} else if (root) {
-    // Loaded on demand, because it applies the language of the visitor to the whole page
-    const { ListApp } = await import('./ListApp');
-    createRoot(root).render(
+} else {
+    // An article stays in its own language
+    root.render(
         <StrictMode>
-            <ListApp />
+            <I18nextProvider i18n={createI18n(document.documentElement.lang)}>
+                <Controls hasLanguageSwitcher={false} />
+            </I18nextProvider>
         </StrictMode>,
     );
 }
