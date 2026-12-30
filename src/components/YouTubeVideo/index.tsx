@@ -1,16 +1,17 @@
-import React, { useState } from 'react';
-import classNames from 'classnames';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faYoutube } from '@fortawesome/free-brands-svg-icons/faYoutube';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import classNames from 'classnames';
+import type React from 'react';
+import { useState } from 'react';
 
-import { TVideo } from '../../models';
+import type { TVideo } from '../../models';
 
 import './index.scss';
 
 type TProps = {
     video: TVideo;
     className?: string;
-}
+};
 
 export const YouTubeVideo: React.FC<TProps> = ({ video, className }) => {
     const [isVideoLoaded, setIsVideoLoaded] = useState<boolean>(false);
@@ -21,7 +22,7 @@ export const YouTubeVideo: React.FC<TProps> = ({ video, className }) => {
 
     const videoFrame = (
         <iframe
-            className="video-iframe" 
+            className="video-iframe"
             width={video.width}
             height={video.height}
             src={`https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1`}
@@ -34,13 +35,22 @@ export const YouTubeVideo: React.FC<TProps> = ({ video, className }) => {
 
     const videoThumbnail = (
         <div className="video-thumbnail" onClick={handleVideoLoad}>
-            <img src={video.thumbnail} alt="Video Thumbnail" className="thumbnail-img" width={video.width} height={video.height} />
+            <img
+                src={video.thumbnail}
+                alt="Video Thumbnail"
+                className="thumbnail-img"
+                width={video.width}
+                height={video.height}
+            />
             <FontAwesomeIcon icon={faYoutube} className="play-icon" />
         </div>
     );
 
     return (
-        <div className={classNames('youtube-video-container', className)} style={{ height: video.height, width: video.width }}>
+        <div
+            className={classNames('youtube-video-container', className)}
+            style={{ height: video.height, width: video.width }}
+        >
             {isVideoLoaded ? videoFrame : videoThumbnail}
         </div>
     );

@@ -1,4 +1,4 @@
-import React from 'react';
+import type React from 'react';
 
 import './index.scss';
 
@@ -6,7 +6,7 @@ type TProps = {
     id?: string;
     primaryText: string;
     secondaryText?: string;
-}
+};
 
 export const Heading: React.FC<TProps> = ({ primaryText, secondaryText, id }) => (
     <div className="heading">

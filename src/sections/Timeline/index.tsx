@@ -1,23 +1,24 @@
-import React, { useMemo, useState, useCallback, useRef, useEffect } from 'react';
-import { useTranslation } from 'react-i18next';
 import classNames from 'classnames';
 import throttle from 'lodash/throttle';
+import type React from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
-import { Heading } from '../../components/Heading'
+import { Heading } from '../../components/Heading';
 import { getTimelineData } from '../../data/timeline';
-import { TIMELINE_ITEM_POSITION, TIMELINE_INFORMATION_TYPE, TIMELINE_ITEM_TYPE, ID } from '../../enums';
-import { TTimelineItem } from '../../models';
+import { ID, TIMELINE_INFORMATION_TYPE, TIMELINE_ITEM_POSITION, TIMELINE_ITEM_TYPE } from '../../enums';
+import type { TTimelineItem } from '../../models';
 
 import TimelineItem from './TimelineItem';
+import { calculateHeightAndTop, getUniqueYearsFromItems, handleScroll } from './utils';
 import { YearItem } from './YearItem';
-import { getUniqueYearsFromItems, calculateHeightAndTop, handleScroll } from './utils';
 
 import './index.scss';
 
 type TTabConfigItem = {
     labelKey: string;
     value: TIMELINE_INFORMATION_TYPE | null;
-}
+};
 
 const getSeparatedData = (
     data: TTimelineItem[],
@@ -37,7 +38,7 @@ const getSeparatedData = (
         const itemNode = (
             <TimelineItem
                 key={item.id}
-                ref={refCallback} 
+                ref={refCallback}
                 item={item}
                 height={itemHeight}
                 offsetTop={itemTop}
@@ -55,14 +56,14 @@ const getSeparatedData = (
     return {
         dataLeft,
         dataRight,
-    }
+    };
 };
 
 export const Timeline: React.FC = () => {
     const yearHeight = 52;
     const { t } = useTranslation();
     const itemRefs = useRef<(HTMLElement | null)[]>([]);
-    
+
     const [activeFilter, setActiveFilter] = useState<null | TIMELINE_INFORMATION_TYPE>(null);
 
     const toggleTab = useCallback((type: TIMELINE_INFORMATION_TYPE | null) => {
@@ -73,17 +74,24 @@ export const Timeline: React.FC = () => {
         itemRefs.current[index] = el;
     }, []);
 
-    const tabsConfig: TTabConfigItem[] = useMemo(() => [
-        { labelKey: t('timeline.tabs.all'), value: null },
-        { labelKey: t('timeline.tabs.work'), value: TIMELINE_INFORMATION_TYPE.WORK },
-        { labelKey: t('timeline.tabs.education'), value: TIMELINE_INFORMATION_TYPE.EDUCATION },
-        { labelKey: t('timeline.tabs.hobby'), value: TIMELINE_INFORMATION_TYPE.HOBBY },
-    ], [t]);
+    const tabsConfig: TTabConfigItem[] = useMemo(
+        () => [
+            { labelKey: t('timeline.tabs.all'), value: null },
+            { labelKey: t('timeline.tabs.work'), value: TIMELINE_INFORMATION_TYPE.WORK },
+            { labelKey: t('timeline.tabs.education'), value: TIMELINE_INFORMATION_TYPE.EDUCATION },
+            { labelKey: t('timeline.tabs.hobby'), value: TIMELINE_INFORMATION_TYPE.HOBBY },
+        ],
+        [t],
+    );
 
     // Фильтрация данных на основе активного фильтра
-    const memoizedData = useMemo(() => getTimelineData(t).filter(item => {
-        return activeFilter === null || item.informationType === activeFilter;
-    }), [t, activeFilter]);
+    const memoizedData = useMemo(
+        () =>
+            getTimelineData(t).filter((item) => {
+                return activeFilter === null || item.informationType === activeFilter;
+            }),
+        [t, activeFilter],
+    );
 
     const uniqueYears = useMemo(() => getUniqueYearsFromItems(memoizedData), [memoizedData]);
     const { dataLeft, dataRight } = getSeparatedData(memoizedData, yearHeight, uniqueYears, setRefs);
@@ -108,10 +116,12 @@ export const Timeline: React.FC = () => {
                 <Heading primaryText={t('navigation.timeline')} id={ID.TIMELINE} />
 
                 <ul className="timeline-filters">
-                    {tabsConfig.map(tab => (
+                    {tabsConfig.map((tab) => (
                         <li
                             key={tab.labelKey}
-                            className={classNames('timeline-filters__item', { 'timeline-filters__item_status-active': activeFilter === tab.value })}
+                            className={classNames('timeline-filters__item', {
+                                'timeline-filters__item_status-active': activeFilter === tab.value,
+                            })}
                             onClick={() => toggleTab(tab.value)}
                         >
                             {tab.labelKey}

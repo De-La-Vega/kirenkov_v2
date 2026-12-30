@@ -1,11 +1,11 @@
-import React, { useMemo } from 'react';
+import type React from 'react';
+import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
-
-import { ID } from '../../enums'
-import Image from '../../components/Image'
-import { Badges } from '../../components/Badges'
-import { Heading } from '../../components/Heading'
+import { Badges } from '../../components/Badges';
+import { Heading } from '../../components/Heading';
+import Image from '../../components/Image';
 import { getViewsAndIdeasData } from '../../data/viewsAndIdeas';
+import { ID } from '../../enums';
 
 import './index.scss';
 
@@ -29,10 +29,7 @@ export const ViewsAndIdeas: React.FC = () => {
                                     rel="noreferrer"
                                     aria-label={`${item.label}, ${t('viewsAndIdeas.semanticDescriptions.link')}`}
                                 >
-                                    <Image
-                                        className="views-and-ideas-list__image"
-                                        imageObj={item.image}
-                                    />
+                                    <Image className="views-and-ideas-list__image" imageObj={item.image} />
 
                                     <Badges list={item.tags} />
 
@@ -44,5 +41,5 @@ export const ViewsAndIdeas: React.FC = () => {
                 </ul>
             </div>
         </section>
-    )
+    );
 };

@@ -1,11 +1,11 @@
-import React from 'react';
 import classNames from 'classnames';
+import type React from 'react';
 
 import './index.scss';
 
 type TProps = {
     className?: string;
-}
+};
 
 export const CurlyBrace: React.FC<TProps> = ({ className }) => (
     <div className={classNames('curly-brace', className)}>

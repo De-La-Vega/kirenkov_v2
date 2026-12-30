@@ -194,19 +194,27 @@
                 "content": [
                     {
                         "label": "Education and First Steps",
-                        "text": ["My journey into <strong>project management</strong> began with a course at <strong>RANEPA \"IT Manager: Project Manager, Business Analyst\"</strong> in 2017, which laid the foundation for my managerial skills. This experience was further solidified while working as a <strong>Technical leader</strong> on a significant project in Baku for one of Azerbaijan's largest banks in 2018, where managing multiple teams involved in critical banking operations allowed me to deepen my management and communication skills."]
+                        "text": [
+                            "My journey into <strong>project management</strong> began with a course at <strong>RANEPA \"IT Manager: Project Manager, Business Analyst\"</strong> in 2017, which laid the foundation for my managerial skills. This experience was further solidified while working as a <strong>Technical leader</strong> on a significant project in Baku for one of Azerbaijan's largest banks in 2018, where managing multiple teams involved in critical banking operations allowed me to deepen my management and communication skills."
+                        ]
                     },
                     {
                         "label": "Expanding Managerial Boundaries",
-                        "text": ["Returning to Moscow in 2019 marked the beginning of a new stage where I actively engaged in <strong>budgeting</strong>, <strong>team selection</strong>, and <strong>documentation</strong>, expanding my management expertise. Leading teams of up to <strong>15 people</strong> across diverse projects allowed me to explore complex managerial tasks in practice."]
+                        "text": [
+                            "Returning to Moscow in 2019 marked the beginning of a new stage where I actively engaged in <strong>budgeting</strong>, <strong>team selection</strong>, and <strong>documentation</strong>, expanding my management expertise. Leading teams of up to <strong>15 people</strong> across diverse projects allowed me to explore complex managerial tasks in practice."
+                        ]
                     },
                     {
                         "label": "Technological Stacks and Methodologies",
-                        "text": ["Over the years, my projects have spanned a wide range of industries from <strong>oil and gas to retail</strong>, demonstrating my ability to adapt and successfully manage diverse initiatives. The adoption of <strong>Agile</strong> methodologies, including hybrid approaches like <strong>Scrum</strong> and <strong>Kanban</strong> that I mastered back in 2015, laid the foundation for all my projects, along with working with technology stacks in <strong>Python</strong>, <strong>Java</strong>, <strong>Node.js</strong>, <strong>React</strong>, <strong>Redux</strong>, <strong>MobX</strong>, and <strong>TypeScript</strong>."]
+                        "text": [
+                            "Over the years, my projects have spanned a wide range of industries from <strong>oil and gas to retail</strong>, demonstrating my ability to adapt and successfully manage diverse initiatives. The adoption of <strong>Agile</strong> methodologies, including hybrid approaches like <strong>Scrum</strong> and <strong>Kanban</strong> that I mastered back in 2015, laid the foundation for all my projects, along with working with technology stacks in <strong>Python</strong>, <strong>Java</strong>, <strong>Node.js</strong>, <strong>React</strong>, <strong>Redux</strong>, <strong>MobX</strong>, and <strong>TypeScript</strong>."
+                        ]
                     },
                     {
                         "label": "Certification and Continuous Learning",
-                        "text": ["In 2023, with extensive experience, I successfully passed the <strong>PMP</strong> and <strong>PMI-ACP</strong> certifications, affirming my knowledge and skills in project management. Self-study of <strong>PMBOK</strong>, obtaining the <strong>A-CSM</strong> certificate in London in 2019, and interest in methodologies like <strong>PRINCE2</strong>, <strong>Six Sigma</strong>, and <strong>ITIL</strong> reflect my commitment to continuous learning and self-improvement."]
+                        "text": [
+                            "In 2023, with extensive experience, I successfully passed the <strong>PMP</strong> and <strong>PMI-ACP</strong> certifications, affirming my knowledge and skills in project management. Self-study of <strong>PMBOK</strong>, obtaining the <strong>A-CSM</strong> certificate in London in 2019, and interest in methodologies like <strong>PRINCE2</strong>, <strong>Six Sigma</strong>, and <strong>ITIL</strong> reflect my commitment to continuous learning and self-improvement."
+                        ]
                     }
                 ]
             },
@@ -243,15 +251,21 @@
                 "content": [
                     {
                         "label": "Technical Expertise and Education",
-                        "text": ["My YouTube channel <youtube>Simply: Development</youtube> has become a platform for sharing knowledge on <strong>web design</strong> and <strong>frontend development</strong>. Creating educational content demonstrates the depth of my technical knowledge and my ability to present complex topics in an accessible language."]
+                        "text": [
+                            "My YouTube channel <youtube>Simply: Development</youtube> has become a platform for sharing knowledge on <strong>web design</strong> and <strong>frontend development</strong>. Creating educational content demonstrates the depth of my technical knowledge and my ability to present complex topics in an accessible language."
+                        ]
                     },
                     {
                         "label": "Self-Learning and Mastery in Video Production",
-                        "text": ["I independently completed <strong>60 hours of training</strong> in the basics of filmmaking, mastering <strong>Adobe Premiere Pro</strong>, <strong>Adobe Audition</strong>, <strong>After Effects</strong>, <strong>Photoshop</strong>, and <strong>CapCut</strong>. This experience has elevated the quality of my video content to a professional level."]
+                        "text": [
+                            "I independently completed <strong>60 hours of training</strong> in the basics of filmmaking, mastering <strong>Adobe Premiere Pro</strong>, <strong>Adobe Audition</strong>, <strong>After Effects</strong>, <strong>Photoshop</strong>, and <strong>CapCut</strong>. This experience has elevated the quality of my video content to a professional level."
+                        ]
                     },
                     {
                         "label": "Advanced Tools and Quality",
-                        "text": ["My mastery of advanced video production tools and choice of equipment, including a <strong>Panasonic Lumix GH-5</strong> camera with a <strong>Sigma 18-35mm f/1.8</strong> lens, <strong>Godox SL-60W</strong> light, and <strong>Rode SmartLav+</strong> microphone, ensure high quality and professionalism in every project. These investments have improved both the visual and auditory perception of my videos, opening up new possibilities for creativity."]
+                        "text": [
+                            "My mastery of advanced video production tools and choice of equipment, including a <strong>Panasonic Lumix GH-5</strong> camera with a <strong>Sigma 18-35mm f/1.8</strong> lens, <strong>Godox SL-60W</strong> light, and <strong>Rode SmartLav+</strong> microphone, ensure high quality and professionalism in every project. These investments have improved both the visual and auditory perception of my videos, opening up new possibilities for creativity."
+                        ]
                     }
                 ]
             },
@@ -261,19 +275,27 @@
                 "content": [
                     {
                         "label": "Technical Expertise",
-                        "text": ["My deep understanding and expertise in <strong>web development</strong> and <strong>frontend technologies</strong> form the foundation for providing quality training and consulting. With my extensive experience, I can offer relevant and practically applicable knowledge, supporting professionals at various stages of their careers."]
+                        "text": [
+                            "My deep understanding and expertise in <strong>web development</strong> and <strong>frontend technologies</strong> form the foundation for providing quality training and consulting. With my extensive experience, I can offer relevant and practically applicable knowledge, supporting professionals at various stages of their careers."
+                        ]
                     },
                     {
                         "label": "Pedagogical Approach",
-                        "text": ["Developing educational programs and training sessions tailored to the individual goals and needs of the <strong>audience</strong> allows me to effectively impart knowledge. My aim is not just to share information but to ensure understanding and the ability to apply these insights in practice."]
+                        "text": [
+                            "Developing educational programs and training sessions tailored to the individual goals and needs of the <strong>audience</strong> allows me to effectively impart knowledge. My aim is not just to share information but to ensure understanding and the ability to apply these insights in practice."
+                        ]
                     },
                     {
                         "label": "Communication Skills",
-                        "text": ["Effective communication and the ability to connect with <strong>listeners</strong> ensure successful interactions during training. I strive to create an open and supportive learning environment where everyone feels heard and motivated."]
+                        "text": [
+                            "Effective communication and the ability to connect with <strong>listeners</strong> ensure successful interactions during training. I strive to create an open and supportive learning environment where everyone feels heard and motivated."
+                        ]
                     },
                     {
                         "label": "Development of Educational Materials",
-                        "text": ["Creating and adapting educational content, including <strong>webinars</strong>, <strong>masterclasses</strong>, and teaching aids, is a key element of my work. I continually seek new ways to make learning accessible and engaging for my audience."]
+                        "text": [
+                            "Creating and adapting educational content, including <strong>webinars</strong>, <strong>masterclasses</strong>, and teaching aids, is a key element of my work. I continually seek new ways to make learning accessible and engaging for my audience."
+                        ]
                     }
                 ]
             }
@@ -335,7 +357,16 @@
                             "Streamlined the workflow for planning and managing geological projects, ensuring project managers can easily adopt and utilize the tool.",
                             "Enhanced the client's ability to optimize resources, improve project timelines, and reduce the risk of project failures using the new tool."
                         ],
-                        "technologies": ["AI (Artificial Intelligence)", "ML (Machine Learning)", "JavaScript", "TypeScript", "Node.js", "Python", "React", "MobX"],
+                        "technologies": [
+                            "AI (Artificial Intelligence)",
+                            "ML (Machine Learning)",
+                            "JavaScript",
+                            "TypeScript",
+                            "Node.js",
+                            "Python",
+                            "React",
+                            "MobX"
+                        ],
                         "tools": ["Jira", "Confluence", "Git"],
                         "classification": ["Oil & Gas", "AI", "Optimization"]
                     },
@@ -393,7 +424,11 @@
                             "Offered a brief description of the current and target states of information security using the 10 EP reference model and provided strategic-level recommendations.",
                             "Concluded on IT processes' alignment with IT department goals, evaluated IT processes, identified improvement areas, and developed a roadmap for implementation."
                         ],
-                        "technologies": ["IBM standard IT architecture", "Data management systems", "10 EP reference model for information security"],
+                        "technologies": [
+                            "IBM standard IT architecture",
+                            "Data management systems",
+                            "10 EP reference model for information security"
+                        ],
                         "tools": ["Jira", "Confluence"],
                         "classification": ["Fashion", "IT", "Strategy"]
                     }
@@ -557,7 +592,17 @@
                         ],
                         "technologies": ["JavaScript", "jQuery", "PHP", "HTML", "CSS", "Bitrix", "NetCat"],
                         "tools": ["Photoshop", "Sublime Text", "Dreamviewer", "Zeplin"],
-                        "imageGalleryKeys": ["studio_sibur", "fl_brand_art", "studio_slav_dvor", "studio_ecos", "studio_tnk", "fl_dreamline", "fl_home_sea", "fl_lansklad", "studio_uralkali"],
+                        "imageGalleryKeys": [
+                            "studio_sibur",
+                            "fl_brand_art",
+                            "studio_slav_dvor",
+                            "studio_ecos",
+                            "studio_tnk",
+                            "fl_dreamline",
+                            "fl_home_sea",
+                            "fl_lansklad",
+                            "studio_uralkali"
+                        ],
                         "classification": ["Freelance", "Web Development"]
                     }
                 ]
@@ -567,15 +612,21 @@
                 "content": [
                     {
                         "label": "Selected Projects and Achievements",
-                        "text": ["My achievements, including more than <strong>2 million views</strong> and <strong>50 thousand subscribers</strong> on my channel, as well as videos that have garnered over <strong>100 thousand views</strong>, demonstrate my ability to create content that resonates with the audience."]
+                        "text": [
+                            "My achievements, including more than <strong>2 million views</strong> and <strong>50 thousand subscribers</strong> on my channel, as well as videos that have garnered over <strong>100 thousand views</strong>, demonstrate my ability to create content that resonates with the audience."
+                        ]
                     },
                     {
                         "label": "Work Samples and Visual Mastery",
-                        "text": ["Projects featured in my portfolio, including fan videos and educational content, showcase the diversity of my portfolio and my attention to detail in filming and editing, creating meaningful and visually appealing content."]
+                        "text": [
+                            "Projects featured in my portfolio, including fan videos and educational content, showcase the diversity of my portfolio and my attention to detail in filming and editing, creating meaningful and visually appealing content."
+                        ]
                     },
                     {
                         "label": "Creativity and Innovation",
-                        "text": ["Experiments with fan videos for social networks and the use of special effects highlight my expertise in creating engaging visual content, confirming my ability for creative approaches and innovations in video production."]
+                        "text": [
+                            "Experiments with fan videos for social networks and the use of special effects highlight my expertise in creating engaging visual content, confirming my ability for creative approaches and innovations in video production."
+                        ]
                     }
                 ]
             },
@@ -584,15 +635,21 @@
                 "content": [
                     {
                         "label": "Online Consultations and Webinars",
-                        "text": ["I actively conduct online consultations and webinars aimed at developing and supporting the skills of <strong>IT professionals</strong>. By providing detailed analysis of real projects and demonstrating best practices, I help participants apply theoretical knowledge in practice."]
+                        "text": [
+                            "I actively conduct online consultations and webinars aimed at developing and supporting the skills of <strong>IT professionals</strong>. By providing detailed analysis of real projects and demonstrating best practices, I help participants apply theoretical knowledge in practice."
+                        ]
                     },
                     {
                         "label": "Master Classes and Presentations",
-                        "text": ["My presentations and master classes held at prestigious educational institutions such as <strong>Bauman Moscow State Technical University</strong>, and leading design studios, open unique opportunities for knowledge exchange. Gathering from <strong>30 to 100 participants</strong>, these events contribute to the creation of a strong professional community interested in learning and joint development."]
+                        "text": [
+                            "My presentations and master classes held at prestigious educational institutions such as <strong>Bauman Moscow State Technical University</strong>, and leading design studios, open unique opportunities for knowledge exchange. Gathering from <strong>30 to 100 participants</strong>, these events contribute to the creation of a strong professional community interested in learning and joint development."
+                        ]
                     },
                     {
                         "label": "Individual Approach",
-                        "text": ["Each personal consultation is aimed at achieving specific goals of my <strong>listeners</strong>, ensuring a personalized approach and attention to their unique needs. This individual approach allows me not only to impart necessary knowledge but also to adapt the training for maximum impact."]
+                        "text": [
+                            "Each personal consultation is aimed at achieving specific goals of my <strong>listeners</strong>, ensuring a personalized approach and attention to their unique needs. This individual approach allows me not only to impart necessary knowledge but also to adapt the training for maximum impact."
+                        ]
                     }
                 ]
             }

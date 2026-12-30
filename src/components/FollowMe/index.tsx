@@ -1,10 +1,10 @@
-import React from 'react';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faTwitter } from '@fortawesome/free-brands-svg-icons/faTwitter';
-import { faLinkedin } from '@fortawesome/free-brands-svg-icons/faLinkedin';
 import { faFacebook } from '@fortawesome/free-brands-svg-icons/faFacebook';
-import { faYoutube } from '@fortawesome/free-brands-svg-icons/faYoutube';
 import { faInstagramSquare } from '@fortawesome/free-brands-svg-icons/faInstagramSquare';
+import { faLinkedin } from '@fortawesome/free-brands-svg-icons/faLinkedin';
+import { faTwitter } from '@fortawesome/free-brands-svg-icons/faTwitter';
+import { faYoutube } from '@fortawesome/free-brands-svg-icons/faYoutube';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import type React from 'react';
 
 import { useTranslation } from 'react-i18next';
 
@@ -41,5 +41,5 @@ export const FollowMe: React.FC = () => {
                 ))}
             </ul>
         </div>
-    )
+    );
 };

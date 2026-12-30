@@ -1,7 +1,8 @@
-import React, { useEffect, useState, useCallback } from 'react';
-import classNames from 'classnames';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faArrowUp } from '@fortawesome/free-solid-svg-icons/faArrowUp';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import classNames from 'classnames';
+import type React from 'react';
+import { useCallback, useEffect, useState } from 'react';
 
 // import { CircularProgressBar } from '../../components/CircularProgressBar';
 import { scrollTo } from '../../utils';
@@ -27,7 +28,7 @@ export const ScrollTop: React.FC = () => {
             setIsActive(shouldBeActive);
         }
         // window.requestAnimationFrame(updateDashoffset);
-    // }, [getTop, updateDashoffset, isActive]);
+        // }, [getTop, updateDashoffset, isActive]);
     }, [getTop, isActive]);
 
     const handleClick = useCallback(() => scrollTo('section-hero'), []);
@@ -43,10 +44,7 @@ export const ScrollTop: React.FC = () => {
     }, [handleScroll]);
 
     return (
-        <div
-            className={classNames('scroll-top', { 'scroll-top_status-active': isActive })}
-            onClick={handleClick}
-        >
+        <div className={classNames('scroll-top', { 'scroll-top_status-active': isActive })} onClick={handleClick}>
             <FontAwesomeIcon icon={faArrowUp} className="scroll-top__arrow" />
 
             {/* <CircularProgressBar

@@ -1,16 +1,14 @@
-import React, { useCallback, useMemo, useEffect } from 'react';
-import { useTranslation } from 'react-i18next';
-import classNames from 'classnames';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faChevronDown } from '@fortawesome/free-solid-svg-icons/faChevronDown';
-
-import { LOCAL_STORAGE_KEY, SKILLS_TYPE, ID } from '../../enums';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import classNames from 'classnames';
+import React, { useCallback, useEffect, useMemo } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Heading } from '../../components/Heading';
 import { getPortfolioData } from '../../data/portfolio';
+import { ID, LOCAL_STORAGE_KEY, SKILLS_TYPE } from '../../enums';
 import useLocalStorage from '../../useLocalStorage';
-
-import { PortfolioProject } from './PortfolioProject';
 import { PortfolioContent } from './PortfolioContent';
+import { PortfolioProject } from './PortfolioProject';
 import PortfolioTab from './PortfolioTab';
 
 import './index.scss';
@@ -22,13 +20,25 @@ const PortfolioTabMemo = React.memo(PortfolioTab);
 export const Portfolio: React.FC = () => {
     const { t } = useTranslation();
     const portfolioData = useMemo(() => getPortfolioData(t), [t]);
-    
-    const [portfolioType, setPortfolioType] = useLocalStorage<SKILLS_TYPE>(LOCAL_STORAGE_KEY.ACTIVE_PORTFOLIO_TYPE, SKILLS_TYPE.MANAGEMENT);
-    const [selectedProjectID, setSelectedProjectID] = useLocalStorage<string | null>(LOCAL_STORAGE_KEY.ACTIVE_PORTFOLIO_PROJECT, null);
 
-    const activeItem = useMemo(() => portfolioData.find((item) => item.type === portfolioType), [portfolioData, portfolioType]);
+    const [portfolioType, setPortfolioType] = useLocalStorage<SKILLS_TYPE>(
+        LOCAL_STORAGE_KEY.ACTIVE_PORTFOLIO_TYPE,
+        SKILLS_TYPE.MANAGEMENT,
+    );
+    const [selectedProjectID, setSelectedProjectID] = useLocalStorage<string | null>(
+        LOCAL_STORAGE_KEY.ACTIVE_PORTFOLIO_PROJECT,
+        null,
+    );
+
+    const activeItem = useMemo(
+        () => portfolioData.find((item) => item.type === portfolioType),
+        [portfolioData, portfolioType],
+    );
     const projects = activeItem?.projects || null;
-    const selectedProject = useMemo(() => projects?.find((project) => project.id === selectedProjectID) || projects?.[0] || null, [projects, selectedProjectID]);
+    const selectedProject = useMemo(
+        () => projects?.find((project) => project.id === selectedProjectID) || projects?.[0] || null,
+        [projects, selectedProjectID],
+    );
 
     // Обновление выбранного проекта при инициализации
     useEffect(() => {
@@ -37,17 +47,23 @@ export const Portfolio: React.FC = () => {
         }
     }, [selectedProject, selectedProjectID, setSelectedProjectID]);
 
-    const handlePortfolioTypeClick = useCallback((itemType: SKILLS_TYPE) => {
-        const activeTypeObj = portfolioData.find((item) => item.type === itemType);
-        const projectId = activeTypeObj?.projects?.[0]?.id || null;
-        
-        setPortfolioType(itemType);
-        setSelectedProjectID(projectId);
-    }, [portfolioData, setPortfolioType, setSelectedProjectID]);
+    const handlePortfolioTypeClick = useCallback(
+        (itemType: SKILLS_TYPE) => {
+            const activeTypeObj = portfolioData.find((item) => item.type === itemType);
+            const projectId = activeTypeObj?.projects?.[0]?.id || null;
 
-    const handlePortfolioProjectClick = useCallback((id: string) => {
-        setSelectedProjectID(id);
-    }, [setSelectedProjectID]);
+            setPortfolioType(itemType);
+            setSelectedProjectID(projectId);
+        },
+        [portfolioData, setPortfolioType, setSelectedProjectID],
+    );
+
+    const handlePortfolioProjectClick = useCallback(
+        (id: string) => {
+            setSelectedProjectID(id);
+        },
+        [setSelectedProjectID],
+    );
 
     return (
         <section className="g-outer section-portfolio" aria-labelledby={ID.PORTFOLIO}>
@@ -56,10 +72,10 @@ export const Portfolio: React.FC = () => {
 
                 <div
                     className={classNames('portfolio', {
-                        'portfolio_management': portfolioType === SKILLS_TYPE.MANAGEMENT,
-                        'portfolio_programming': portfolioType === SKILLS_TYPE.PROGRAMMING,
-                        'portfolio_blogging': portfolioType === SKILLS_TYPE.BLOGGING,
-                        'portfolio_consulting': portfolioType === SKILLS_TYPE.CONSULTING,
+                        portfolio_management: portfolioType === SKILLS_TYPE.MANAGEMENT,
+                        portfolio_programming: portfolioType === SKILLS_TYPE.PROGRAMMING,
+                        portfolio_blogging: portfolioType === SKILLS_TYPE.BLOGGING,
+                        portfolio_consulting: portfolioType === SKILLS_TYPE.CONSULTING,
                     })}
                 >
                     <div className="portfolio__column portfolio__column_order-1">
@@ -76,10 +92,7 @@ export const Portfolio: React.FC = () => {
                                 onChange={(event) => handlePortfolioTypeClick(event.target.value as SKILLS_TYPE)}
                             >
                                 {portfolioData.map((portfolioMainTab) => (
-                                    <option
-                                        key={portfolioMainTab.type}
-                                        value={portfolioMainTab.type}
-                                    >
+                                    <option key={portfolioMainTab.type} value={portfolioMainTab.type}>
                                         {portfolioMainTab.label}
                                     </option>
                                 ))}
@@ -117,10 +130,7 @@ export const Portfolio: React.FC = () => {
                                         onChange={(event) => handlePortfolioProjectClick(event.target.value)}
                                     >
                                         {projects.map((project) => (
-                                            <option
-                                                key={project.id}
-                                                value={project.id}
-                                            >
+                                            <option key={project.id} value={project.id}>
                                                 {project.label}
                                             </option>
                                         ))}
@@ -145,9 +155,7 @@ export const Portfolio: React.FC = () => {
                     )}
 
                     <div className="portfolio__column portfolio__column_order-3">
-                        <div className="portfolio__column-heading">
-                            {t('portfolio.subheading.details')}
-                        </div>
+                        <div className="portfolio__column-heading">{t('portfolio.subheading.details')}</div>
 
                         {selectedProject && <PortfolioProjectMemo project={selectedProject} />}
                         {activeItem?.content && <PortfolioContentMemo item={activeItem} />}

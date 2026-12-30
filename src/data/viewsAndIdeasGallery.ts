@@ -1,61 +1,54 @@
-import { TFunction } from 'i18next';
-
-import { TImageModel } from '../models';
-import { VIEWS_AND_IDEAS } from './ids';
-
-import views_and_ideas_id_1_preview_webp from '../assets/views-and-ideas/views_and_ideas_id_1_preview_200x134.webp';
-import views_and_ideas_id_1_preview_jpg from '../assets/views-and-ideas/views_and_ideas_id_1_preview_200x134.jpg';
-import views_and_ideas_id_1_previewRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_1_previewRetina_400x269.webp';
-import views_and_ideas_id_1_previewRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_1_previewRetina_400x269.jpg';
-import views_and_ideas_id_1_original_webp from '../assets/views-and-ideas/views_and_ideas_id_1_original_600x404.webp';
+import type { TFunction } from 'i18next';
 import views_and_ideas_id_1_original_jpg from '../assets/views-and-ideas/views_and_ideas_id_1_original_600x404.jpg';
-import views_and_ideas_id_1_originalRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_1_originalRetina_1200x808.webp';
+import views_and_ideas_id_1_original_webp from '../assets/views-and-ideas/views_and_ideas_id_1_original_600x404.webp';
 import views_and_ideas_id_1_originalRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_1_originalRetina_1200x808.jpg';
-
-import views_and_ideas_id_2_preview_webp from '../assets/views-and-ideas/views_and_ideas_id_2_preview_200x108.webp';
-import views_and_ideas_id_2_preview_jpg from '../assets/views-and-ideas/views_and_ideas_id_2_preview_200x108.jpg';
-import views_and_ideas_id_2_previewRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_2_previewRetina_400x217.webp';
-import views_and_ideas_id_2_previewRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_2_previewRetina_400x217.jpg';
-import views_and_ideas_id_2_original_webp from '../assets/views-and-ideas/views_and_ideas_id_2_original_600x326.webp';
+import views_and_ideas_id_1_originalRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_1_originalRetina_1200x808.webp';
+import views_and_ideas_id_1_preview_jpg from '../assets/views-and-ideas/views_and_ideas_id_1_preview_200x134.jpg';
+import views_and_ideas_id_1_preview_webp from '../assets/views-and-ideas/views_and_ideas_id_1_preview_200x134.webp';
+import views_and_ideas_id_1_previewRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_1_previewRetina_400x269.jpg';
+import views_and_ideas_id_1_previewRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_1_previewRetina_400x269.webp';
 import views_and_ideas_id_2_original_jpg from '../assets/views-and-ideas/views_and_ideas_id_2_original_600x326.jpg';
-import views_and_ideas_id_2_originalRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_2_originalRetina_1200x653.webp';
+import views_and_ideas_id_2_original_webp from '../assets/views-and-ideas/views_and_ideas_id_2_original_600x326.webp';
 import views_and_ideas_id_2_originalRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_2_originalRetina_1200x653.jpg';
-
-import views_and_ideas_id_3_preview_webp from '../assets/views-and-ideas/views_and_ideas_id_3_preview_200x116.webp';
-import views_and_ideas_id_3_preview_jpg from '../assets/views-and-ideas/views_and_ideas_id_3_preview_200x116.jpg';
-import views_and_ideas_id_3_previewRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_3_previewRetina_400x233.webp';
-import views_and_ideas_id_3_previewRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_3_previewRetina_400x233.jpg';
-import views_and_ideas_id_3_original_webp from '../assets/views-and-ideas/views_and_ideas_id_3_original_600x350.webp';
+import views_and_ideas_id_2_originalRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_2_originalRetina_1200x653.webp';
+import views_and_ideas_id_2_preview_jpg from '../assets/views-and-ideas/views_and_ideas_id_2_preview_200x108.jpg';
+import views_and_ideas_id_2_preview_webp from '../assets/views-and-ideas/views_and_ideas_id_2_preview_200x108.webp';
+import views_and_ideas_id_2_previewRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_2_previewRetina_400x217.jpg';
+import views_and_ideas_id_2_previewRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_2_previewRetina_400x217.webp';
 import views_and_ideas_id_3_original_jpg from '../assets/views-and-ideas/views_and_ideas_id_3_original_600x350.jpg';
-import views_and_ideas_id_3_originalRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_3_originalRetina_1200x701.webp';
+import views_and_ideas_id_3_original_webp from '../assets/views-and-ideas/views_and_ideas_id_3_original_600x350.webp';
 import views_and_ideas_id_3_originalRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_3_originalRetina_1200x701.jpg';
-
-import views_and_ideas_id_4_preview_webp from '../assets/views-and-ideas/views_and_ideas_id_4_preview_200x112.webp';
-import views_and_ideas_id_4_preview_jpg from '../assets/views-and-ideas/views_and_ideas_id_4_preview_200x112.jpg';
-import views_and_ideas_id_4_previewRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_4_previewRetina_400x225.webp';
-import views_and_ideas_id_4_previewRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_4_previewRetina_400x225.jpg';
-import views_and_ideas_id_4_original_webp from '../assets/views-and-ideas/views_and_ideas_id_4_original_600x337.webp';
+import views_and_ideas_id_3_originalRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_3_originalRetina_1200x701.webp';
+import views_and_ideas_id_3_preview_jpg from '../assets/views-and-ideas/views_and_ideas_id_3_preview_200x116.jpg';
+import views_and_ideas_id_3_preview_webp from '../assets/views-and-ideas/views_and_ideas_id_3_preview_200x116.webp';
+import views_and_ideas_id_3_previewRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_3_previewRetina_400x233.jpg';
+import views_and_ideas_id_3_previewRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_3_previewRetina_400x233.webp';
 import views_and_ideas_id_4_original_jpg from '../assets/views-and-ideas/views_and_ideas_id_4_original_600x337.jpg';
-import views_and_ideas_id_4_originalRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_4_originalRetina_1200x675.webp';
+import views_and_ideas_id_4_original_webp from '../assets/views-and-ideas/views_and_ideas_id_4_original_600x337.webp';
 import views_and_ideas_id_4_originalRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_4_originalRetina_1200x675.jpg';
-
-import views_and_ideas_id_5_preview_webp from '../assets/views-and-ideas/views_and_ideas_id_5_preview_200x112.webp';
-import views_and_ideas_id_5_preview_jpg from '../assets/views-and-ideas/views_and_ideas_id_5_preview_200x112.jpg';
-import views_and_ideas_id_5_previewRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_5_previewRetina_400x225.webp';
-import views_and_ideas_id_5_previewRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_5_previewRetina_400x225.jpg';
-import views_and_ideas_id_5_original_webp from '../assets/views-and-ideas/views_and_ideas_id_5_original_600x337.webp';
+import views_and_ideas_id_4_originalRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_4_originalRetina_1200x675.webp';
+import views_and_ideas_id_4_preview_jpg from '../assets/views-and-ideas/views_and_ideas_id_4_preview_200x112.jpg';
+import views_and_ideas_id_4_preview_webp from '../assets/views-and-ideas/views_and_ideas_id_4_preview_200x112.webp';
+import views_and_ideas_id_4_previewRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_4_previewRetina_400x225.jpg';
+import views_and_ideas_id_4_previewRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_4_previewRetina_400x225.webp';
 import views_and_ideas_id_5_original_jpg from '../assets/views-and-ideas/views_and_ideas_id_5_original_600x337.jpg';
-import views_and_ideas_id_5_originalRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_5_originalRetina_1200x675.webp';
+import views_and_ideas_id_5_original_webp from '../assets/views-and-ideas/views_and_ideas_id_5_original_600x337.webp';
 import views_and_ideas_id_5_originalRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_5_originalRetina_1200x675.jpg';
-
-import views_and_ideas_id_6_preview_webp from '../assets/views-and-ideas/views_and_ideas_id_6_preview_200x93.webp';
-import views_and_ideas_id_6_preview_jpg from '../assets/views-and-ideas/views_and_ideas_id_6_preview_200x93.jpg';
-import views_and_ideas_id_6_previewRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_6_previewRetina_400x187.webp';
-import views_and_ideas_id_6_previewRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_6_previewRetina_400x187.jpg';
-import views_and_ideas_id_6_original_webp from '../assets/views-and-ideas/views_and_ideas_id_6_original_600x281.webp';
+import views_and_ideas_id_5_originalRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_5_originalRetina_1200x675.webp';
+import views_and_ideas_id_5_preview_jpg from '../assets/views-and-ideas/views_and_ideas_id_5_preview_200x112.jpg';
+import views_and_ideas_id_5_preview_webp from '../assets/views-and-ideas/views_and_ideas_id_5_preview_200x112.webp';
+import views_and_ideas_id_5_previewRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_5_previewRetina_400x225.jpg';
+import views_and_ideas_id_5_previewRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_5_previewRetina_400x225.webp';
 import views_and_ideas_id_6_original_jpg from '../assets/views-and-ideas/views_and_ideas_id_6_original_600x281.jpg';
-import views_and_ideas_id_6_originalRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_6_originalRetina_1200x563.webp';
+import views_and_ideas_id_6_original_webp from '../assets/views-and-ideas/views_and_ideas_id_6_original_600x281.webp';
 import views_and_ideas_id_6_originalRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_6_originalRetina_1200x563.jpg';
+import views_and_ideas_id_6_originalRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_6_originalRetina_1200x563.webp';
+import views_and_ideas_id_6_preview_jpg from '../assets/views-and-ideas/views_and_ideas_id_6_preview_200x93.jpg';
+import views_and_ideas_id_6_preview_webp from '../assets/views-and-ideas/views_and_ideas_id_6_preview_200x93.webp';
+import views_and_ideas_id_6_previewRetina_jpg from '../assets/views-and-ideas/views_and_ideas_id_6_previewRetina_400x187.jpg';
+import views_and_ideas_id_6_previewRetina_webp from '../assets/views-and-ideas/views_and_ideas_id_6_previewRetina_400x187.webp';
+import type { TImageModel } from '../models';
+import { VIEWS_AND_IDEAS } from './ids';
 
 export const getGallery = (t: TFunction): Record<string, TImageModel> => ({
     [VIEWS_AND_IDEAS.Id1]: {
@@ -274,4 +267,4 @@ export const getGallery = (t: TFunction): Record<string, TImageModel> => ({
             },
         },
     },
-})
+});

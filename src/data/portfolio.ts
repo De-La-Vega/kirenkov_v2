@@ -1,21 +1,16 @@
-
-import { TFunction } from 'i18next';
-import { faTasks } from '@fortawesome/free-solid-svg-icons/faTasks';
-import { faLaptopCode } from '@fortawesome/free-solid-svg-icons/faLaptopCode';
-import { faFilm } from '@fortawesome/free-solid-svg-icons/faFilm';
 import { faChalkboardTeacher } from '@fortawesome/free-solid-svg-icons/faChalkboardTeacher';
-
-import { TPortfolioItem, TProject, TContentItem } from '../models';
-import { SKILLS_TYPE } from '../enums';
-
-import { getGallery } from'./portfolioGallery';
-
+import { faFilm } from '@fortawesome/free-solid-svg-icons/faFilm';
+import { faLaptopCode } from '@fortawesome/free-solid-svg-icons/faLaptopCode';
+import { faTasks } from '@fortawesome/free-solid-svg-icons/faTasks';
+import type { TFunction } from 'i18next';
 // Blogging
 import blogging_1 from '../assets/portfolio/blogging-1.mp4';
 import blogging_2 from '../assets/portfolio/blogging-2.mp4';
 import blogging_3 from '../assets/portfolio/blogging-3.mp4';
-
 import yt_thumbnail from '../assets/portfolio/thumbnail-portfolio.jpeg';
+import { SKILLS_TYPE } from '../enums';
+import type { TContentItem, TPortfolioItem, TProject } from '../models';
+import { getGallery } from './portfolioGallery';
 
 export const getPortfolioData = (t: TFunction): TPortfolioItem[] => [
     {
@@ -43,7 +38,7 @@ export const getPortfolioData = (t: TFunction): TPortfolioItem[] => [
             { id: blogging_1, width: 200, height: 355 },
             { id: blogging_2, width: 200, height: 355 },
             { id: blogging_3, width: 200, height: 355 },
-        ]
+        ],
     },
     {
         id: SKILLS_TYPE.CONSULTING,

@@ -1,9 +1,9 @@
-import React, { Fragment } from 'react';
-import { useTranslation, Trans } from 'react-i18next';
-
-import { YouTubeVideo } from '../../components/YouTubeVideo';
+import type React from 'react';
+import { Fragment } from 'react';
+import { Trans, useTranslation } from 'react-i18next';
 import { GalleryWrapper } from '../../components/GalleryWrapper';
-import { TPortfolioItem } from '../../models';
+import { YouTubeVideo } from '../../components/YouTubeVideo';
+import type { TPortfolioItem } from '../../models';
 
 import './index.scss';
 
@@ -26,7 +26,11 @@ export const PortfolioContent: React.FC<TProps> = ({ item }) => {
                         <Fragment key={`${type}-container-${contentItemIndex}`}>
                             <div className="text-subheading">{contentItem.label}</div>
 
-                            {contentItem.text.map((text, textIndex) => <p key={`${type}-text-${textIndex}`}><Trans i18nKey={text} /></p>)}
+                            {contentItem.text.map((text, textIndex) => (
+                                <p key={`${type}-text-${textIndex}`}>
+                                    <Trans i18nKey={text} />
+                                </p>
+                            ))}
                         </Fragment>
                     ))}
                 </div>
@@ -45,5 +49,5 @@ export const PortfolioContent: React.FC<TProps> = ({ item }) => {
                 </div>
             )}
         </div>
-    )
+    );
 };

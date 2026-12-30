@@ -1,7 +1,8 @@
-import React, { useMemo } from 'react';
+import type React from 'react';
+import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { LOCAL_STORAGE_KEY, LANGUAGE } from '../../enums';
+import { LANGUAGE, LOCAL_STORAGE_KEY } from '../../enums';
 import { Switcher } from '../Switcher';
 
 export const LanguageSwitcher: React.FC = () => {
@@ -13,10 +14,21 @@ export const LanguageSwitcher: React.FC = () => {
         localStorage.setItem(LOCAL_STORAGE_KEY.APP_LANGUAGE, language);
     };
 
-    const options = useMemo(() => [
-        { value: LANGUAGE.RU, labelKey: 'systemInformation.language.ru', isActive: currentLanguage === LANGUAGE.RU },
-        { value: LANGUAGE.EN, labelKey: 'systemInformation.language.en', isActive: currentLanguage === LANGUAGE.EN },
-    ], [currentLanguage]);
+    const options = useMemo(
+        () => [
+            {
+                value: LANGUAGE.RU,
+                labelKey: 'systemInformation.language.ru',
+                isActive: currentLanguage === LANGUAGE.RU,
+            },
+            {
+                value: LANGUAGE.EN,
+                labelKey: 'systemInformation.language.en',
+                isActive: currentLanguage === LANGUAGE.EN,
+            },
+        ],
+        [currentLanguage],
+    );
 
     return <Switcher labelKey="systemInformation.language.label" options={options} onChange={handleChange} />;
 };

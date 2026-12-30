@@ -1,13 +1,13 @@
-import React from 'react';
-import { Gallery, Item } from 'react-photoswipe-gallery'
+import type React from 'react';
+import { Gallery, Item } from 'react-photoswipe-gallery';
 
-import { TImageModel } from '../../models';
+import type { TImageModel } from '../../models';
 import Image from '../Image';
 
 type TProps = {
     data: TImageModel[];
     itemClassName?: string;
-}
+};
 
 export const GalleryWrapper: React.FC<TProps> = ({ data, itemClassName }) => (
     <Gallery>
@@ -20,14 +20,7 @@ export const GalleryWrapper: React.FC<TProps> = ({ data, itemClassName }) => (
                 width={image.original.width}
                 height={image.original.height}
             >
-            {({ ref, open }) => (
-                <Image
-                    className={itemClassName}
-                    ref={ref}
-                    imageObj={image}
-                    onClick={open}
-                />
-            )}
+                {({ ref, open }) => <Image className={itemClassName} ref={ref} imageObj={image} onClick={open} />}
             </Item>
         ))}
     </Gallery>

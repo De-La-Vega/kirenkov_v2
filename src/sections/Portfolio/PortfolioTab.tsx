@@ -1,7 +1,8 @@
-import React, { memo } from 'react';
+import type { IconDefinition } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { IconDefinition } from '@fortawesome/free-solid-svg-icons';
 import classNames from 'classnames';
+import type React from 'react';
+import { memo } from 'react';
 
 import { Badges } from '../../components/Badges';
 import { SKILLS_TYPE } from '../../enums';
@@ -36,13 +37,9 @@ const PortfolioTab: React.FC<TProps> = memo(({ label, onClick, isActive, icon, i
             </span>
         )}
         <span className="portfolio-tab__label-and-badge">
-            <span className="portfolio-tab__label">
-                {label}
-            </span>
+            <span className="portfolio-tab__label">{label}</span>
 
-            {classification && (
-                <Badges list={classification} />
-            )}
+            {classification && <Badges list={classification} />}
         </span>
     </button>
 ));

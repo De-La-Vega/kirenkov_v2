@@ -1,10 +1,10 @@
-import React, { useMemo } from 'react';
+import type React from 'react';
+import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { GalleryWrapper } from '../../components/GalleryWrapper';
-import { TProject } from '../../models';
-
 import { getGallery } from '../../data/portfolioGallery';
+import type { TProject } from '../../models';
 
 import './index.scss';
 
@@ -39,12 +39,16 @@ export const PortfolioProject: React.FC<TProps> = ({ project }) => {
 
             <div className="text-subheading">{t('portfolio.project.completed-objectives')}</div>
             <ol className="portfolio-project__completed-objectives">
-                {completedObjectives.map((completedObjective, index) => <li key={index}>{completedObjective}</li>)}
+                {completedObjectives.map((completedObjective, index) => (
+                    <li key={index}>{completedObjective}</li>
+                ))}
             </ol>
 
             <div className="text-subheading">{t('portfolio.project.technologiesAndTools')}</div>
             <ul>
-                {technologiesAndTools.map((item, index) => <li key={index}>{item}</li>)}
+                {technologiesAndTools.map((item, index) => (
+                    <li key={index}>{item}</li>
+                ))}
             </ul>
 
             {imageGallery && imageGallery.length > 0 && (
@@ -56,5 +60,5 @@ export const PortfolioProject: React.FC<TProps> = ({ project }) => {
                 </>
             )}
         </div>
-    )
+    );
 };

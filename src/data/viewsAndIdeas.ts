@@ -1,10 +1,8 @@
+import type { TFunction } from 'i18next';
 
-import { TFunction } from 'i18next';
-
-import { TViewsAndIdeasItem } from '../models';
-
-import { getGallery } from'./viewsAndIdeasGallery';
+import type { TViewsAndIdeasItem } from '../models';
 import { VIEWS_AND_IDEAS } from './ids';
+import { getGallery } from './viewsAndIdeasGallery';
 
 export const getViewsAndIdeasData = (t: TFunction): TViewsAndIdeasItem[] => [
     {
@@ -33,11 +31,7 @@ export const getViewsAndIdeasData = (t: TFunction): TViewsAndIdeasItem[] => [
         id: VIEWS_AND_IDEAS.Id3,
         link: 'https://vitaliy-kirenkov.medium.com/sliding-underline-in-navigation-b95399fc4601',
         label: t(`viewsAndIdeas.list.${VIEWS_AND_IDEAS.Id3}.label`),
-        tags: [
-            t('viewsAndIdeas.tags.development'),
-            t('viewsAndIdeas.tags.ui'),
-            t('viewsAndIdeas.tags.article'),
-        ],
+        tags: [t('viewsAndIdeas.tags.development'), t('viewsAndIdeas.tags.ui'), t('viewsAndIdeas.tags.article')],
         image: getGallery(t)[VIEWS_AND_IDEAS.Id3],
     },
     {

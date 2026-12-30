@@ -1,16 +1,16 @@
-import React from 'react';
-import classNames from 'classnames';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faYoutube } from '@fortawesome/free-brands-svg-icons/faYoutube';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import classNames from 'classnames';
+import type React from 'react';
 
-import { TVideo } from '../../models';
+import type { TVideo } from '../../models';
 
 import './index.scss';
 
 type TProps = {
     video: TVideo;
     className?: string;
-}
+};
 
 export const YouTubePreview: React.FC<TProps> = ({ video, className }) => (
     <a

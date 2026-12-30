@@ -1,13 +1,13 @@
-import { IconDefinition } from '@fortawesome/free-solid-svg-icons';
+import type { IconDefinition } from '@fortawesome/free-solid-svg-icons';
 
-import { TIMELINE_ITEM_POSITION, SKILLS_TYPE, TIMELINE_INFORMATION_TYPE } from './enums';
+import type { SKILLS_TYPE, TIMELINE_INFORMATION_TYPE, TIMELINE_ITEM_POSITION } from './enums';
 
 export type TVideo = {
     id: string;
     thumbnail?: string;
     width: number;
     height: number;
-}
+};
 
 export type TTimelineItem = {
     id: string;
@@ -36,7 +36,7 @@ export type TProject = {
     tools: string[];
     imageGalleryKeys?: string[];
     classification: string[];
-}
+};
 
 type TItemCommon = {
     id: string;
@@ -44,12 +44,12 @@ type TItemCommon = {
     label: string;
     image?: TImageModel;
     icon: IconDefinition;
-}
+};
 
 export type TContentItem = {
     label: string;
     text: string[];
-}
+};
 
 export type TSkillsItem = {
     content: TContentItem[];
@@ -73,22 +73,22 @@ export type TViewsAndIdeasItem = {
     link: string;
     image: TImageModel;
     label: string;
-    tags: string[]
+    tags: string[];
 };
 
 type TImageSizes = {
     width: number;
     height: number;
-}
+};
 
 type TImageSources = {
     webp: string;
     jpg: string;
-}
-  
+};
+
 type ImageVersion = {
     sources: TImageSources;
-} & TImageSizes
+} & TImageSizes;
 
 export type TImageModel = {
     id: string; // Уникальный идентификатор изображения
@@ -97,4 +97,4 @@ export type TImageModel = {
     previewRetina: ImageVersion; // Превью версия для Retina экранов
     original: ImageVersion; // Увеличенная версия для обычных экранов
     originalRetina: ImageVersion; // Увеличенная версия для Retina экранов
-}
+};

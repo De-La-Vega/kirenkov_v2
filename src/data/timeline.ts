@@ -1,15 +1,13 @@
-import { TFunction } from 'i18next';
-import { faUmbrellaBeach } from '@fortawesome/free-solid-svg-icons/faUmbrellaBeach';
 import { faRoute } from '@fortawesome/free-solid-svg-icons/faRoute';
+import { faUmbrellaBeach } from '@fortawesome/free-solid-svg-icons/faUmbrellaBeach';
 import { faUserFriends } from '@fortawesome/free-solid-svg-icons/faUserFriends';
 import { faWheelchair } from '@fortawesome/free-solid-svg-icons/faWheelchair';
-
-import { TTimelineItem } from '../models';
+import type { TFunction } from 'i18next';
+import yt_thumbnail from '../assets/timeline-photos/thumbnail-defa.jpeg';
 import { TIMELINE_INFORMATION_TYPE, TIMELINE_ITEM_POSITION } from '../enums';
+import type { TTimelineItem } from '../models';
 import { translateObject } from '../utils';
 import { TIMELINE } from './ids';
-
-import yt_thumbnail from '../assets/timeline-photos/thumbnail-defa.jpeg';
 
 import { getGallery } from './timelineGallery';
 
@@ -82,7 +80,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 1,
         image: getGallery(t)[TIMELINE.Id8],
-    },    
+    },
     {
         id: TIMELINE.Id12,
         dateRange: [1988, 1994],

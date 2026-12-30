@@ -1,197 +1,174 @@
-import { TFunction } from 'i18next';
-
-import { TImageModel } from '../models';
-
-import { TIMELINE } from './ids';
-
-import timeline_id_1_preview_webp from '../assets/timeline-photos/timeline_id_1_preview_200x300.webp';
-import timeline_id_1_preview_jpg from '../assets/timeline-photos/timeline_id_1_preview_200x300.jpg';
-import timeline_id_1_previewRetina_webp from '../assets/timeline-photos/timeline_id_1_previewRetina_400x600.webp';
-import timeline_id_1_previewRetina_jpg from '../assets/timeline-photos/timeline_id_1_previewRetina_400x600.jpg';
-import timeline_id_1_original_webp from '../assets/timeline-photos/timeline_id_1_original_600x900.webp';
+import type { TFunction } from 'i18next';
 import timeline_id_1_original_jpg from '../assets/timeline-photos/timeline_id_1_original_600x900.jpg';
-import timeline_id_1_originalRetina_webp from '../assets/timeline-photos/timeline_id_1_originalRetina_1200x1800.webp';
+import timeline_id_1_original_webp from '../assets/timeline-photos/timeline_id_1_original_600x900.webp';
 import timeline_id_1_originalRetina_jpg from '../assets/timeline-photos/timeline_id_1_originalRetina_1200x1800.jpg';
-
-import timeline_id_2_preview_webp from '../assets/timeline-photos/timeline_id_2_preview_200x266.webp';
-import timeline_id_2_preview_jpg from '../assets/timeline-photos/timeline_id_2_preview_200x266.jpg';
-import timeline_id_2_previewRetina_webp from '../assets/timeline-photos/timeline_id_2_previewRetina_400x533.webp';
-import timeline_id_2_previewRetina_jpg from '../assets/timeline-photos/timeline_id_2_previewRetina_400x533.jpg';
-import timeline_id_2_original_webp from '../assets/timeline-photos/timeline_id_2_original_600x800.webp';
+import timeline_id_1_originalRetina_webp from '../assets/timeline-photos/timeline_id_1_originalRetina_1200x1800.webp';
+import timeline_id_1_preview_jpg from '../assets/timeline-photos/timeline_id_1_preview_200x300.jpg';
+import timeline_id_1_preview_webp from '../assets/timeline-photos/timeline_id_1_preview_200x300.webp';
+import timeline_id_1_previewRetina_jpg from '../assets/timeline-photos/timeline_id_1_previewRetina_400x600.jpg';
+import timeline_id_1_previewRetina_webp from '../assets/timeline-photos/timeline_id_1_previewRetina_400x600.webp';
 import timeline_id_2_original_jpg from '../assets/timeline-photos/timeline_id_2_original_600x800.jpg';
-import timeline_id_2_originalRetina_webp from '../assets/timeline-photos/timeline_id_2_originalRetina_1200x1600.webp';
+import timeline_id_2_original_webp from '../assets/timeline-photos/timeline_id_2_original_600x800.webp';
 import timeline_id_2_originalRetina_jpg from '../assets/timeline-photos/timeline_id_2_originalRetina_1200x1600.jpg';
-
-import timeline_id_3_preview_webp from '../assets/timeline-photos/timeline_id_3_preview_200x150.webp';
-import timeline_id_3_preview_jpg from '../assets/timeline-photos/timeline_id_3_preview_200x150.jpg';
-import timeline_id_3_previewRetina_webp from '../assets/timeline-photos/timeline_id_3_previewRetina_400x301.webp';
-import timeline_id_3_previewRetina_jpg from '../assets/timeline-photos/timeline_id_3_previewRetina_400x301.jpg';
-import timeline_id_3_original_webp from '../assets/timeline-photos/timeline_id_3_original_600x451.webp';
+import timeline_id_2_originalRetina_webp from '../assets/timeline-photos/timeline_id_2_originalRetina_1200x1600.webp';
+import timeline_id_2_preview_jpg from '../assets/timeline-photos/timeline_id_2_preview_200x266.jpg';
+import timeline_id_2_preview_webp from '../assets/timeline-photos/timeline_id_2_preview_200x266.webp';
+import timeline_id_2_previewRetina_jpg from '../assets/timeline-photos/timeline_id_2_previewRetina_400x533.jpg';
+import timeline_id_2_previewRetina_webp from '../assets/timeline-photos/timeline_id_2_previewRetina_400x533.webp';
 import timeline_id_3_original_jpg from '../assets/timeline-photos/timeline_id_3_original_600x451.jpg';
-import timeline_id_3_originalRetina_webp from '../assets/timeline-photos/timeline_id_3_originalRetina_1200x903.webp';
+import timeline_id_3_original_webp from '../assets/timeline-photos/timeline_id_3_original_600x451.webp';
 import timeline_id_3_originalRetina_jpg from '../assets/timeline-photos/timeline_id_3_originalRetina_1200x903.jpg';
-
-import timeline_id_6_preview_webp from '../assets/timeline-photos/timeline_id_6_preview_200x150.webp';
-import timeline_id_6_preview_jpg from '../assets/timeline-photos/timeline_id_6_preview_200x150.jpg';
-import timeline_id_6_previewRetina_webp from '../assets/timeline-photos/timeline_id_6_previewRetina_400x300.webp';
-import timeline_id_6_previewRetina_jpg from '../assets/timeline-photos/timeline_id_6_previewRetina_400x300.jpg';
-import timeline_id_6_original_webp from '../assets/timeline-photos/timeline_id_6_original_600x450.webp';
+import timeline_id_3_originalRetina_webp from '../assets/timeline-photos/timeline_id_3_originalRetina_1200x903.webp';
+import timeline_id_3_preview_jpg from '../assets/timeline-photos/timeline_id_3_preview_200x150.jpg';
+import timeline_id_3_preview_webp from '../assets/timeline-photos/timeline_id_3_preview_200x150.webp';
+import timeline_id_3_previewRetina_jpg from '../assets/timeline-photos/timeline_id_3_previewRetina_400x301.jpg';
+import timeline_id_3_previewRetina_webp from '../assets/timeline-photos/timeline_id_3_previewRetina_400x301.webp';
 import timeline_id_6_original_jpg from '../assets/timeline-photos/timeline_id_6_original_600x450.jpg';
-import timeline_id_6_originalRetina_webp from '../assets/timeline-photos/timeline_id_6_originalRetina_1200x900.webp';
+import timeline_id_6_original_webp from '../assets/timeline-photos/timeline_id_6_original_600x450.webp';
 import timeline_id_6_originalRetina_jpg from '../assets/timeline-photos/timeline_id_6_originalRetina_1200x900.jpg';
-
-import timeline_id_7_preview_webp from '../assets/timeline-photos/timeline_id_7_preview_200x150.webp';
-import timeline_id_7_preview_jpg from '../assets/timeline-photos/timeline_id_7_preview_200x150.jpg';
-import timeline_id_7_previewRetina_webp from '../assets/timeline-photos/timeline_id_7_previewRetina_400x300.webp';
-import timeline_id_7_previewRetina_jpg from '../assets/timeline-photos/timeline_id_7_previewRetina_400x300.jpg';
-import timeline_id_7_original_webp from '../assets/timeline-photos/timeline_id_7_original_600x450.webp';
+import timeline_id_6_originalRetina_webp from '../assets/timeline-photos/timeline_id_6_originalRetina_1200x900.webp';
+import timeline_id_6_preview_jpg from '../assets/timeline-photos/timeline_id_6_preview_200x150.jpg';
+import timeline_id_6_preview_webp from '../assets/timeline-photos/timeline_id_6_preview_200x150.webp';
+import timeline_id_6_previewRetina_jpg from '../assets/timeline-photos/timeline_id_6_previewRetina_400x300.jpg';
+import timeline_id_6_previewRetina_webp from '../assets/timeline-photos/timeline_id_6_previewRetina_400x300.webp';
 import timeline_id_7_original_jpg from '../assets/timeline-photos/timeline_id_7_original_600x450.jpg';
-import timeline_id_7_originalRetina_webp from '../assets/timeline-photos/timeline_id_7_originalRetina_1200x900.webp';
+import timeline_id_7_original_webp from '../assets/timeline-photos/timeline_id_7_original_600x450.webp';
 import timeline_id_7_originalRetina_jpg from '../assets/timeline-photos/timeline_id_7_originalRetina_1200x900.jpg';
-
-import timeline_id_8_preview_webp from '../assets/timeline-photos/timeline_id_8_preview_200x200.webp';
-import timeline_id_8_preview_jpg from '../assets/timeline-photos/timeline_id_8_preview_200x200.jpg';
-import timeline_id_8_previewRetina_webp from '../assets/timeline-photos/timeline_id_8_previewRetina_400x400.webp';
-import timeline_id_8_previewRetina_jpg from '../assets/timeline-photos/timeline_id_8_previewRetina_400x400.jpg';
-import timeline_id_8_original_webp from '../assets/timeline-photos/timeline_id_8_original_600x600.webp';
+import timeline_id_7_originalRetina_webp from '../assets/timeline-photos/timeline_id_7_originalRetina_1200x900.webp';
+import timeline_id_7_preview_jpg from '../assets/timeline-photos/timeline_id_7_preview_200x150.jpg';
+import timeline_id_7_preview_webp from '../assets/timeline-photos/timeline_id_7_preview_200x150.webp';
+import timeline_id_7_previewRetina_jpg from '../assets/timeline-photos/timeline_id_7_previewRetina_400x300.jpg';
+import timeline_id_7_previewRetina_webp from '../assets/timeline-photos/timeline_id_7_previewRetina_400x300.webp';
 import timeline_id_8_original_jpg from '../assets/timeline-photos/timeline_id_8_original_600x600.jpg';
-import timeline_id_8_originalRetina_webp from '../assets/timeline-photos/timeline_id_8_originalRetina_1200x1200.webp';
+import timeline_id_8_original_webp from '../assets/timeline-photos/timeline_id_8_original_600x600.webp';
 import timeline_id_8_originalRetina_jpg from '../assets/timeline-photos/timeline_id_8_originalRetina_1200x1200.jpg';
-
-import timeline_id_9_preview_webp from '../assets/timeline-photos/timeline_id_9_preview_200x66.webp';
-import timeline_id_9_preview_jpg from '../assets/timeline-photos/timeline_id_9_preview_200x66.jpg';
-import timeline_id_9_previewRetina_webp from '../assets/timeline-photos/timeline_id_9_previewRetina_400x133.webp';
-import timeline_id_9_previewRetina_jpg from '../assets/timeline-photos/timeline_id_9_previewRetina_400x133.jpg';
-import timeline_id_9_original_webp from '../assets/timeline-photos/timeline_id_9_original_600x200.webp';
+import timeline_id_8_originalRetina_webp from '../assets/timeline-photos/timeline_id_8_originalRetina_1200x1200.webp';
+import timeline_id_8_preview_jpg from '../assets/timeline-photos/timeline_id_8_preview_200x200.jpg';
+import timeline_id_8_preview_webp from '../assets/timeline-photos/timeline_id_8_preview_200x200.webp';
+import timeline_id_8_previewRetina_jpg from '../assets/timeline-photos/timeline_id_8_previewRetina_400x400.jpg';
+import timeline_id_8_previewRetina_webp from '../assets/timeline-photos/timeline_id_8_previewRetina_400x400.webp';
 import timeline_id_9_original_jpg from '../assets/timeline-photos/timeline_id_9_original_600x200.jpg';
-import timeline_id_9_originalRetina_webp from '../assets/timeline-photos/timeline_id_9_originalRetina_1200x400.webp';
+import timeline_id_9_original_webp from '../assets/timeline-photos/timeline_id_9_original_600x200.webp';
 import timeline_id_9_originalRetina_jpg from '../assets/timeline-photos/timeline_id_9_originalRetina_1200x400.jpg';
-
-import timeline_id_10_preview_webp from '../assets/timeline-photos/timeline_id_10_preview_200x150.webp';
-import timeline_id_10_preview_jpg from '../assets/timeline-photos/timeline_id_10_preview_200x150.jpg';
-import timeline_id_10_previewRetina_webp from '../assets/timeline-photos/timeline_id_10_previewRetina_400x300.webp';
-import timeline_id_10_previewRetina_jpg from '../assets/timeline-photos/timeline_id_10_previewRetina_400x300.jpg';
-import timeline_id_10_original_webp from '../assets/timeline-photos/timeline_id_10_original_600x450.webp';
+import timeline_id_9_originalRetina_webp from '../assets/timeline-photos/timeline_id_9_originalRetina_1200x400.webp';
+import timeline_id_9_preview_jpg from '../assets/timeline-photos/timeline_id_9_preview_200x66.jpg';
+import timeline_id_9_preview_webp from '../assets/timeline-photos/timeline_id_9_preview_200x66.webp';
+import timeline_id_9_previewRetina_jpg from '../assets/timeline-photos/timeline_id_9_previewRetina_400x133.jpg';
+import timeline_id_9_previewRetina_webp from '../assets/timeline-photos/timeline_id_9_previewRetina_400x133.webp';
 import timeline_id_10_original_jpg from '../assets/timeline-photos/timeline_id_10_original_600x450.jpg';
-import timeline_id_10_originalRetina_webp from '../assets/timeline-photos/timeline_id_10_originalRetina_1200x900.webp';
+import timeline_id_10_original_webp from '../assets/timeline-photos/timeline_id_10_original_600x450.webp';
 import timeline_id_10_originalRetina_jpg from '../assets/timeline-photos/timeline_id_10_originalRetina_1200x900.jpg';
-
-import timeline_id_12_preview_webp from '../assets/timeline-photos/timeline_id_12_preview_200x300.webp';
-import timeline_id_12_preview_jpg from '../assets/timeline-photos/timeline_id_12_preview_200x300.jpg';
-import timeline_id_12_previewRetina_webp from '../assets/timeline-photos/timeline_id_12_previewRetina_400x600.webp';
-import timeline_id_12_previewRetina_jpg from '../assets/timeline-photos/timeline_id_12_previewRetina_400x600.jpg';
-import timeline_id_12_original_webp from '../assets/timeline-photos/timeline_id_12_original_600x900.webp';
+import timeline_id_10_originalRetina_webp from '../assets/timeline-photos/timeline_id_10_originalRetina_1200x900.webp';
+import timeline_id_10_preview_jpg from '../assets/timeline-photos/timeline_id_10_preview_200x150.jpg';
+import timeline_id_10_preview_webp from '../assets/timeline-photos/timeline_id_10_preview_200x150.webp';
+import timeline_id_10_previewRetina_jpg from '../assets/timeline-photos/timeline_id_10_previewRetina_400x300.jpg';
+import timeline_id_10_previewRetina_webp from '../assets/timeline-photos/timeline_id_10_previewRetina_400x300.webp';
 import timeline_id_12_original_jpg from '../assets/timeline-photos/timeline_id_12_original_600x900.jpg';
-import timeline_id_12_originalRetina_webp from '../assets/timeline-photos/timeline_id_12_originalRetina_1200x1800.webp';
+import timeline_id_12_original_webp from '../assets/timeline-photos/timeline_id_12_original_600x900.webp';
 import timeline_id_12_originalRetina_jpg from '../assets/timeline-photos/timeline_id_12_originalRetina_1200x1800.jpg';
-
-import timeline_id_13_preview_webp from '../assets/timeline-photos/timeline_id_13_preview_200x266.webp';
-import timeline_id_13_preview_jpg from '../assets/timeline-photos/timeline_id_13_preview_200x266.jpg';
-import timeline_id_13_previewRetina_webp from '../assets/timeline-photos/timeline_id_13_previewRetina_400x533.webp';
-import timeline_id_13_previewRetina_jpg from '../assets/timeline-photos/timeline_id_13_previewRetina_400x533.jpg';
-import timeline_id_13_original_webp from '../assets/timeline-photos/timeline_id_13_original_600x800.webp';
+import timeline_id_12_originalRetina_webp from '../assets/timeline-photos/timeline_id_12_originalRetina_1200x1800.webp';
+import timeline_id_12_preview_jpg from '../assets/timeline-photos/timeline_id_12_preview_200x300.jpg';
+import timeline_id_12_preview_webp from '../assets/timeline-photos/timeline_id_12_preview_200x300.webp';
+import timeline_id_12_previewRetina_jpg from '../assets/timeline-photos/timeline_id_12_previewRetina_400x600.jpg';
+import timeline_id_12_previewRetina_webp from '../assets/timeline-photos/timeline_id_12_previewRetina_400x600.webp';
 import timeline_id_13_original_jpg from '../assets/timeline-photos/timeline_id_13_original_600x800.jpg';
-import timeline_id_13_originalRetina_webp from '../assets/timeline-photos/timeline_id_13_originalRetina_1200x1600.webp';
+import timeline_id_13_original_webp from '../assets/timeline-photos/timeline_id_13_original_600x800.webp';
 import timeline_id_13_originalRetina_jpg from '../assets/timeline-photos/timeline_id_13_originalRetina_1200x1600.jpg';
-
-import timeline_id_14_preview_webp from '../assets/timeline-photos/timeline_id_14_preview_200x160.webp';
-import timeline_id_14_preview_jpg from '../assets/timeline-photos/timeline_id_14_preview_200x160.jpg';
-import timeline_id_14_previewRetina_webp from '../assets/timeline-photos/timeline_id_14_previewRetina_400x320.webp';
-import timeline_id_14_previewRetina_jpg from '../assets/timeline-photos/timeline_id_14_previewRetina_400x320.jpg';
-import timeline_id_14_original_webp from '../assets/timeline-photos/timeline_id_14_original_600x480.webp';
+import timeline_id_13_originalRetina_webp from '../assets/timeline-photos/timeline_id_13_originalRetina_1200x1600.webp';
+import timeline_id_13_preview_jpg from '../assets/timeline-photos/timeline_id_13_preview_200x266.jpg';
+import timeline_id_13_preview_webp from '../assets/timeline-photos/timeline_id_13_preview_200x266.webp';
+import timeline_id_13_previewRetina_jpg from '../assets/timeline-photos/timeline_id_13_previewRetina_400x533.jpg';
+import timeline_id_13_previewRetina_webp from '../assets/timeline-photos/timeline_id_13_previewRetina_400x533.webp';
 import timeline_id_14_original_jpg from '../assets/timeline-photos/timeline_id_14_original_600x480.jpg';
-import timeline_id_14_originalRetina_webp from '../assets/timeline-photos/timeline_id_14_originalRetina_1200x960.webp';
+import timeline_id_14_original_webp from '../assets/timeline-photos/timeline_id_14_original_600x480.webp';
 import timeline_id_14_originalRetina_jpg from '../assets/timeline-photos/timeline_id_14_originalRetina_1200x960.jpg';
-
-import timeline_id_15_preview_webp from '../assets/timeline-photos/timeline_id_15_preview_200x150.webp';
-import timeline_id_15_preview_jpg from '../assets/timeline-photos/timeline_id_15_preview_200x150.jpg';
-import timeline_id_15_previewRetina_webp from '../assets/timeline-photos/timeline_id_15_previewRetina_400x300.webp';
-import timeline_id_15_previewRetina_jpg from '../assets/timeline-photos/timeline_id_15_previewRetina_400x300.jpg';
-import timeline_id_15_original_webp from '../assets/timeline-photos/timeline_id_15_original_600x450.webp';
+import timeline_id_14_originalRetina_webp from '../assets/timeline-photos/timeline_id_14_originalRetina_1200x960.webp';
+import timeline_id_14_preview_jpg from '../assets/timeline-photos/timeline_id_14_preview_200x160.jpg';
+import timeline_id_14_preview_webp from '../assets/timeline-photos/timeline_id_14_preview_200x160.webp';
+import timeline_id_14_previewRetina_jpg from '../assets/timeline-photos/timeline_id_14_previewRetina_400x320.jpg';
+import timeline_id_14_previewRetina_webp from '../assets/timeline-photos/timeline_id_14_previewRetina_400x320.webp';
 import timeline_id_15_original_jpg from '../assets/timeline-photos/timeline_id_15_original_600x450.jpg';
-import timeline_id_15_originalRetina_webp from '../assets/timeline-photos/timeline_id_15_originalRetina_1200x900.webp';
+import timeline_id_15_original_webp from '../assets/timeline-photos/timeline_id_15_original_600x450.webp';
 import timeline_id_15_originalRetina_jpg from '../assets/timeline-photos/timeline_id_15_originalRetina_1200x900.jpg';
-
-import timeline_id_18_preview_webp from '../assets/timeline-photos/timeline_id_18_preview_200x300.webp';
-import timeline_id_18_preview_jpg from '../assets/timeline-photos/timeline_id_18_preview_200x300.jpg';
-import timeline_id_18_previewRetina_webp from '../assets/timeline-photos/timeline_id_18_previewRetina_400x601.webp';
-import timeline_id_18_previewRetina_jpg from '../assets/timeline-photos/timeline_id_18_previewRetina_400x601.jpg';
-import timeline_id_18_original_webp from '../assets/timeline-photos/timeline_id_18_original_600x902.webp';
+import timeline_id_15_originalRetina_webp from '../assets/timeline-photos/timeline_id_15_originalRetina_1200x900.webp';
+import timeline_id_15_preview_jpg from '../assets/timeline-photos/timeline_id_15_preview_200x150.jpg';
+import timeline_id_15_preview_webp from '../assets/timeline-photos/timeline_id_15_preview_200x150.webp';
+import timeline_id_15_previewRetina_jpg from '../assets/timeline-photos/timeline_id_15_previewRetina_400x300.jpg';
+import timeline_id_15_previewRetina_webp from '../assets/timeline-photos/timeline_id_15_previewRetina_400x300.webp';
 import timeline_id_18_original_jpg from '../assets/timeline-photos/timeline_id_18_original_600x902.jpg';
-import timeline_id_18_originalRetina_webp from '../assets/timeline-photos/timeline_id_18_originalRetina_1200x1805.webp';
+import timeline_id_18_original_webp from '../assets/timeline-photos/timeline_id_18_original_600x902.webp';
 import timeline_id_18_originalRetina_jpg from '../assets/timeline-photos/timeline_id_18_originalRetina_1200x1805.jpg';
-
-import timeline_id_21_preview_webp from '../assets/timeline-photos/timeline_id_21_preview_200x200.webp';
-import timeline_id_21_preview_jpg from '../assets/timeline-photos/timeline_id_21_preview_200x200.jpg';
-import timeline_id_21_previewRetina_webp from '../assets/timeline-photos/timeline_id_21_previewRetina_400x400.webp';
-import timeline_id_21_previewRetina_jpg from '../assets/timeline-photos/timeline_id_21_previewRetina_400x400.jpg';
-import timeline_id_21_original_webp from '../assets/timeline-photos/timeline_id_21_original_600x600.webp';
+import timeline_id_18_originalRetina_webp from '../assets/timeline-photos/timeline_id_18_originalRetina_1200x1805.webp';
+import timeline_id_18_preview_jpg from '../assets/timeline-photos/timeline_id_18_preview_200x300.jpg';
+import timeline_id_18_preview_webp from '../assets/timeline-photos/timeline_id_18_preview_200x300.webp';
+import timeline_id_18_previewRetina_jpg from '../assets/timeline-photos/timeline_id_18_previewRetina_400x601.jpg';
+import timeline_id_18_previewRetina_webp from '../assets/timeline-photos/timeline_id_18_previewRetina_400x601.webp';
 import timeline_id_21_original_jpg from '../assets/timeline-photos/timeline_id_21_original_600x600.jpg';
-import timeline_id_21_originalRetina_webp from '../assets/timeline-photos/timeline_id_21_originalRetina_1200x1200.webp';
+import timeline_id_21_original_webp from '../assets/timeline-photos/timeline_id_21_original_600x600.webp';
 import timeline_id_21_originalRetina_jpg from '../assets/timeline-photos/timeline_id_21_originalRetina_1200x1200.jpg';
-
-import timeline_id_22_preview_webp from '../assets/timeline-photos/timeline_id_22_preview_200x200.webp';
-import timeline_id_22_preview_jpg from '../assets/timeline-photos/timeline_id_22_preview_200x200.jpg';
-import timeline_id_22_previewRetina_webp from '../assets/timeline-photos/timeline_id_22_previewRetina_400x400.webp';
-import timeline_id_22_previewRetina_jpg from '../assets/timeline-photos/timeline_id_22_previewRetina_400x400.jpg';
-import timeline_id_22_original_webp from '../assets/timeline-photos/timeline_id_22_original_600x600.webp';
+import timeline_id_21_originalRetina_webp from '../assets/timeline-photos/timeline_id_21_originalRetina_1200x1200.webp';
+import timeline_id_21_preview_jpg from '../assets/timeline-photos/timeline_id_21_preview_200x200.jpg';
+import timeline_id_21_preview_webp from '../assets/timeline-photos/timeline_id_21_preview_200x200.webp';
+import timeline_id_21_previewRetina_jpg from '../assets/timeline-photos/timeline_id_21_previewRetina_400x400.jpg';
+import timeline_id_21_previewRetina_webp from '../assets/timeline-photos/timeline_id_21_previewRetina_400x400.webp';
 import timeline_id_22_original_jpg from '../assets/timeline-photos/timeline_id_22_original_600x600.jpg';
-import timeline_id_22_originalRetina_webp from '../assets/timeline-photos/timeline_id_22_originalRetina_1200x1200.webp';
+import timeline_id_22_original_webp from '../assets/timeline-photos/timeline_id_22_original_600x600.webp';
 import timeline_id_22_originalRetina_jpg from '../assets/timeline-photos/timeline_id_22_originalRetina_1200x1200.jpg';
-
-import timeline_id_24_preview_webp from '../assets/timeline-photos/timeline_id_24_preview_200x200.webp';
-import timeline_id_24_preview_jpg from '../assets/timeline-photos/timeline_id_24_preview_200x200.jpg';
-import timeline_id_24_previewRetina_webp from '../assets/timeline-photos/timeline_id_24_previewRetina_400x400.webp';
-import timeline_id_24_previewRetina_jpg from '../assets/timeline-photos/timeline_id_24_previewRetina_400x400.jpg';
-import timeline_id_24_original_webp from '../assets/timeline-photos/timeline_id_24_original_600x600.webp';
+import timeline_id_22_originalRetina_webp from '../assets/timeline-photos/timeline_id_22_originalRetina_1200x1200.webp';
+import timeline_id_22_preview_jpg from '../assets/timeline-photos/timeline_id_22_preview_200x200.jpg';
+import timeline_id_22_preview_webp from '../assets/timeline-photos/timeline_id_22_preview_200x200.webp';
+import timeline_id_22_previewRetina_jpg from '../assets/timeline-photos/timeline_id_22_previewRetina_400x400.jpg';
+import timeline_id_22_previewRetina_webp from '../assets/timeline-photos/timeline_id_22_previewRetina_400x400.webp';
 import timeline_id_24_original_jpg from '../assets/timeline-photos/timeline_id_24_original_600x600.jpg';
-import timeline_id_24_originalRetina_webp from '../assets/timeline-photos/timeline_id_24_originalRetina_1200x1200.webp';
+import timeline_id_24_original_webp from '../assets/timeline-photos/timeline_id_24_original_600x600.webp';
 import timeline_id_24_originalRetina_jpg from '../assets/timeline-photos/timeline_id_24_originalRetina_1200x1200.jpg';
-
-import timeline_id_26_preview_webp from '../assets/timeline-photos/timeline_id_26_preview_200x133.webp';
-import timeline_id_26_preview_jpg from '../assets/timeline-photos/timeline_id_26_preview_200x133.jpg';
-import timeline_id_26_previewRetina_webp from '../assets/timeline-photos/timeline_id_26_previewRetina_400x266.webp';
-import timeline_id_26_previewRetina_jpg from '../assets/timeline-photos/timeline_id_26_previewRetina_400x266.jpg';
-import timeline_id_26_original_webp from '../assets/timeline-photos/timeline_id_26_original_600x400.webp';
+import timeline_id_24_originalRetina_webp from '../assets/timeline-photos/timeline_id_24_originalRetina_1200x1200.webp';
+import timeline_id_24_preview_jpg from '../assets/timeline-photos/timeline_id_24_preview_200x200.jpg';
+import timeline_id_24_preview_webp from '../assets/timeline-photos/timeline_id_24_preview_200x200.webp';
+import timeline_id_24_previewRetina_jpg from '../assets/timeline-photos/timeline_id_24_previewRetina_400x400.jpg';
+import timeline_id_24_previewRetina_webp from '../assets/timeline-photos/timeline_id_24_previewRetina_400x400.webp';
 import timeline_id_26_original_jpg from '../assets/timeline-photos/timeline_id_26_original_600x400.jpg';
-import timeline_id_26_originalRetina_webp from '../assets/timeline-photos/timeline_id_26_originalRetina_1200x800.webp';
+import timeline_id_26_original_webp from '../assets/timeline-photos/timeline_id_26_original_600x400.webp';
 import timeline_id_26_originalRetina_jpg from '../assets/timeline-photos/timeline_id_26_originalRetina_1200x800.jpg';
-
-import timeline_id_28_preview_webp from '../assets/timeline-photos/timeline_id_28_preview_200x227.webp';
-import timeline_id_28_preview_jpg from '../assets/timeline-photos/timeline_id_28_preview_200x227.jpg';
-import timeline_id_28_previewRetina_webp from '../assets/timeline-photos/timeline_id_28_previewRetina_400x454.webp';
-import timeline_id_28_previewRetina_jpg from '../assets/timeline-photos/timeline_id_28_previewRetina_400x454.jpg';
-import timeline_id_28_original_webp from '../assets/timeline-photos/timeline_id_28_original_600x682.webp';
+import timeline_id_26_originalRetina_webp from '../assets/timeline-photos/timeline_id_26_originalRetina_1200x800.webp';
+import timeline_id_26_preview_jpg from '../assets/timeline-photos/timeline_id_26_preview_200x133.jpg';
+import timeline_id_26_preview_webp from '../assets/timeline-photos/timeline_id_26_preview_200x133.webp';
+import timeline_id_26_previewRetina_jpg from '../assets/timeline-photos/timeline_id_26_previewRetina_400x266.jpg';
+import timeline_id_26_previewRetina_webp from '../assets/timeline-photos/timeline_id_26_previewRetina_400x266.webp';
 import timeline_id_28_original_jpg from '../assets/timeline-photos/timeline_id_28_original_600x682.jpg';
-import timeline_id_28_originalRetina_webp from '../assets/timeline-photos/timeline_id_28_originalRetina_1200x1364.webp';
+import timeline_id_28_original_webp from '../assets/timeline-photos/timeline_id_28_original_600x682.webp';
 import timeline_id_28_originalRetina_jpg from '../assets/timeline-photos/timeline_id_28_originalRetina_1200x1364.jpg';
-
-import timeline_id_30_preview_webp from '../assets/timeline-photos/timeline_id_30_preview_200x266.webp';
-import timeline_id_30_preview_jpg from '../assets/timeline-photos/timeline_id_30_preview_200x266.jpg';
-import timeline_id_30_previewRetina_webp from '../assets/timeline-photos/timeline_id_30_previewRetina_400x533.webp';
-import timeline_id_30_previewRetina_jpg from '../assets/timeline-photos/timeline_id_30_previewRetina_400x533.jpg';
-import timeline_id_30_original_webp from '../assets/timeline-photos/timeline_id_30_original_600x800.webp';
+import timeline_id_28_originalRetina_webp from '../assets/timeline-photos/timeline_id_28_originalRetina_1200x1364.webp';
+import timeline_id_28_preview_jpg from '../assets/timeline-photos/timeline_id_28_preview_200x227.jpg';
+import timeline_id_28_preview_webp from '../assets/timeline-photos/timeline_id_28_preview_200x227.webp';
+import timeline_id_28_previewRetina_jpg from '../assets/timeline-photos/timeline_id_28_previewRetina_400x454.jpg';
+import timeline_id_28_previewRetina_webp from '../assets/timeline-photos/timeline_id_28_previewRetina_400x454.webp';
 import timeline_id_30_original_jpg from '../assets/timeline-photos/timeline_id_30_original_600x800.jpg';
-import timeline_id_30_originalRetina_webp from '../assets/timeline-photos/timeline_id_30_originalRetina_1200x1600.webp';
+import timeline_id_30_original_webp from '../assets/timeline-photos/timeline_id_30_original_600x800.webp';
 import timeline_id_30_originalRetina_jpg from '../assets/timeline-photos/timeline_id_30_originalRetina_1200x1600.jpg';
-
-import timeline_id_36_preview_webp from '../assets/timeline-photos/timeline_id_36_preview_200x250.webp';
-import timeline_id_36_preview_jpg from '../assets/timeline-photos/timeline_id_36_preview_200x250.jpg';
-import timeline_id_36_previewRetina_webp from '../assets/timeline-photos/timeline_id_36_previewRetina_400x500.webp';
-import timeline_id_36_previewRetina_jpg from '../assets/timeline-photos/timeline_id_36_previewRetina_400x500.jpg';
-import timeline_id_36_original_webp from '../assets/timeline-photos/timeline_id_36_original_600x750.webp';
+import timeline_id_30_originalRetina_webp from '../assets/timeline-photos/timeline_id_30_originalRetina_1200x1600.webp';
+import timeline_id_30_preview_jpg from '../assets/timeline-photos/timeline_id_30_preview_200x266.jpg';
+import timeline_id_30_preview_webp from '../assets/timeline-photos/timeline_id_30_preview_200x266.webp';
+import timeline_id_30_previewRetina_jpg from '../assets/timeline-photos/timeline_id_30_previewRetina_400x533.jpg';
+import timeline_id_30_previewRetina_webp from '../assets/timeline-photos/timeline_id_30_previewRetina_400x533.webp';
 import timeline_id_36_original_jpg from '../assets/timeline-photos/timeline_id_36_original_600x750.jpg';
-import timeline_id_36_originalRetina_webp from '../assets/timeline-photos/timeline_id_36_originalRetina_1200x1500.webp';
+import timeline_id_36_original_webp from '../assets/timeline-photos/timeline_id_36_original_600x750.webp';
 import timeline_id_36_originalRetina_jpg from '../assets/timeline-photos/timeline_id_36_originalRetina_1200x1500.jpg';
-
-import timeline_id_37_preview_webp from '../assets/timeline-photos/timeline_id_37_preview_200x141.webp';
-import timeline_id_37_preview_jpg from '../assets/timeline-photos/timeline_id_37_preview_200x141.jpg';
-import timeline_id_37_previewRetina_webp from '../assets/timeline-photos/timeline_id_37_previewRetina_400x282.webp';
-import timeline_id_37_previewRetina_jpg from '../assets/timeline-photos/timeline_id_37_previewRetina_400x282.jpg';
-import timeline_id_37_original_webp from '../assets/timeline-photos/timeline_id_37_original_600x424.webp';
+import timeline_id_36_originalRetina_webp from '../assets/timeline-photos/timeline_id_36_originalRetina_1200x1500.webp';
+import timeline_id_36_preview_jpg from '../assets/timeline-photos/timeline_id_36_preview_200x250.jpg';
+import timeline_id_36_preview_webp from '../assets/timeline-photos/timeline_id_36_preview_200x250.webp';
+import timeline_id_36_previewRetina_jpg from '../assets/timeline-photos/timeline_id_36_previewRetina_400x500.jpg';
+import timeline_id_36_previewRetina_webp from '../assets/timeline-photos/timeline_id_36_previewRetina_400x500.webp';
 import timeline_id_37_original_jpg from '../assets/timeline-photos/timeline_id_37_original_600x424.jpg';
-import timeline_id_37_originalRetina_webp from '../assets/timeline-photos/timeline_id_37_originalRetina_1200x848.webp';
+import timeline_id_37_original_webp from '../assets/timeline-photos/timeline_id_37_original_600x424.webp';
 import timeline_id_37_originalRetina_jpg from '../assets/timeline-photos/timeline_id_37_originalRetina_1200x848.jpg';
+import timeline_id_37_originalRetina_webp from '../assets/timeline-photos/timeline_id_37_originalRetina_1200x848.webp';
+import timeline_id_37_preview_jpg from '../assets/timeline-photos/timeline_id_37_preview_200x141.jpg';
+import timeline_id_37_preview_webp from '../assets/timeline-photos/timeline_id_37_preview_200x141.webp';
+import timeline_id_37_previewRetina_jpg from '../assets/timeline-photos/timeline_id_37_previewRetina_400x282.jpg';
+import timeline_id_37_previewRetina_webp from '../assets/timeline-photos/timeline_id_37_previewRetina_400x282.webp';
+import type { TImageModel } from '../models';
+import { TIMELINE } from './ids';
 
 export const getGallery = (t: TFunction): Record<string, TImageModel> => ({
     [TIMELINE.Id1]: {
@@ -378,7 +355,7 @@ export const getGallery = (t: TFunction): Record<string, TImageModel> => ({
             },
         },
     },
-    
+
     [TIMELINE.Id8]: {
         id: TIMELINE.Id8,
         alt: t(`timeline.list.${TIMELINE.Id8}.heading`),

@@ -1,4 +1,4 @@
-import React from 'react';
+import type React from 'react';
 
 import './index.scss';
 
@@ -6,7 +6,7 @@ type TProps = {
     squareSize?: number;
     strokeWidth?: number;
     percentage: number;
-}
+};
 
 export const CircularProgressBar: React.FC<TProps> = ({ squareSize = 50, strokeWidth = 4, percentage = 0 }) => {
     // Size of the enclosing square
@@ -22,15 +22,10 @@ export const CircularProgressBar: React.FC<TProps> = ({ squareSize = 50, strokeW
     const dashArray = radius * Math.PI * 2;
 
     // Scale 100% coverage overlay with the actual percent
-    const dashOffset = dashArray - dashArray * percentage / 100;
+    const dashOffset = dashArray - (dashArray * percentage) / 100;
 
     return (
-        <svg
-            width={sqSize}
-            height={sqSize}
-            viewBox={viewBox}
-            className="circle-progress-bar"
-        >
+        <svg width={sqSize} height={sqSize} viewBox={viewBox} className="circle-progress-bar">
             <circle
                 className="circle-background"
                 cx={sqSize / 2}
@@ -45,14 +40,13 @@ export const CircularProgressBar: React.FC<TProps> = ({ squareSize = 50, strokeW
                 cy={sqSize / 2}
                 r={radius}
                 strokeWidth={`${strokeWidth}px`}
-
                 // Start progress marker at 12 O'Clock
                 transform={`rotate(-90 ${sqSize / 2} ${sqSize / 2})`}
                 style={{
                     strokeDasharray: dashArray,
-                    strokeDashoffset: dashOffset
+                    strokeDashoffset: dashOffset,
                 }}
             />
         </svg>
     );
-}
+};

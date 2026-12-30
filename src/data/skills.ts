@@ -1,14 +1,13 @@
-import { TFunction } from 'i18next';
-import { faTasks } from '@fortawesome/free-solid-svg-icons/faTasks';
-import { faLaptopCode } from '@fortawesome/free-solid-svg-icons/faLaptopCode';
-import { faFilm } from '@fortawesome/free-solid-svg-icons/faFilm';
 import { faChalkboardTeacher } from '@fortawesome/free-solid-svg-icons/faChalkboardTeacher';
-
-import { TContentItem, TSkillsItem } from '../models';
+import { faFilm } from '@fortawesome/free-solid-svg-icons/faFilm';
+import { faLaptopCode } from '@fortawesome/free-solid-svg-icons/faLaptopCode';
+import { faTasks } from '@fortawesome/free-solid-svg-icons/faTasks';
+import type { TFunction } from 'i18next';
 import { SKILLS_TYPE } from '../enums';
+import type { TContentItem, TSkillsItem } from '../models';
 import { translateObject } from '../utils';
 
-import { getGallery } from'./skillsGallery';
+import { getGallery } from './skillsGallery';
 
 export const getSkillsData = (t: TFunction): TSkillsItem[] => [
     {

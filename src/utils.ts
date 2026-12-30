@@ -6,7 +6,7 @@ import scrollToElement from 'scroll-to-element';
  *
  * @param {string} className - class
  */
-export function scrollTo (className: string): void {
+export function scrollTo(className: string): void {
     scrollToElement('.' + className, {
         duration: 200,
         ease: 'linear',

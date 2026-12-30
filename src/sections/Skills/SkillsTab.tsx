@@ -1,11 +1,11 @@
-import React from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import classNames from 'classnames';
+import type React from 'react';
 
 import './index.scss';
 
 import { SKILLS_TYPE } from '../../enums';
-import { TSkillsItem } from '../../models';
+import type { TSkillsItem } from '../../models';
 
 type TProps = {
     item: TSkillsItem;
@@ -30,8 +30,6 @@ export const SkillsTab: React.FC<TProps> = ({ item, activeItemType, onClick }) =
         <span className="skills__tab-icon">
             <FontAwesomeIcon icon={item.icon} />
         </span>
-        <span className="skills__tab-label">
-            {item.label}
-        </span>
+        <span className="skills__tab-label">{item.label}</span>
     </button>
 );

@@ -1,11 +1,12 @@
-import React, { Fragment } from 'react';
 import classNames from 'classnames';
+import type React from 'react';
+import { Fragment } from 'react';
 import { Trans } from 'react-i18next';
 
 import { GalleryWrapper } from '../../components/GalleryWrapper';
 import { LinkText } from '../../components/LinkText';
 import { SKILLS_TYPE } from '../../enums';
-import { TSkillsItem } from '../../models';
+import type { TSkillsItem } from '../../models';
 
 import './index.scss';
 
@@ -40,7 +41,7 @@ export const SkillsContent: React.FC<TProps> = ({ item }) => {
                                 <Trans
                                     i18nKey={text}
                                     components={{
-                                        youtube: <LinkText href="https://www.youtube.com/@prosto_razrabotka" />
+                                        youtube: <LinkText href="https://www.youtube.com/@prosto_razrabotka" />,
                                     }}
                                 />
                             </p>
@@ -55,5 +56,5 @@ export const SkillsContent: React.FC<TProps> = ({ item }) => {
                 </div>
             ) : null}
         </div>
-    )
+    );
 };

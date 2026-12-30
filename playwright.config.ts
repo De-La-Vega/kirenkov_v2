@@ -19,7 +19,5 @@ export default defineConfig({
         channel: isCI ? undefined : 'chrome',
         trace: isCI ? 'retain-on-failure' : 'off',
     },
-    webServer: externalUrl
-        ? undefined
-        : { command: 'npm run preview', port: PORT, reuseExistingServer: !isCI },
+    webServer: externalUrl ? undefined : { command: 'npm run preview', port: PORT, reuseExistingServer: !isCI },
 });

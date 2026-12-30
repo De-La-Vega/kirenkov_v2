@@ -1,14 +1,14 @@
-import React, { useRef, useState, useMemo, useEffect } from 'react';
-import { useTranslation } from 'react-i18next';
-import classNames from 'classnames';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faClose } from '@fortawesome/free-solid-svg-icons/faClose';
 import { faBars } from '@fortawesome/free-solid-svg-icons/faBars';
-
-import { getNavigationData } from '../../data/navigation';
-import { ThemeSwitcher } from '../../components/ThemeSwitcher';
+import { faClose } from '@fortawesome/free-solid-svg-icons/faClose';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import classNames from 'classnames';
+import type React from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { LanguageSwitcher } from '../../components/LanguageSwitcher';
 import { Logo } from '../../components/Logo';
+import { ThemeSwitcher } from '../../components/ThemeSwitcher';
+import { getNavigationData } from '../../data/navigation';
 
 import { scrollTo } from '../../utils';
 import './index.scss';
@@ -27,7 +27,7 @@ const scrollbarWidth = (() => {
     if (outer.parentNode) {
         outer.parentNode.removeChild(outer);
     }
-    
+
     return width;
 })();
 
@@ -91,27 +91,18 @@ export const Navigation: React.FC = () => {
         <>
             {getLogo('logo-link_position-main')}
 
-            <button
-                role="button"
-                aria-label="Open navigation"
-                className="nav-toggle"
-                onClick={toggleAdaptiveNav}
-            >
+            <button role="button" aria-label="Open navigation" className="nav-toggle" onClick={toggleAdaptiveNav}>
                 <FontAwesomeIcon icon={faBars} />
             </button>
 
             <div className={classNames('nav-underlay', { 'nav-underlay_status-active': isNavActive })} />
 
-            <nav
-                ref={navRef}
-                className={classNames('section-nav', { 'section-nav_status-active': isNavActive })}
-            >
+            <nav ref={navRef} className={classNames('section-nav', { 'section-nav_status-active': isNavActive })}>
                 <button
                     role="button"
                     aria-label="Close navigation"
                     className="section-nav__close"
                     onClick={toggleAdaptiveNav}
-
                 >
                     <FontAwesomeIcon icon={faClose} />
                 </button>
@@ -121,7 +112,11 @@ export const Navigation: React.FC = () => {
                 <ul className="section-nav__list">
                     {navigationData.map((item) => (
                         <li key={item.className} className="section-nav__item">
-                            <a href="#" onClick={(e) => handleClickScrollTo(e, item.className)} className="section-nav__link">
+                            <a
+                                href="#"
+                                onClick={(e) => handleClickScrollTo(e, item.className)}
+                                className="section-nav__link"
+                            >
                                 {item.label}
                             </a>
                         </li>

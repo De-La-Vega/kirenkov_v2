@@ -1,15 +1,16 @@
-import React, { useState, useContext, createContext, useEffect } from 'react';
+import type React from 'react';
+import { createContext, useContext, useEffect, useState } from 'react';
 
 import { COLOR_THEME, LOCAL_STORAGE_KEY } from '../../enums';
 
 type TThemeContext = {
     theme: COLOR_THEME;
     toggleTheme: () => void;
-}
+};
 
 type TProps = {
     children: React.ReactNode;
-}
+};
 
 const ThemeContext = createContext<TThemeContext | undefined>(undefined);
 
@@ -47,11 +48,7 @@ export const ThemeProvider: React.FC<TProps> = ({ children }) => {
         }
     };
 
-    return (
-        <ThemeContext.Provider value={{ theme, toggleTheme }}>
-            {children}
-        </ThemeContext.Provider>
-    );
+    return <ThemeContext.Provider value={{ theme, toggleTheme }}>{children}</ThemeContext.Provider>;
 };
 
 export const useTheme = () => {
