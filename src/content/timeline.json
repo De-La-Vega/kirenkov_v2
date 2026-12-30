@@ -1,606 +1,606 @@
 [
-    {
-        "title": {
-            "en": "My First Place in This World",
-            "ru": "Моё первое место в этом мире"
-        },
-        "text": {
-            "en": "I was born in maternity hospital No. 7 in Baku and immediately at home began my path full of first discoveries and little adventures. It was a time when I crawled more than walked, exploring every corner.",
-            "ru": "Появился на свет в роддоме №7 города Баку, и сразу дома начался мой путь, полный первых открытий и маленьких приключений. Было это время, когда я больше ползал, чем ходил, исследуя каждый уголок."
-        },
-        "from": 1988,
-        "to": 1994,
-        "side": "left",
-        "image": "/media/timeline-photos/timeline_id_1.webp"
+  {
+    "title": {
+      "en": "My First Place in This World",
+      "ru": "Моё первое место в этом мире тест"
     },
-    {
-        "title": {
-            "en": "School No. 214",
-            "ru": "Школа №214"
-        },
-        "text": {
-            "en": "All my school years were spent here. Football, basketball, and volleyball filled my days, while chemistry and history remained foreign to me.",
-            "ru": "Весь мой школьный путь прошёл здесь. Футбол, баскетбол и волейбол заполнили мои дни, а химия и история так и остались чуждыми."
-        },
-        "from": 1994,
-        "to": 2005,
-        "side": "left",
-        "kind": "education",
-        "image": "/media/timeline-photos/timeline_id_2.webp"
+    "text": {
+      "en": "I was born in maternity hospital No. 7 in Baku and immediately at home began my path full of first discoveries and little adventures. It was a time when I crawled more than walked, exploring every corner.",
+      "ru": "Появился на свет в роддоме №7 города Баку, и сразу дома начался мой путь, полный первых открытий и маленьких приключений. Было это время, когда я больше ползал, чем ходил, исследуя каждый уголок."
     },
-    {
-        "title": {
-            "en": "First Training",
-            "ru": "Первые тренировки"
-        },
-        "text": {
-            "en": "From an early age, I started practicing martial arts, which laid the foundation for my discipline and perseverance.",
-            "ru": "С ранних лет я начал заниматься боевыми искусствами, что заложило фундамент для моей дисциплины и упорства."
-        },
-        "from": 1998,
-        "to": 2000,
-        "side": "left",
-        "level": 1,
-        "kind": "hobby",
-        "image": "/media/timeline-photos/timeline_id_36.webp"
+    "from": 1988,
+    "to": 1994,
+    "side": "left",
+    "image": "/media/timeline-photos/timeline_id_1.webp"
+  },
+  {
+    "title": {
+      "en": "School No. 214",
+      "ru": "Школа №214"
     },
-    {
-        "title": {
-            "en": "Continuing Education",
-            "ru": "Продолжение занятий"
-        },
-        "text": {
-            "en": "After a break, I returned to training, continuing to improve my skills and character.",
-            "ru": "После перерыва я вернулся к занятиям, продолжая совершенствовать свои навыки и характер."
-        },
-        "from": 2002,
-        "to": 2004,
-        "side": "left",
-        "level": 1,
-        "kind": "hobby",
-        "image": "/media/timeline-photos/timeline_id_37.webp"
+    "text": {
+      "en": "All my school years were spent here. Football, basketball, and volleyball filled my days, while chemistry and history remained foreign to me.",
+      "ru": "Весь мой школьный путь прошёл здесь. Футбол, баскетбол и волейбол заполнили мои дни, а химия и история так и остались чуждыми."
     },
-    {
-        "title": {
-            "en": "Azerbaijan State Economic University",
-            "ru": "АГЭУ"
-        },
-        "subtitle": {
-            "en": "Bachelor's Degree",
-            "ru": "Бакалавр"
-        },
-        "text": {
-            "en": "My college years brought new challenges and opportunities. Studying at the correspondence department allowed me to start building my career parallel to my studies.",
-            "ru": "Студенческие годы принесли новые вызовы и возможности. Обучение на заочном отделении позволило мне начать строить карьеру параллельно с учёбой."
-        },
-        "from": 2005,
-        "to": 2010,
-        "side": "left",
-        "kind": "education",
-        "image": "/media/timeline-photos/timeline_id_3.webp"
+    "from": 1994,
+    "to": 2005,
+    "side": "left",
+    "kind": "education",
+    "image": "/media/timeline-photos/timeline_id_2.webp"
+  },
+  {
+    "title": {
+      "en": "First Training",
+      "ru": "Первые тренировки"
     },
-    {
-        "title": {
-            "en": "Work in Studios",
-            "ru": "Работа в студиях"
-        },
-        "text": {
-            "en": "Diving into the web world: startups and studios opened the doors to a place where code is art and deadlines are inevitable. Learning from the masters with a few bumps along the way. But who am I kidding? There were many bumps!",
-            "ru": "Погружение в мир веба: стартапы и студии открыли двери в место, где код — это искусство, а дедлайны — неизбежность. Обучение у мастеров и пара косяков на пути. Но, кого я обманываю? Косяков было много!"
-        },
-        "from": 2007,
-        "to": 2015,
-        "side": "left",
-        "level": 1,
-        "kind": "work"
+    "text": {
+      "en": "From an early age, I started practicing martial arts, which laid the foundation for my discipline and perseverance.",
+      "ru": "С ранних лет я начал заниматься боевыми искусствами, что заложило фундамент для моей дисциплины и упорства."
     },
-    {
-        "title": {
-            "en": "Freelance",
-            "ru": "Фриланс"
-        },
-        "text": {
-            "en": "The world of freelancing: website development became both my hobby and job. I have built over 200 websites.",
-            "ru": "Мир фриланса: верстка сайтов стала моим хобби и работой. За плечами более 200 сайтов."
-        },
-        "from": 2010,
-        "to": 2015,
-        "side": "left",
-        "kind": "work"
+    "from": 1998,
+    "to": 2000,
+    "side": "left",
+    "level": 1,
+    "kind": "hobby",
+    "image": "/media/timeline-photos/timeline_id_36.webp"
+  },
+  {
+    "title": {
+      "en": "Continuing Education",
+      "ru": "Продолжение занятий"
     },
-    {
-        "title": {
-            "en": "Self-Improvement Courses",
-            "ru": "Курсы по саморазвитию"
-        },
-        "text": {
-            "en": "During this period, I became interested in psychology and attended self-improvement courses to enhance discipline, learn goal setting, and find ways to achieve them.",
-            "ru": "В этот период я начал увлекаться психологией и посетил курсы по саморазвитию, чтобы улучшить дисциплину, научиться ставить цели и находить пути к их достижению."
-        },
-        "from": 2011,
-        "to": 2012,
-        "side": "left",
-        "level": 2,
-        "kind": "hobby"
+    "text": {
+      "en": "After a break, I returned to training, continuing to improve my skills and character.",
+      "ru": "После перерыва я вернулся к занятиям, продолжая совершенствовать свои навыки и характер."
     },
-    {
-        "title": {
-            "en": "Consulting",
-            "ru": "Консалтинг"
-        },
-        "text": {
-            "en": "Moving to the 'dark side' of consulting - more deadlines, more responsibility, and of course, more coffee. A new level in my career where every day is something better than in the movies.",
-            "ru": "Переход на \"темную сторону\" консалтинга — больше дедлайнов, больше ответственности и, конечно, больше кофе. Новый уровень в моей карьере, где каждый день — это нечто лучшее, чем в кино."
-        },
-        "from": 2015,
-        "to": 2023,
-        "side": "left",
-        "kind": "work",
-        "image": "/media/timeline-photos/timeline_id_6.webp"
+    "from": 2002,
+    "to": 2004,
+    "side": "left",
+    "level": 1,
+    "kind": "hobby",
+    "image": "/media/timeline-photos/timeline_id_37.webp"
+  },
+  {
+    "title": {
+      "en": "Azerbaijan State Economic University",
+      "ru": "АГЭУ"
     },
-    {
-        "title": {
-            "en": "RANEPA",
-            "ru": "РАНХиГС"
-        },
-        "text": {
-            "en": "My first steps towards project management began here. I enrolled at RANEPA in the program \"IT Manager: Project Manager, Business Analyst.\"",
-            "ru": "Первые шаги в сторону управления проектами начались тут. Я поступил в РАНХиГС на программу \"IT-Менеджер: менеджер проектов, бизнес-аналитик\""
-        },
-        "from": 2017,
-        "to": 2018,
-        "side": "left",
-        "level": 1,
-        "kind": "education",
-        "image": "/media/timeline-photos/timeline_id_7.webp"
+    "subtitle": {
+      "en": "Bachelor's Degree",
+      "ru": "Бакалавр"
     },
-    {
-        "title": {
-            "en": "YouTube",
-            "ru": "YouTube"
-        },
-        "text": {
-            "en": "Burnout made me rethink life and start something new. Thus, my YouTube channel was born, where I shared what I loved and, turns out, learned much more from my subscribers.",
-            "ru": "Выгорание заставило меня переосмыслить жизнь и начать что-то новое. Так появился мой YouTube-канал, где я делился тем, что люблю, и, оказывается, учился у своих подписчиков гораздо большему."
-        },
-        "from": 2018,
-        "to": 2021,
-        "side": "left",
-        "level": 1,
-        "kind": "hobby",
-        "image": "/media/timeline-photos/timeline_id_8.webp"
+    "text": {
+      "en": "My college years brought new challenges and opportunities. Studying at the correspondence department allowed me to start building my career parallel to my studies.",
+      "ru": "Студенческие годы принесли новые вызовы и возможности. Обучение на заочном отделении позволило мне начать строить карьеру параллельно с учёбой."
     },
-    {
-        "title": {
-            "en": "Telegram Channel",
-            "ru": "Telegram-канал"
-        },
-        "text": {
-            "en": "For further development and to support my YouTube channel, I started a Telegram channel, which initially was used for announcements but later turned into a full-fledged platform for publishing additional educational content.",
-            "ru": "Для дополнительного развития и поддержки своего YouTube-канала начал вести Telegram-канал, который сначала использовался для анонсов, а затем превратился в полноценную платформу для публикации дополнительного образовательного контента."
-        },
-        "from": 2019,
-        "to": 2023,
-        "side": "left",
-        "level": 2,
-        "kind": "hobby"
+    "from": 2005,
+    "to": 2010,
+    "side": "left",
+    "kind": "education",
+    "image": "/media/timeline-photos/timeline_id_3.webp"
+  },
+  {
+    "title": {
+      "en": "Work in Studios",
+      "ru": "Работа в студиях"
     },
-    {
-        "title": {
-            "en": "Telegram Bots",
-            "ru": "Telegram-боты"
-        },
-        "text": {
-            "en": "Immersing in the development of Telegram bots from entertainment games to a translator bot, I found the perfect combination of learning and entertainment, expanding the boundaries of creativity.",
-            "ru": "В погружении в разработку телеграм-ботов, от развлекательных игр до бота-переводчика, нашел идеальное сочетание обучения и развлечения, расширяя границы творчества."
-        },
-        "from": 2021,
-        "to": 2022,
-        "side": "left",
-        "level": 1,
-        "kind": "hobby",
-        "image": "/media/timeline-photos/timeline_id_9.webp"
+    "text": {
+      "en": "Diving into the web world: startups and studios opened the doors to a place where code is art and deadlines are inevitable. Learning from the masters with a few bumps along the way. But who am I kidding? There were many bumps!",
+      "ru": "Погружение в мир веба: стартапы и студии открыли двери в место, где код — это искусство, а дедлайны — неизбежность. Обучение у мастеров и пара косяков на пути. Но, кого я обманываю? Косяков было много!"
     },
-    {
-        "title": {
-            "en": "Puzzles",
-            "ru": "Пазлы"
-        },
-        "text": {
-            "en": "I discovered puzzles as a way to forget about work and train my patience. 1000 pieces became a challenge for attention and a way to relax.",
-            "ru": "Открыл для себя пазлы как способ забвения о работе и тренировки усидчивости. 1000 кусочков стали испытанием для внимательности и способом релаксации."
-        },
-        "from": 2022,
-        "to": 2024,
-        "side": "left",
-        "level": 1,
-        "kind": "hobby",
-        "image": "/media/timeline-photos/timeline_id_10.webp"
+    "from": 2007,
+    "to": 2015,
+    "side": "left",
+    "level": 1,
+    "kind": "work"
+  },
+  {
+    "title": {
+      "en": "Freelance",
+      "ru": "Фриланс"
     },
-    {
-        "title": {
-            "en": "Certification",
-            "ru": "Сертификация"
-        },
-        "text": {
-            "en": "I decided to validate my qualifications by obtaining PMP and PMI-ACP certifications, underscoring my commitment to professional growth and development in project management.",
-            "ru": "Я решил подтвердить свою квалификацию, получив сертификаты PMP и PMI-ACP, что подчеркивает мою приверженность профессиональному росту и развитию в сфере управления проектами."
-        },
-        "from": 2023,
-        "to": 2024,
-        "side": "left",
-        "level": 2,
-        "kind": "education"
+    "text": {
+      "en": "The world of freelancing: website development became both my hobby and job. I have built over 200 websites.",
+      "ru": "Мир фриланса: верстка сайтов стала моим хобби и работой. За плечами более 200 сайтов."
     },
-    {
-        "text": {
-            "en": "Life's journey brought me back to my native places.",
-            "ru": "Жизненный путь привёл меня обратно в родные края."
-        },
-        "from": 2024,
-        "to": 2024,
-        "side": "left",
-        "icon": "route"
+    "from": 2010,
+    "to": 2015,
+    "side": "left",
+    "kind": "work"
+  },
+  {
+    "title": {
+      "en": "Self-Improvement Courses",
+      "ru": "Курсы по саморазвитию"
     },
-    {
-        "title": {
-            "en": "Carefree Childhood",
-            "ru": "Беззаботное детство"
-        },
-        "text": {
-            "en": "My childhood was filled with joy and games. From first steps to first words, every day was full of new experiences and happy moments.",
-            "ru": "Моё детство было наполнено радостью и играми. С первых шагов до первых слов каждый день был полон новых впечатлений и счастливых моментов."
-        },
-        "from": 1988,
-        "to": 1994,
-        "side": "right",
-        "image": "/media/timeline-photos/timeline_id_12.webp"
+    "text": {
+      "en": "During this period, I became interested in psychology and attended self-improvement courses to enhance discipline, learn goal setting, and find ways to achieve them.",
+      "ru": "В этот период я начал увлекаться психологией и посетил курсы по саморазвитию, чтобы улучшить дисциплину, научиться ставить цели и находить пути к их достижению."
     },
-    {
-        "title": {
-            "en": "Elementary School",
-            "ru": "Начальные классы"
-        },
-        "text": {
-            "en": "My education began with unforgettable summer vacations by the sea and friendships with schoolmates that left indelible memories.",
-            "ru": "Мое образование началось с незабываемых летних каникул, проведенных у моря, и дружбы со школьными товарищами, которые оставили незабываемые воспоминания."
-        },
-        "from": 1994,
-        "to": 1998,
-        "side": "right",
-        "kind": "education",
-        "image": "/media/timeline-photos/timeline_id_13.webp"
+    "from": 2011,
+    "to": 2012,
+    "side": "left",
+    "level": 2,
+    "kind": "hobby"
+  },
+  {
+    "title": {
+      "en": "Consulting",
+      "ru": "Консалтинг"
     },
-    {
-        "title": {
-            "en": "Middle School",
-            "ru": "Средние классы"
-        },
-        "text": {
-            "en": "During this period, sports became my faithful companion. I became the captain of the basketball team and first encountered computers, beginning to learn HTML and CSS.",
-            "ru": "В этот период спорт стал моим верным спутником. Я стал капитаном баскетбольной команды и впервые столкнулся с компьютером, начав изучать HTML и CSS."
-        },
-        "from": 1998,
-        "to": 2003,
-        "side": "right",
-        "kind": "education",
-        "image": "/media/timeline-photos/timeline_id_14.webp"
+    "text": {
+      "en": "Moving to the 'dark side' of consulting - more deadlines, more responsibility, and of course, more coffee. A new level in my career where every day is something better than in the movies.",
+      "ru": "Переход на \"темную сторону\" консалтинга — больше дедлайнов, больше ответственности и, конечно, больше кофе. Новый уровень в моей карьере, где каждый день — это нечто лучшее, чем в кино."
     },
-    {
-        "title": {
-            "en": "High School",
-            "ru": "Старшие классы"
-        },
-        "text": {
-            "en": "This was a time when studies became my main priority. Preparing for university entrance took all my attention.",
-            "ru": "Это было время, когда учеба стала моим главным приоритетом. Подготовка к поступлению в университет заняла всё мое внимание."
-        },
-        "from": 2003,
-        "to": 2005,
-        "side": "right",
-        "kind": "education",
-        "image": "/media/timeline-photos/timeline_id_15.webp"
+    "from": 2015,
+    "to": 2023,
+    "side": "left",
+    "kind": "work",
+    "image": "/media/timeline-photos/timeline_id_6.webp"
+  },
+  {
+    "title": {
+      "en": "RANEPA",
+      "ru": "РАНХиГС"
     },
-    {
-        "title": {
-            "en": "First Job",
-            "ru": "Первая работа"
-        },
-        "text": {
-            "en": "This period of life was filled with new discoveries. Working with my father and in an internet club, I found my calling in the world of technology.",
-            "ru": "Этот период жизни был наполнен новыми открытиями. Работая с отцом и в интернет-клубе, я нашел свое призвание в мире технологий."
-        },
-        "from": 2005,
-        "to": 2007,
-        "side": "right"
+    "text": {
+      "en": "My first steps towards project management began here. I enrolled at RANEPA in the program \"IT Manager: Project Manager, Business Analyst.\"",
+      "ru": "Первые шаги в сторону управления проектами начались тут. Я поступил в РАНХиГС на программу \"IT-Менеджер: менеджер проектов, бизнес-аналитик\""
     },
-    {
-        "text": {
-            "en": "Thanks to my mother's support, I completed a web development course that defined my career.",
-            "ru": "Благодаря поддержке мамы, прошел курс по веб-разработке, определивший мою карьеру."
-        },
-        "from": 2007,
-        "to": 2007,
-        "side": "right",
-        "icon": "friends"
+    "from": 2017,
+    "to": 2018,
+    "side": "left",
+    "level": 1,
+    "kind": "education",
+    "image": "/media/timeline-photos/timeline_id_7.webp"
+  },
+  {
+    "title": {
+      "en": "YouTube",
+      "ru": "YouTube"
     },
-    {
-        "title": {
-            "en": "DreamArt",
-            "ru": "DreamArt"
-        },
-        "subtitle": {
-            "en": "Content Manager / Markup Developer",
-            "ru": "Контент-менеджер / Верстальщик"
-        },
-        "text": {
-            "en": "My first official job in IT. I started by filling websites with content and gradually moved to web design, discovering the world of web development.",
-            "ru": "Моя первая официальная работа в сфере IT. Начал с заполнения сайтов контентом и постепенно перешел к верстке, открывая для себя мир веб-разработки."
-        },
-        "from": 2007,
-        "to": 2010,
-        "side": "right",
-        "kind": "work",
-        "image": "/media/timeline-photos/timeline_id_18.webp"
+    "text": {
+      "en": "Burnout made me rethink life and start something new. Thus, my YouTube channel was born, where I shared what I loved and, turns out, learned much more from my subscribers.",
+      "ru": "Выгорание заставило меня переосмыслить жизнь и начать что-то новое. Так появился мой YouTube-канал, где я делился тем, что люблю, и, оказывается, учился у своих подписчиков гораздо большему."
     },
-    {
-        "text": {
-            "en": "Relocation to Moscow.",
-            "ru": "Релокация в Москву."
-        },
-        "from": 2010,
-        "to": 2010,
-        "side": "right",
-        "icon": "route"
+    "from": 2018,
+    "to": 2021,
+    "side": "left",
+    "level": 1,
+    "kind": "hobby",
+    "image": "/media/timeline-photos/timeline_id_8.webp"
+  },
+  {
+    "title": {
+      "en": "Telegram Channel",
+      "ru": "Telegram-канал"
     },
-    {
-        "title": {
-            "en": "QB",
-            "ru": "QB"
-        },
-        "subtitle": {
-            "en": "Markup Developer",
-            "ru": "Верстальщик"
-        },
-        "text": {
-            "en": "After graduation, I moved to Moscow where I met the head of the QB studio. I started working as a markup developer full of new ideas and a resolve to grow.",
-            "ru": "После получения диплома отправился в Москву, где встретил руководителя студии QB. Начал работать верстальщиком, полным новых идей и решимости расти."
-        },
-        "from": 2010,
-        "to": 2011,
-        "side": "right",
-        "kind": "work"
+    "text": {
+      "en": "For further development and to support my YouTube channel, I started a Telegram channel, which initially was used for announcements but later turned into a full-fledged platform for publishing additional educational content.",
+      "ru": "Для дополнительного развития и поддержки своего YouTube-канала начал вести Telegram-канал, который сначала использовался для анонсов, а затем превратился в полноценную платформу для публикации дополнительного образовательного контента."
     },
-    {
-        "title": {
-            "en": "DEFA",
-            "ru": "DEFA"
-        },
-        "subtitle": {
-            "en": "Junior Frontend Developer",
-            "ru": "Junior Frontend developer"
-        },
-        "text": {
-            "en": "At DEFA, I was fortunate to work in a studio ranked third in Russia. Despite quickly mastering HTML and CSS, JavaScript presented a challenge. Thanks to the support of my colleagues, I mastered jQuery, although I faced difficulties with vanilla JavaScript. I worked on websites for factories and auto dealers in tandem with designers and backend developers integrating layouts on Bitrix.",
-            "ru": "В DEFA мне посчастливилось работать в студии, занимавшей 3-е место в рейтинге по России. Несмотря на быстрое освоение верстки, JavaScript стал для меня вызовом. Благодаря поддержке коллег, я освоил jQuery, хотя и столкнулся с трудностями с чистым JS. Работал над сайтами для заводов и автодилеров, в тандеме с дизайнерами и бэкендерами, интегрирующими верстку на Bitrix."
-        },
-        "from": 2011,
-        "to": 2013,
-        "side": "right",
-        "kind": "work",
-        "video": {
-            "youtubeId": "IeStuiaomis",
-            "thumbnail": "/media/timeline-photos/thumbnail-defa.jpeg"
-        }
+    "from": 2019,
+    "to": 2023,
+    "side": "left",
+    "level": 2,
+    "kind": "hobby"
+  },
+  {
+    "title": {
+      "en": "Telegram Bots",
+      "ru": "Telegram-боты"
     },
-    {
-        "title": {
-            "en": "Product Companies",
-            "ru": "Продуктовые компании"
-        },
-        "subtitle": {
-            "en": "Middle Frontend Developer",
-            "ru": "Middle Frontend developer"
-        },
-        "text": {
-            "en": "In search of new challenges beyond studio work, I found them in product companies like Dialoggy, Roscontrol, and Business Youth.",
-            "ru": "В поисках новых вызовов за пределами студийной работы, я обнаружил их в продуктовых компаниях Dialoggy, Росконтроль, Бизнес-Молодость."
-        },
-        "from": 2013,
-        "to": 2014,
-        "side": "right",
-        "kind": "work"
+    "text": {
+      "en": "Immersing in the development of Telegram bots from entertainment games to a translator bot, I found the perfect combination of learning and entertainment, expanding the boundaries of creativity.",
+      "ru": "В погружении в разработку телеграм-ботов, от развлекательных игр до бота-переводчика, нашел идеальное сочетание обучения и развлечения, расширяя границы творчества."
     },
-    {
-        "text": {
-            "en": "An ankle fracture at the gym sidelined me just before starting a new job.",
-            "ru": "Перелом лодыжки в спортзале вывел из строя перед выходом на новую работу."
-        },
-        "from": 2014,
-        "to": 2014,
-        "side": "right",
-        "icon": "injury"
+    "from": 2021,
+    "to": 2022,
+    "side": "left",
+    "level": 1,
+    "kind": "hobby",
+    "image": "/media/timeline-photos/timeline_id_9.webp"
+  },
+  {
+    "title": {
+      "en": "Puzzles",
+      "ru": "Пазлы"
     },
-    {
-        "title": {
-            "en": "Media-Storm",
-            "ru": "Media-Storm"
-        },
-        "subtitle": {
-            "en": "Middle Frontend Developer",
-            "ru": "Middle Frontend developer"
-        },
-        "text": {
-            "en": "Returning to studio work at Media-Storm marked a new stage in my development. Working on projects for developers, I delved into the world of vector graphics and animations.",
-            "ru": "Возврат в студийную работу в Media-Storm стал новым этапом моего развития. Работая над проектами для застройщиков, погрузился в мир векторной графики и анимаций."
-        },
-        "from": 2014,
-        "to": 2015,
-        "side": "right",
-        "kind": "work",
-        "image": "/media/timeline-photos/timeline_id_22.webp"
+    "text": {
+      "en": "I discovered puzzles as a way to forget about work and train my patience. 1000 pieces became a challenge for attention and a way to relax.",
+      "ru": "Открыл для себя пазлы как способ забвения о работе и тренировки усидчивости. 1000 кусочков стали испытанием для внимательности и способом релаксации."
     },
-    {
-        "text": {
-            "en": "Burnout led to a pause: I resigned, sold my belongings, and took a break to relax.",
-            "ru": "Выгорание привело к паузе: уволился, продал вещи, уехал отдыхать."
-        },
-        "from": 2015,
-        "to": 2015,
-        "side": "right",
-        "icon": "route"
+    "from": 2022,
+    "to": 2024,
+    "side": "left",
+    "level": 1,
+    "kind": "hobby",
+    "image": "/media/timeline-photos/timeline_id_10.webp"
+  },
+  {
+    "title": {
+      "en": "Certification",
+      "ru": "Сертификация"
     },
-    {
-        "title": {
-            "en": "IBM Russia",
-            "ru": "IBM Russia"
-        },
-        "subtitle": {
-            "en": "Senior Frontend Developer",
-            "ru": "Senior Frontend developer"
-        },
-        "text": {
-            "en": "After some rest, I returned to work in Moscow with renewed energy. The interview at IBM was an unexpected turn. Receiving the offer, I could not hide my excitement. Working with React provided the opportunity to grow quickly, and soon I was confidently handling tasks for the banking sector.",
-            "ru": "После отдыха, с новыми силами, вернулся к работе в Москве. Собеседование в IBM стало неожиданным поворотом. Получив предложение, я не смог скрыть свой восторг. Работа с React предоставила возможность быстро расти, и вскоре я уже уверенно справлялся с задачами для банковской сферы."
-        },
-        "from": 2015,
-        "to": 2018,
-        "side": "right",
-        "kind": "work",
-        "image": "/media/timeline-photos/timeline_id_24.webp"
+    "text": {
+      "en": "I decided to validate my qualifications by obtaining PMP and PMI-ACP certifications, underscoring my commitment to professional growth and development in project management.",
+      "ru": "Я решил подтвердить свою квалификацию, получив сертификаты PMP и PMI-ACP, что подчеркивает мою приверженность профессиональному росту и развитию в сфере управления проектами."
     },
-    {
-        "text": {
-            "en": "A short-term relocation to Baku on a project brought new challenges and experiences.",
-            "ru": "Краткосрочная релокация в Баку на проект принесла новые вызовы и впечатления."
-        },
-        "from": 2018,
-        "to": 2018,
-        "side": "right",
-        "icon": "route"
+    "from": 2023,
+    "to": 2024,
+    "side": "left",
+    "level": 2,
+    "kind": "education"
+  },
+  {
+    "text": {
+      "en": "Life's journey brought me back to my native places.",
+      "ru": "Жизненный путь привёл меня обратно в родные края."
     },
-    {
-        "title": {
-            "en": "IBM Caspian",
-            "ru": "IBM Caspian"
-        },
-        "subtitle": {
-            "en": "Technical Leader",
-            "ru": "Technical Leader"
-        },
-        "text": {
-            "en": "Being promoted to Technical leader was unexpected but thrilling. This period was pivotal for my transition to a managerial role. I became involved in all processes, from project management to team management and negotiations, working on a project for one of the largest banks in Azerbaijan.",
-            "ru": "Повышение до технического лидера было неожиданным, но волнующим. Этот период стал ключевым для моего перехода на менеджерскую роль. Я стал участником всех процессов, от руководства проектами до управления командами и ведения переговоров, работая над проектом для одного из крупнейших банков Азербайджана."
-        },
-        "from": 2018,
-        "to": 2019,
-        "side": "right",
-        "kind": "work",
-        "image": "/media/timeline-photos/timeline_id_26.webp"
+    "from": 2024,
+    "to": 2024,
+    "side": "left",
+    "icon": "route"
+  },
+  {
+    "title": {
+      "en": "Carefree Childhood",
+      "ru": "Беззаботное детство"
     },
-    {
-        "text": {
-            "en": "I returned to Moscow after the project in Baku, ready for new projects.",
-            "ru": "Вернулся в Москву после проекта в Баку, готов к новым проектам."
-        },
-        "from": 2019,
-        "to": 2019,
-        "side": "right",
-        "icon": "route"
+    "text": {
+      "en": "My childhood was filled with joy and games. From first steps to first words, every day was full of new experiences and happy moments.",
+      "ru": "Моё детство было наполнено радостью и играми. С первых шагов до первых слов каждый день был полон новых впечатлений и счастливых моментов."
     },
-    {
-        "title": {
-            "en": "IBM Russia",
-            "ru": "IBM Russia"
-        },
-        "subtitle": {
-            "en": "Technical Lead, Project Manager",
-            "ru": "Technical Lead, Project Manager"
-        },
-        "text": {
-            "en": "The variety of consulting projects became an excellent proving ground for development. I started as a technical lead on projects for an oil and gas company, then moved into the new role of Project Manager with a team of seven. An IT strategy project became a new challenge, but with the support of a mentor, I successfully coped and continued to work with less consultation.",
-            "ru": "Разнообразие консалтинговых проектов стало отличным полигоном для развития. Сначала я был техлидом на проектах для нефтегазовой компании, а затем перешел в новую роль Project Manager с командой из семи человек. Проект по ИТ-стратегии стал новым вызовом, но благодаря поддержке куратора я успешно справился и продолжил работать уже с меньшим количеством консультаций."
-        },
-        "from": 2019,
-        "to": 2021,
-        "side": "right",
-        "kind": "work",
-        "image": "/media/timeline-photos/timeline_id_28.webp"
+    "from": 1988,
+    "to": 1994,
+    "side": "right",
+    "image": "/media/timeline-photos/timeline_id_12.webp"
+  },
+  {
+    "title": {
+      "en": "Elementary School",
+      "ru": "Начальные классы"
     },
-    {
-        "text": {
-            "en": "After the department at IBM closed, I used the time for rest and sports.",
-            "ru": "После закрытия подразделения в IBM использовал время для отдыха и спорта."
-        },
-        "from": 2021,
-        "to": 2021,
-        "side": "right",
-        "icon": "vacation"
+    "text": {
+      "en": "My education began with unforgettable summer vacations by the sea and friendships with schoolmates that left indelible memories.",
+      "ru": "Мое образование началось с незабываемых летних каникул, проведенных у моря, и дружбы со школьными товарищами, которые оставили незабываемые воспоминания."
     },
-    {
-        "title": {
-            "en": "PwC",
-            "ru": "PwC"
-        },
-        "subtitle": {
-            "en": "Engineering Manager",
-            "ru": "Engineering Manager"
-        },
-        "text": {
-            "en": "Transitioning to PwC opened a new chapter in my career. Managing projects in the oil and gas and real estate development sectors brought new challenges. Project management in all its glory: from budgeting to signing off on documents. Working on projects using AI and ML with teams of up to 15 people was a significant step in my professional growth.",
-            "ru": "Переход в PwC открыл новую страницу в моей карьере. Управление проектами в нефтегазовой и девелоперской сферах с новыми вызовами. Project Management во всей красе: от бюджетирования до подписания документов. Работа над проектами с использованием AI и ML и командами до 15 человек стала значительным шагом в моем профессиональном росте."
-        },
-        "from": 2021,
-        "to": 2023,
-        "side": "right",
-        "kind": "work",
-        "image": "/media/timeline-photos/timeline_id_30.webp"
+    "from": 1994,
+    "to": 1998,
+    "side": "right",
+    "kind": "education",
+    "image": "/media/timeline-photos/timeline_id_13.webp"
+  },
+  {
+    "title": {
+      "en": "Middle School",
+      "ru": "Средние классы"
     },
-    {
-        "title": {
-            "en": "Freelance",
-            "ru": "Freelance"
-        },
-        "subtitle": {
-            "en": "Software Engineer",
-            "ru": "Software Engineer"
-        },
-        "text": {
-            "en": "After many years in corporate consulting, I decided to change pace and work on my own products. On my own, from architecture to UI, I built a prototype of a marketing SaaS platform, with the whole full stack on my shoulders. In parallel, I delved into cryptocurrencies and securities: I took training and wrote several trading bots and market analysis tools for myself.",
-            "ru": "После многих лет в корпоративном консалтинге я решил сменить ритм и заняться собственными продуктами. В одиночку, от архитектуры до интерфейса, собрал прототип маркетинговой SaaS-платформы, где весь full-stack был на мне. А параллельно углубился в сферу криптовалют и ценных бумаг: прошел обучение, написал для себя несколько торговых ботов и инструменты для анализа рынка."
-        },
-        "from": 2023,
-        "to": 2026,
-        "side": "right",
-        "kind": "work"
+    "text": {
+      "en": "During this period, sports became my faithful companion. I became the captain of the basketball team and first encountered computers, beginning to learn HTML and CSS.",
+      "ru": "В этот период спорт стал моим верным спутником. Я стал капитаном баскетбольной команды и впервые столкнулся с компьютером, начав изучать HTML и CSS."
     },
-    {
-        "text": {
-            "en": "A new chapter: relocation to Abu Dhabi.",
-            "ru": "Новая глава: релокация в Абу-Даби."
-        },
-        "from": 2026,
-        "to": 2026,
-        "side": "right",
-        "icon": "route"
+    "from": 1998,
+    "to": 2003,
+    "side": "right",
+    "kind": "education",
+    "image": "/media/timeline-photos/timeline_id_14.webp"
+  },
+  {
+    "title": {
+      "en": "High School",
+      "ru": "Старшие классы"
     },
-    {
-        "title": {
-            "en": "Presight",
-            "ru": "Presight"
-        },
-        "subtitle": {
-            "en": "Senior Frontend Engineer, Tech Lead",
-            "ru": "Senior Frontend Engineer, Tech Lead"
-        },
-        "text": {
-            "en": "After two years of freelancing, I returned to a big team, this time in Abu Dhabi. As a tech lead for internal AI products, I took one of them all the way from architecture to launch in November 2026. I also turned an AI-generated prototype into a proper codebase, had a hand in its multi-agent architecture, and took on the iOS and Android apps. In between, there are code reviews, advice for fellow engineers, and making sure quality never relies on luck.",
-            "ru": "После двух лет фриланса я вернулся в большую команду, теперь уже в Абу-Даби. Как техлид внутренних AI-продуктов провёл один из них от архитектуры до запуска в ноябре 2026-го. Ещё превратил сгенерированный AI прототип в полноценную кодовую базу, приложил руку к мультиагентной архитектуре и взялся за приложения для iOS и Android. А между делом — ревью, советы инженерам и забота о том, чтобы качество не держалось на честном слове."
-        },
-        "from": 2026,
-        "ongoing": true,
-        "side": "right",
-        "kind": "work",
-        "image": "/media/timeline-photos/timeline_id_40.webp"
+    "text": {
+      "en": "This was a time when studies became my main priority. Preparing for university entrance took all my attention.",
+      "ru": "Это было время, когда учеба стала моим главным приоритетом. Подготовка к поступлению в университет заняла всё мое внимание."
+    },
+    "from": 2003,
+    "to": 2005,
+    "side": "right",
+    "kind": "education",
+    "image": "/media/timeline-photos/timeline_id_15.webp"
+  },
+  {
+    "title": {
+      "en": "First Job",
+      "ru": "Первая работа"
+    },
+    "text": {
+      "en": "This period of life was filled with new discoveries. Working with my father and in an internet club, I found my calling in the world of technology.",
+      "ru": "Этот период жизни был наполнен новыми открытиями. Работая с отцом и в интернет-клубе, я нашел свое призвание в мире технологий."
+    },
+    "from": 2005,
+    "to": 2007,
+    "side": "right"
+  },
+  {
+    "text": {
+      "en": "Thanks to my mother's support, I completed a web development course that defined my career.",
+      "ru": "Благодаря поддержке мамы, прошел курс по веб-разработке, определивший мою карьеру."
+    },
+    "from": 2007,
+    "to": 2007,
+    "side": "right",
+    "icon": "friends"
+  },
+  {
+    "title": {
+      "en": "DreamArt",
+      "ru": "DreamArt"
+    },
+    "subtitle": {
+      "en": "Content Manager / Markup Developer",
+      "ru": "Контент-менеджер / Верстальщик"
+    },
+    "text": {
+      "en": "My first official job in IT. I started by filling websites with content and gradually moved to web design, discovering the world of web development.",
+      "ru": "Моя первая официальная работа в сфере IT. Начал с заполнения сайтов контентом и постепенно перешел к верстке, открывая для себя мир веб-разработки."
+    },
+    "from": 2007,
+    "to": 2010,
+    "side": "right",
+    "kind": "work",
+    "image": "/media/timeline-photos/timeline_id_18.webp"
+  },
+  {
+    "text": {
+      "en": "Relocation to Moscow.",
+      "ru": "Релокация в Москву."
+    },
+    "from": 2010,
+    "to": 2010,
+    "side": "right",
+    "icon": "route"
+  },
+  {
+    "title": {
+      "en": "QB",
+      "ru": "QB"
+    },
+    "subtitle": {
+      "en": "Markup Developer",
+      "ru": "Верстальщик"
+    },
+    "text": {
+      "en": "After graduation, I moved to Moscow where I met the head of the QB studio. I started working as a markup developer full of new ideas and a resolve to grow.",
+      "ru": "После получения диплома отправился в Москву, где встретил руководителя студии QB. Начал работать верстальщиком, полным новых идей и решимости расти."
+    },
+    "from": 2010,
+    "to": 2011,
+    "side": "right",
+    "kind": "work"
+  },
+  {
+    "title": {
+      "en": "DEFA",
+      "ru": "DEFA"
+    },
+    "subtitle": {
+      "en": "Junior Frontend Developer",
+      "ru": "Junior Frontend developer"
+    },
+    "text": {
+      "en": "At DEFA, I was fortunate to work in a studio ranked third in Russia. Despite quickly mastering HTML and CSS, JavaScript presented a challenge. Thanks to the support of my colleagues, I mastered jQuery, although I faced difficulties with vanilla JavaScript. I worked on websites for factories and auto dealers in tandem with designers and backend developers integrating layouts on Bitrix.",
+      "ru": "В DEFA мне посчастливилось работать в студии, занимавшей 3-е место в рейтинге по России. Несмотря на быстрое освоение верстки, JavaScript стал для меня вызовом. Благодаря поддержке коллег, я освоил jQuery, хотя и столкнулся с трудностями с чистым JS. Работал над сайтами для заводов и автодилеров, в тандеме с дизайнерами и бэкендерами, интегрирующими верстку на Bitrix."
+    },
+    "from": 2011,
+    "to": 2013,
+    "side": "right",
+    "kind": "work",
+    "video": {
+      "youtubeId": "IeStuiaomis",
+      "thumbnail": "/media/timeline-photos/thumbnail-defa.jpeg"
     }
+  },
+  {
+    "title": {
+      "en": "Product Companies",
+      "ru": "Продуктовые компании"
+    },
+    "subtitle": {
+      "en": "Middle Frontend Developer",
+      "ru": "Middle Frontend developer"
+    },
+    "text": {
+      "en": "In search of new challenges beyond studio work, I found them in product companies like Dialoggy, Roscontrol, and Business Youth.",
+      "ru": "В поисках новых вызовов за пределами студийной работы, я обнаружил их в продуктовых компаниях Dialoggy, Росконтроль, Бизнес-Молодость."
+    },
+    "from": 2013,
+    "to": 2014,
+    "side": "right",
+    "kind": "work"
+  },
+  {
+    "text": {
+      "en": "An ankle fracture at the gym sidelined me just before starting a new job.",
+      "ru": "Перелом лодыжки в спортзале вывел из строя перед выходом на новую работу."
+    },
+    "from": 2014,
+    "to": 2014,
+    "side": "right",
+    "icon": "injury"
+  },
+  {
+    "title": {
+      "en": "Media-Storm",
+      "ru": "Media-Storm"
+    },
+    "subtitle": {
+      "en": "Middle Frontend Developer",
+      "ru": "Middle Frontend developer"
+    },
+    "text": {
+      "en": "Returning to studio work at Media-Storm marked a new stage in my development. Working on projects for developers, I delved into the world of vector graphics and animations.",
+      "ru": "Возврат в студийную работу в Media-Storm стал новым этапом моего развития. Работая над проектами для застройщиков, погрузился в мир векторной графики и анимаций."
+    },
+    "from": 2014,
+    "to": 2015,
+    "side": "right",
+    "kind": "work",
+    "image": "/media/timeline-photos/timeline_id_22.webp"
+  },
+  {
+    "text": {
+      "en": "Burnout led to a pause: I resigned, sold my belongings, and took a break to relax.",
+      "ru": "Выгорание привело к паузе: уволился, продал вещи, уехал отдыхать."
+    },
+    "from": 2015,
+    "to": 2015,
+    "side": "right",
+    "icon": "route"
+  },
+  {
+    "title": {
+      "en": "IBM Russia",
+      "ru": "IBM Russia"
+    },
+    "subtitle": {
+      "en": "Senior Frontend Developer",
+      "ru": "Senior Frontend developer"
+    },
+    "text": {
+      "en": "After some rest, I returned to work in Moscow with renewed energy. The interview at IBM was an unexpected turn. Receiving the offer, I could not hide my excitement. Working with React provided the opportunity to grow quickly, and soon I was confidently handling tasks for the banking sector.",
+      "ru": "После отдыха, с новыми силами, вернулся к работе в Москве. Собеседование в IBM стало неожиданным поворотом. Получив предложение, я не смог скрыть свой восторг. Работа с React предоставила возможность быстро расти, и вскоре я уже уверенно справлялся с задачами для банковской сферы."
+    },
+    "from": 2015,
+    "to": 2018,
+    "side": "right",
+    "kind": "work",
+    "image": "/media/timeline-photos/timeline_id_24.webp"
+  },
+  {
+    "text": {
+      "en": "A short-term relocation to Baku on a project brought new challenges and experiences.",
+      "ru": "Краткосрочная релокация в Баку на проект принесла новые вызовы и впечатления."
+    },
+    "from": 2018,
+    "to": 2018,
+    "side": "right",
+    "icon": "route"
+  },
+  {
+    "title": {
+      "en": "IBM Caspian",
+      "ru": "IBM Caspian"
+    },
+    "subtitle": {
+      "en": "Technical Leader",
+      "ru": "Technical Leader"
+    },
+    "text": {
+      "en": "Being promoted to Technical leader was unexpected but thrilling. This period was pivotal for my transition to a managerial role. I became involved in all processes, from project management to team management and negotiations, working on a project for one of the largest banks in Azerbaijan.",
+      "ru": "Повышение до технического лидера было неожиданным, но волнующим. Этот период стал ключевым для моего перехода на менеджерскую роль. Я стал участником всех процессов, от руководства проектами до управления командами и ведения переговоров, работая над проектом для одного из крупнейших банков Азербайджана."
+    },
+    "from": 2018,
+    "to": 2019,
+    "side": "right",
+    "kind": "work",
+    "image": "/media/timeline-photos/timeline_id_26.webp"
+  },
+  {
+    "text": {
+      "en": "I returned to Moscow after the project in Baku, ready for new projects.",
+      "ru": "Вернулся в Москву после проекта в Баку, готов к новым проектам."
+    },
+    "from": 2019,
+    "to": 2019,
+    "side": "right",
+    "icon": "route"
+  },
+  {
+    "title": {
+      "en": "IBM Russia",
+      "ru": "IBM Russia"
+    },
+    "subtitle": {
+      "en": "Technical Lead, Project Manager",
+      "ru": "Technical Lead, Project Manager"
+    },
+    "text": {
+      "en": "The variety of consulting projects became an excellent proving ground for development. I started as a technical lead on projects for an oil and gas company, then moved into the new role of Project Manager with a team of seven. An IT strategy project became a new challenge, but with the support of a mentor, I successfully coped and continued to work with less consultation.",
+      "ru": "Разнообразие консалтинговых проектов стало отличным полигоном для развития. Сначала я был техлидом на проектах для нефтегазовой компании, а затем перешел в новую роль Project Manager с командой из семи человек. Проект по ИТ-стратегии стал новым вызовом, но благодаря поддержке куратора я успешно справился и продолжил работать уже с меньшим количеством консультаций."
+    },
+    "from": 2019,
+    "to": 2021,
+    "side": "right",
+    "kind": "work",
+    "image": "/media/timeline-photos/timeline_id_28.webp"
+  },
+  {
+    "text": {
+      "en": "After the department at IBM closed, I used the time for rest and sports.",
+      "ru": "После закрытия подразделения в IBM использовал время для отдыха и спорта."
+    },
+    "from": 2021,
+    "to": 2021,
+    "side": "right",
+    "icon": "vacation"
+  },
+  {
+    "title": {
+      "en": "PwC",
+      "ru": "PwC"
+    },
+    "subtitle": {
+      "en": "Engineering Manager",
+      "ru": "Engineering Manager"
+    },
+    "text": {
+      "en": "Transitioning to PwC opened a new chapter in my career. Managing projects in the oil and gas and real estate development sectors brought new challenges. Project management in all its glory: from budgeting to signing off on documents. Working on projects using AI and ML with teams of up to 15 people was a significant step in my professional growth.",
+      "ru": "Переход в PwC открыл новую страницу в моей карьере. Управление проектами в нефтегазовой и девелоперской сферах с новыми вызовами. Project Management во всей красе: от бюджетирования до подписания документов. Работа над проектами с использованием AI и ML и командами до 15 человек стала значительным шагом в моем профессиональном росте."
+    },
+    "from": 2021,
+    "to": 2023,
+    "side": "right",
+    "kind": "work",
+    "image": "/media/timeline-photos/timeline_id_30.webp"
+  },
+  {
+    "title": {
+      "en": "Freelance",
+      "ru": "Freelance"
+    },
+    "subtitle": {
+      "en": "Software Engineer",
+      "ru": "Software Engineer"
+    },
+    "text": {
+      "en": "After many years in corporate consulting, I decided to change pace and work on my own products. On my own, from architecture to UI, I built a prototype of a marketing SaaS platform, with the whole full stack on my shoulders. In parallel, I delved into cryptocurrencies and securities: I took training and wrote several trading bots and market analysis tools for myself.",
+      "ru": "После многих лет в корпоративном консалтинге я решил сменить ритм и заняться собственными продуктами. В одиночку, от архитектуры до интерфейса, собрал прототип маркетинговой SaaS-платформы, где весь full-stack был на мне. А параллельно углубился в сферу криптовалют и ценных бумаг: прошел обучение, написал для себя несколько торговых ботов и инструменты для анализа рынка."
+    },
+    "from": 2023,
+    "to": 2026,
+    "side": "right",
+    "kind": "work"
+  },
+  {
+    "text": {
+      "en": "A new chapter: relocation to Abu Dhabi.",
+      "ru": "Новая глава: релокация в Абу-Даби."
+    },
+    "from": 2026,
+    "to": 2026,
+    "side": "right",
+    "icon": "route"
+  },
+  {
+    "title": {
+      "en": "Presight",
+      "ru": "Presight"
+    },
+    "subtitle": {
+      "en": "Senior Frontend Engineer, Tech Lead",
+      "ru": "Senior Frontend Engineer, Tech Lead"
+    },
+    "text": {
+      "en": "After two years of freelancing, I returned to a big team, this time in Abu Dhabi. As a tech lead for internal AI products, I took one of them all the way from architecture to launch in November 2026. I also turned an AI-generated prototype into a proper codebase, had a hand in its multi-agent architecture, and took on the iOS and Android apps. In between, there are code reviews, advice for fellow engineers, and making sure quality never relies on luck.",
+      "ru": "После двух лет фриланса я вернулся в большую команду, теперь уже в Абу-Даби. Как техлид внутренних AI-продуктов провёл один из них от архитектуры до запуска в ноябре 2026-го. Ещё превратил сгенерированный AI прототип в полноценную кодовую базу, приложил руку к мультиагентной архитектуре и взялся за приложения для iOS и Android. А между делом — ревью, советы инженерам и забота о том, чтобы качество не держалось на честном слове."
+    },
+    "from": 2026,
+    "ongoing": true,
+    "side": "right",
+    "kind": "work",
+    "image": "/media/timeline-photos/timeline_id_40.webp"
+  }
 ]
