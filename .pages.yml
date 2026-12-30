@@ -36,7 +36,7 @@ components:
     label: Блоки текста
     type: object
     list:
-      collapsible: { collapsed: true, summary: '{index}. {title}' }
+      collapsible: { collapsed: true, summary: '{index}. {title.ru}' }
     fields:
       - { name: title, label: Заголовок, type: string, required: true, localized: true }
       - name: text
@@ -79,8 +79,8 @@ components:
       collection: tags
       multiple: true
       value: '{id}'
-      label: '{title}'
-      search: title,id
+      label: '{fields.title.ru}'
+      search: fields.title.ru,id
 
 content:
   - name: timeline
@@ -89,7 +89,7 @@ content:
     path: src/content/timeline.json
     i18n: { scheme: fields }
     list:
-      collapsible: { collapsed: true, summary: '{from} – {to} · {title}' }
+      collapsible: { collapsed: true, summary: '{from} – {to} · {title.ru} {text.ru}' }
     fields:
       - { name: title, label: Заголовок, type: string, localized: true }
       - { name: subtitle, label: Должность или подзаголовок, type: string, localized: true }
@@ -144,7 +144,7 @@ content:
     path: src/content/skills.json
     i18n: { scheme: fields }
     list:
-      collapsible: { collapsed: true, summary: '{title}' }
+      collapsible: { collapsed: true, summary: '{title.ru}' }
     fields:
       - { name: type, component: area }
       - { name: title, label: Название, type: string, required: true, localized: true }
@@ -158,7 +158,7 @@ content:
     path: src/content/portfolio.json
     i18n: { scheme: fields }
     list:
-      collapsible: { collapsed: true, summary: '{title}' }
+      collapsible: { collapsed: true, summary: '{title.ru}' }
     fields:
       - { name: type, component: area }
       - { name: title, label: Название, type: string, required: true, localized: true }
@@ -176,7 +176,7 @@ content:
     path: src/content/projects.json
     i18n: { scheme: fields }
     list:
-      collapsible: { collapsed: true, summary: '{title}' }
+      collapsible: { collapsed: true, summary: '{title.ru}' }
     fields:
       - name: id
         label: ID
@@ -201,7 +201,7 @@ content:
     path: src/content/views-and-ideas.json
     i18n: { scheme: fields }
     list:
-      collapsible: { collapsed: true, summary: '{title}' }
+      collapsible: { collapsed: true, summary: '{title.ru}' }
     fields:
       - { name: title, label: Заголовок, type: string, required: true, localized: true }
       - name: link
@@ -222,7 +222,7 @@ content:
     path: src/content/tags.json
     i18n: { scheme: fields }
     list:
-      collapsible: { collapsed: true, summary: '{title}' }
+      collapsible: { collapsed: true, summary: '{title.ru}' }
     fields:
       - name: id
         label: ID
