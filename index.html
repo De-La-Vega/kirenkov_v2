@@ -21,10 +21,11 @@
         <title>Vitaliy Kirenkov</title>
         <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Roboto:wght@400;500;600&display=swap" as="style">
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Roboto:wght@400;500;600&display=swap">
+        <!-- The hero is rendered by the script, these let the browser fetch its assets right away -->
+        <link rel="preload" as="font" type="font/woff2" href="/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2" crossorigin>
+        <link rel="preload" as="font" type="font/woff2" href="/node_modules/@fontsource-variable/roboto/files/roboto-latin-wght-normal.woff2" crossorigin>
+        <link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(max-width: 767.98px)" href="/src/assets/hero_preview_800x1000.webp" imagesrcset="/src/assets/hero-mobile_preview_400x500.webp 1x, /src/assets/hero_preview_800x1000.webp 2x">
+        <link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(min-width: 768px)" href="/src/assets/hero_preview_800x1000.webp" imagesrcset="/src/assets/hero_preview_800x1000.webp 1x, /src/assets/hero_previewRetina_1600x2000.webp 2x">
         <script>
             const savedTheme = localStorage.getItem('app_theme') || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
             document.documentElement.setAttribute('data-theme', savedTheme);

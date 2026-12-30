@@ -20,7 +20,6 @@ export const ViewsAndIdeas = () => {
                             href={link}
                             target="_blank"
                             rel="noreferrer"
-                            aria-label={`${label}, ${t('viewsAndIdeas.semanticDescriptions.link')}`}
                             className="block transition-all hover:text-text-secondary"
                         >
                             <div className="group mb-2 h-50 overflow-hidden rounded-[4px] bg-surface-2 shadow-[0_0_20px_0_#0000ff10]">
@@ -28,6 +27,7 @@ export const ViewsAndIdeas = () => {
                             </div>
                             <Badges list={tags} />
                             <h3 className="mt-4 text-md leading-normal font-semibold">{label}</h3>
+                            <span className="sr-only">{t('viewsAndIdeas.semanticDescriptions.link')}</span>
                         </a>
                     </li>
                 ))}

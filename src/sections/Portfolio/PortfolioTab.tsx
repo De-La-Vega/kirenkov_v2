@@ -17,7 +17,7 @@ export const PortfolioTab = ({ label, isActive, onClick, icon, badges }: TProps)
     <button
         type="button"
         role="tab"
-        aria-label={label}
+        aria-label={icon && label}
         aria-selected={isActive}
         onClick={onClick}
         className={classNames(
