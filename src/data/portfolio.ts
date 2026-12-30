@@ -1,68 +1,41 @@
-import { faChalkboardTeacher } from '@fortawesome/free-solid-svg-icons/faChalkboardTeacher';
-import { faFilm } from '@fortawesome/free-solid-svg-icons/faFilm';
-import { faLaptopCode } from '@fortawesome/free-solid-svg-icons/faLaptopCode';
-import { faTasks } from '@fortawesome/free-solid-svg-icons/faTasks';
-import type { TFunction } from 'i18next';
-// Blogging
-import blogging_1 from '../assets/portfolio/blogging-1.mp4';
-import blogging_2 from '../assets/portfolio/blogging-2.mp4';
-import blogging_3 from '../assets/portfolio/blogging-3.mp4';
-import yt_thumbnail from '../assets/portfolio/thumbnail-portfolio.jpeg';
-import { SKILLS_TYPE } from '../enums';
-import type { TContentItem, TImage, TPortfolioItem, TProject } from '../models';
-import { translateObject } from '../utils/translateObject';
-import { getImage } from './images';
+import portfolio from '../content/portfolio.json';
+import projects from '../content/projects.json';
+import type { TPortfolioRecord, TProjectRecord } from '../content/schema';
+import type { LANGUAGE } from '../enums';
+import type { TPortfolioItem, TProject } from '../models';
+import { AREA_ICON } from './areas';
+import { getSections, localize } from './localize';
+import { getClip, getImage, getVideo } from './media';
+import { getTags } from './tags';
 
-export const getPortfolioData = (t: TFunction): TPortfolioItem[] => [
-    {
-        id: SKILLS_TYPE.MANAGEMENT,
-        type: SKILLS_TYPE.MANAGEMENT,
-        icon: faTasks,
-        label: t(`portfolio.list.${SKILLS_TYPE.MANAGEMENT}.label`),
-        projects: translateObject<TProject[]>(t, `portfolio.list.${SKILLS_TYPE.MANAGEMENT}.content`),
-    },
-    {
-        id: SKILLS_TYPE.PROGRAMMING,
-        type: SKILLS_TYPE.PROGRAMMING,
-        icon: faLaptopCode,
-        label: t(`portfolio.list.${SKILLS_TYPE.PROGRAMMING}.label`),
-        projects: translateObject<TProject[]>(t, `portfolio.list.${SKILLS_TYPE.PROGRAMMING}.content`),
-    },
-    {
-        id: SKILLS_TYPE.BLOGGING,
-        type: SKILLS_TYPE.BLOGGING,
-        icon: faFilm,
-        label: t(`portfolio.list.${SKILLS_TYPE.BLOGGING}.label`),
-        content: translateObject<TContentItem[]>(t, `portfolio.list.${SKILLS_TYPE.BLOGGING}.content`),
-        video: { id: '2Bo619QsSE4', width: 400, height: 225, thumbnail: yt_thumbnail },
-        videoGallery: [
-            { id: blogging_1, width: 200, height: 355 },
-            { id: blogging_2, width: 200, height: 355 },
-            { id: blogging_3, width: 200, height: 355 },
-        ],
-    },
-    {
-        id: SKILLS_TYPE.CONSULTING,
-        type: SKILLS_TYPE.CONSULTING,
-        icon: faChalkboardTeacher,
-        label: t(`portfolio.list.${SKILLS_TYPE.CONSULTING}.label`),
-        content: translateObject<TContentItem[]>(t, `portfolio.list.${SKILLS_TYPE.CONSULTING}.content`),
-        image: getImage('portfolio/consulting_main', t(`portfolio.list.${SKILLS_TYPE.CONSULTING}.label`)),
-    },
-];
+const getProject = (project: TProjectRecord, language: LANGUAGE): TProject => ({
+    id: project.id,
+    label: localize(project.title, language),
+    role: localize(project.role, language),
+    goal: localize(project.goal, language),
+    team: localize(project.team, language),
+    completedObjectives: localize(project.objectives, language),
+    technologies: project.technologies,
+    tools: project.tools,
+    classification: getTags(project.tags, language),
+    images: project.gallery?.map(({ title, image }) => getImage(image, title)) ?? [],
+});
 
-/** Alt texts of the project screenshots, keyed by `imageGalleryKeys` from the translation files. */
-const PROJECT_IMAGE_ALT: Record<string, string> = {
-    studio_sibur: 'Sibur',
-    studio_ecos: 'Ecos',
-    studio_uralkali: 'Uralkali',
-    fl_dreamline: 'Dreamline',
-    fl_home_sea: 'Home sea',
-    studio_slav_dvor: 'Slavyanskiy dvor',
-    fl_brand_art: 'Brand Art',
-    fl_lansklad: 'Lansklad',
-    studio_tnk: 'TNK',
-};
+export const getPortfolioData = (language: LANGUAGE): TPortfolioItem[] =>
+    (portfolio as TPortfolioRecord[]).map(({ type, title, image, video, sections, clips }) => {
+        const label = localize(title, language);
+        const areaProjects = (projects as TProjectRecord[]).filter(({ area }) => area === type);
 
-export const getProjectImages = (keys: string[] = []): TImage[] =>
-    keys.map((key) => getImage(`portfolio/freelanceAndStudios/${key}`, PROJECT_IMAGE_ALT[key] ?? ''));
+        return {
+            type,
+            label,
+            icon: AREA_ICON[type],
+            image: image ? getImage(image, label) : undefined,
+            video: video ? getVideo(video, 400, 225) : undefined,
+            content: sections?.length ? getSections(sections, language) : undefined,
+            videoGallery: clips?.length
+                ? clips.map((clip) => ({ id: getClip(clip), width: 200, height: 355 }))
+                : undefined,
+            projects: areaProjects.length ? areaProjects.map((project) => getProject(project, language)) : undefined,
+        };
+    });

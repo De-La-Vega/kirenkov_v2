@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
-import { TIMELINE } from '../../data/timeline';
-import { TIMELINE_SIDE } from '../../enums';
+import { getTimelineData } from '../../data/timeline';
+import { LANGUAGE, TIMELINE_SIDE } from '../../enums';
 import type { TTimelineItem } from '../../models';
 
 import { getTimelineLayout } from './layout';
@@ -11,6 +11,7 @@ const item = (from: number, to: TTimelineItem['to'], side = TIMELINE_SIDE.RIGHT)
     from,
     to,
     side,
+    description: '',
 });
 
 const getYears = (items: TTimelineItem[], currentYear = 2026) =>
@@ -79,7 +80,9 @@ describe('getTimelineLayout', () => {
     });
 
     it('has no overlapping items on the right side of the real timeline', () => {
-        const right = getTimelineLayout(TIMELINE, 2026).rows.filter(({ item }) => item.side === TIMELINE_SIDE.RIGHT);
+        const right = getTimelineLayout(getTimelineData(LANGUAGE.EN), 2026).rows.filter(
+            ({ item }) => item.side === TIMELINE_SIDE.RIGHT,
+        );
         const spans = right.map(({ gridRow }) => gridRow.split(' / ').map(Number)).sort(([a], [b]) => a - b);
 
         for (const [index, [start]] of spans.entries()) {

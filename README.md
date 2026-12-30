@@ -40,8 +40,18 @@ Personal website and portfolio — a minimalistic single-page application built 
 Screenshots are not stored in git: run `npm run build && npm run test:visual:update` before
 changing styles, then build again and run `npm run test:visual`.
 
-### Adding a timeline item
+### Editing the content
 
-1. Add the item to `src/data/timeline.ts`. Use `to: 'now'` for an ongoing period.
-2. Add its texts to `timeline.list` in `src/locales/{en,ru}/translation.json` under the same id.
-3. For a photo, set `hasImage: true` and put its four `.webp` versions into `src/assets/timeline-photos`.
+All texts, dates and links live in `src/content/*.json`, both languages side by side:
+`{ "en": "Work", "ru": "Работа" }`. Interface labels stay in `src/locales`.
+
+- `timeline.json`: `from` and `to` are years. Use `"ongoing": true` instead of `to` for a current period
+  and `to` equal to `from` for a single event.
+- `skills.json`, `portfolio.json`: areas of expertise. Texts support `**bold**`, `[links](https://…)` and
+  blank lines between paragraphs.
+- `projects.json`: portfolio projects, `area` puts them into a tab of the portfolio.
+- `views-and-ideas.json`, `tags.json`, `profile.json`: external links, tags referred to by id, job titles.
+
+Pictures and clips go to `src/media` as a single file and are referred to as `/media/…`, for pictures 1200px
+wide is enough. The build cuts the smaller versions. `npm test` checks the files against
+`src/content/schema.ts` and reports missing translations, tags and media.

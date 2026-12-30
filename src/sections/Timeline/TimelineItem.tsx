@@ -1,13 +1,10 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import classNames from 'classnames';
-import { useTranslation } from 'react-i18next';
 
 import { GalleryWrapper } from '../../components/GalleryWrapper';
 import { YouTubePreview } from '../../components/YouTubePreview';
-import { getImage } from '../../data/images';
 import { TIMELINE_SIDE } from '../../enums';
-import type { TTimelineContent, TTimelineItem } from '../../models';
-import { translateObject } from '../../utils/translateObject';
+import type { TTimelineItem } from '../../models';
 
 import type { TTimelineRow } from './layout';
 
@@ -17,8 +14,7 @@ type TContentProps = {
 };
 
 const Text = ({ item, className }: TContentProps) => {
-    const { t } = useTranslation();
-    const { heading, subheading, description } = translateObject<TTimelineContent>(t, `timeline.list.${item.id}`);
+    const { heading, subheading, description } = item;
 
     return (
         <div data-wave-anchor className={classNames('min-w-0 flex-1 wrap-break-word', className)}>
@@ -34,15 +30,12 @@ const Text = ({ item, className }: TContentProps) => {
 };
 
 const Media = ({ item, className }: TContentProps) => {
-    const { t } = useTranslation();
     const mediaClassName = classNames('max-w-2/5 max-md:hidden', className);
 
     if (item.video) return <YouTubePreview video={item.video} className={mediaClassName} />;
-    if (!item.hasImage) return null;
+    if (!item.image) return null;
 
-    const image = getImage(`timeline-photos/${item.id.replaceAll('-', '_')}`, t(`timeline.list.${item.id}.heading`));
-
-    return <GalleryWrapper images={[image]} itemClassName={mediaClassName} />;
+    return <GalleryWrapper images={[item.image]} itemClassName={mediaClassName} />;
 };
 
 /** Offsets of the bracket and of the text next to it, by level */
