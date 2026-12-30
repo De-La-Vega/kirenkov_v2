@@ -31,9 +31,20 @@ components:
     type: object
     required: true
     fields:
+      - { name: ru, label: 'Заголовок, RU', type: string, required: true }
+      - { name: en, label: 'Заголовок, EN', type: string, required: true }
+  optionalTitleRuEn:
+    type: object
+    fields:
+      - { name: ru, label: 'Заголовок, RU', type: string, required: true }
+      - { name: en, label: 'Заголовок, EN', type: string, required: true }
+  lineRuEn:
+    type: object
+    required: true
+    fields:
       - { name: ru, label: Русский, type: string, required: true }
       - { name: en, label: English, type: string, required: true }
-  optionalTitleRuEn:
+  optionalLineRuEn:
     type: object
     fields:
       - { name: ru, label: Русский, type: string, required: true }
@@ -42,8 +53,8 @@ components:
     type: object
     required: true
     fields:
-      - { name: ru, label: Русский, type: text, required: true }
-      - { name: en, label: English, type: text, required: true }
+      - { name: ru, label: 'Текст, RU', type: text, required: true }
+      - { name: en, label: 'Текст, EN', type: text, required: true }
   sections:
     label: Блоки текста
     type: object
@@ -102,14 +113,14 @@ content:
     subfolders: false
     filename: { template: '{from}-{title.en}.json', field: create }
     view:
-      fields: [from, to, title.ru, text.ru, kind, side]
+      fields: [from, to, title.ru, text.ru, kind]
       primary: title.ru
-      sort: [from, to, title.ru, kind, side]
+      sort: [from, to, title.ru, kind]
       search: [title.ru, title.en, text.ru, text.en]
       default: { sort: from, order: desc }
     fields:
       - { name: title, component: optionalTitleRuEn, label: Заголовок }
-      - { name: subtitle, component: optionalTitleRuEn, label: Должность или подзаголовок }
+      - { name: subtitle, component: optionalLineRuEn, label: Должность или подзаголовок }
       - { name: text, component: textRuEn, label: Текст }
       - { name: from, label: Год начала, type: number, required: true, options: { min: 1988, max: 2100 } }
       - name: to
@@ -193,11 +204,11 @@ content:
     subfolders: false
     filename: { template: '{title.en}.json', field: create }
     view:
-      fields: [title.ru, area, role.ru, order]
+      fields: [order, title.ru, area]
       primary: title.ru
       sort: [order, area, title.ru]
       search: [title.ru, title.en, goal.ru, goal.en]
-      default: { sort: area, order: desc }
+      default: { sort: order, order: asc }
     fields:
       - { name: title, component: titleRuEn, label: Название }
       - { name: area, component: area }
@@ -206,7 +217,7 @@ content:
         description: Чем меньше число, тем выше в списке
         type: number
         required: true
-      - { name: role, component: titleRuEn, label: Моя роль }
+      - { name: role, component: lineRuEn, label: Моя роль }
       - { name: goal, component: textRuEn, label: Цель }
       - { name: team, component: textRuEn, label: Команда }
       - { name: objectives, component: textRuEn, label: Результаты, list: { min: 1, collapsible: { collapsed: true, summary: '{index}. {ru}' } } }
@@ -223,7 +234,7 @@ content:
     subfolders: false
     filename: { template: '{title.en}.json', field: create }
     view:
-      fields: [title.ru, link, order]
+      fields: [order, title.ru, link]
       primary: title.ru
       sort: [order, title.ru]
       search: [title.ru, title.en, link]
@@ -267,7 +278,7 @@ content:
     type: file
     path: src/content/profile.json
     fields:
-      - { name: positions, component: titleRuEn, label: Должности, list: { min: 1, collapsible: { summary: '{ru}' } } }
+      - { name: positions, component: lineRuEn, label: Должности, list: { min: 1, collapsible: { summary: '{ru}' } } }
       - name: careerStart
         label: Год начала карьеры
         description: От него считается число лет опыта
