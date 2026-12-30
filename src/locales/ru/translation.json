@@ -2,8 +2,14 @@
     "navigation": {
         "timeline": "Мой путь",
         "skills": "Навыки",
-        "portfolio": "Портфолио",
-        "viewsAndIdeas": "Взгляды и Идеи"
+        "portfolio": "Портфолио"
+    },
+    "kickers": {
+        "timeline": "Работа, учёба и хобби",
+        "skills": "От кода до управления командой",
+        "portfolio": "Что получилось на практике",
+        "articles": "Заметки о работе и людях",
+        "publications": "Интервью и гостевые материалы"
     },
     "hero": {
         "name": "Виталий \nКиренков",
@@ -40,11 +46,17 @@
             "gallery": "Галерея"
         }
     },
-    "viewsAndIdeas": {
+    "publications": {
+        "title": "В медиа",
         "semanticDescriptions": {
             "link": "узнайте больше об этой теме",
             "tags": "Теги, связанные с содержимым"
         }
+    },
+    "articles": {
+        "title": "Статьи",
+        "all": "Все статьи",
+        "description": "Статьи Виталия Киренкова о разработке, управлении и работе в команде."
     },
     "systemInformation": {
         "videoSupport": "Ваш браузер не поддерживает тег video.",

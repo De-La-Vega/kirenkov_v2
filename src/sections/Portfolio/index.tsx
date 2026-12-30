@@ -31,7 +31,7 @@ export const Portfolio = () => {
     const activeProject = projects?.find((project) => project.id === projectId) ?? projects?.[0];
 
     return (
-        <Section id={SECTION.PORTFOLIO} title={t('navigation.portfolio')}>
+        <Section id={SECTION.PORTFOLIO} title={t('navigation.portfolio')} kicker={t('kickers.portfolio')}>
             <div className={classNames('flex gap-10 max-lg:gap-5 max-md:flex-col', ACCENT_CLASS[activeType])}>
                 <PortfolioColumn title={t('portfolio.subheading.fieldOfActivity')} className="lg:basis-[24%]">
                     <PortfolioSelect

@@ -27,7 +27,7 @@ export const ScrollTop = () => {
             aria-label={t('a11y.scrollToTop')}
             onClick={() => window.scrollTo({ top: 0 })}
             className={classNames(
-                'fixed right-10 bottom-10 z-7 flex size-[50px] items-center justify-center rounded-full border-2 border-primary bg-button text-md text-white transition-all hover:text-primary',
+                'fixed right-[calc(--spacing(10)+var(--scrollbar-width))] bottom-10 z-10 flex size-[50px] items-center justify-center rounded-full border-2 border-primary bg-button text-md text-white transition-[color,opacity,visibility,translate] hover:text-primary',
                 { 'invisible translate-y-[25px] opacity-0': !isVisible },
             )}
         >

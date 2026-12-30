@@ -2,8 +2,14 @@
     "navigation": {
         "timeline": "My way",
         "skills": "Skills",
-        "portfolio": "Portfolio",
-        "viewsAndIdeas": "Views and Ideas"
+        "portfolio": "Portfolio"
+    },
+    "kickers": {
+        "timeline": "Work, education and hobbies",
+        "skills": "From code to leading teams",
+        "portfolio": "What it looks like in practice",
+        "articles": "Notes on work and people",
+        "publications": "Interviews and guest pieces"
     },
     "hero": {
         "name": "Vitaliy \nKirenkov",
@@ -40,11 +46,17 @@
             "gallery": "Gallery"
         }
     },
-    "viewsAndIdeas": {
+    "publications": {
+        "title": "In the media",
         "semanticDescriptions": {
             "link": "read more about this topic",
             "tags": "Tags related to the content"
         }
+    },
+    "articles": {
+        "title": "Articles",
+        "all": "All articles",
+        "description": "Articles by Vitaliy Kirenkov about engineering, management and working in a team."
     },
     "systemInformation": {
         "videoSupport": "Your browser does not support the video tag.",

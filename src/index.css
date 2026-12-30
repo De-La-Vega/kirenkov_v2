@@ -1,6 +1,8 @@
 @import 'tailwindcss';
 @import '@fontsource-variable/inter/wght.css';
 @import '@fontsource-variable/roboto/wght.css';
+/* The script would add it too late for the static pages */
+@import '@fortawesome/fontawesome-svg-core/styles.css';
 
 @custom-variant dark ([data-theme='dark'] &);
 
@@ -78,6 +80,7 @@
     --color-surface-0: var(--surface-0);
     --color-surface-1: var(--surface-1);
     --color-surface-2: var(--surface-2);
+    --color-sheet: var(--sheet);
     --color-tabs: var(--tabs);
     --color-line: var(--line);
     --color-text: var(--text);
@@ -91,6 +94,7 @@
     --surface-0: #f9f9f9;
     --surface-1: #f5f5f5;
     --surface-2: #fbfaf7;
+    --sheet: #fff;
     --tabs: #f3f3f3;
     --line: #efefef;
     --text: #1c1d20;
@@ -103,6 +107,9 @@
     --accent-blogging: #d64933;
     --accent-consulting: #9f87af;
 
+    /* Width of the scrollbar while the open menu hides it */
+    --scrollbar-width: 0px;
+
     /* Font Awesome 7 renders fixed-width icons by default */
     --fa-width: auto;
 }
@@ -111,6 +118,7 @@
     --surface-0: #1c1d20;
     --surface-1: #212125;
     --surface-2: #262629;
+    --sheet: #17181a;
     --tabs: #262629;
     --line: #27272b;
     --text: #fff;
@@ -144,6 +152,7 @@
     }
 
     body {
+        padding-right: var(--scrollbar-width);
         color: var(--text);
         background-color: var(--surface-0);
         -webkit-font-smoothing: antialiased;
@@ -169,30 +178,30 @@
     }
 }
 
-/* Underline that collapses on hover; `--underline` overrides its color */
+/* Static first screen, see HeroShell */
+html[data-opens-below] [data-hero-shell] :is(main, a) {
+    visibility: hidden;
+}
+
+/* Starts together with the page, not twice */
+[data-hero-shell] .animate-bg-line {
+    animation: none;
+}
+
+/* Underline with a highlight that fades in on hover. Its size is not animated: the edges would jump by whole pixels.
+   `--underline` overrides the color of the line. */
 @utility link-underline {
-    position: relative;
     padding-bottom: 2px;
-    transition: 0.2s;
+    background:
+        linear-gradient(var(--underline, currentColor), var(--underline, currentColor)) 0 100% / 100% 1px no-repeat;
+    transition:
+        color 0.2s,
+        background-color 0.2s;
 
-    &::after {
-        position: absolute;
-        bottom: 0;
-        left: 0;
-        width: 100%;
-        height: 1px;
-        content: '';
-        background: var(--underline, var(--text));
-        transition: 0.2s;
-    }
-
-    &:hover {
-        color: var(--color-primary);
-
-        &::after {
-            width: 0%;
-            background: var(--color-primary);
-        }
+    &:hover,
+    &:focus-visible {
+        color: var(--color-ink);
+        background-color: var(--color-primary);
     }
 }
 
@@ -231,4 +240,86 @@
 
 @utility slide-wave {
     transform: translateX(calc(var(--wave, 0) * var(--wave, 0) * 90px));
+}
+
+/* Text of an article rendered from Markdown */
+@utility article-body {
+    font-size: 1.125rem;
+    line-height: 1.7;
+    overflow-wrap: break-word;
+
+    & > * + * {
+        margin-top: 1.25em;
+    }
+
+    & :is(h2, h3, h4) {
+        margin-top: 2em;
+        font-family: var(--font-heading);
+        font-weight: 600;
+        line-height: 1.3;
+    }
+
+    & h2 {
+        font-size: 1.5rem;
+    }
+
+    & h3 {
+        font-size: 1.25rem;
+    }
+
+    & :is(ul, ol) {
+        padding-left: 1.25em;
+    }
+
+    & ul {
+        list-style: disc;
+    }
+
+    & ol {
+        list-style: decimal;
+    }
+
+    & li + li {
+        margin-top: 0.5em;
+    }
+
+    & li::marker {
+        color: var(--color-primary);
+    }
+
+    & a {
+        @apply link-underline;
+
+        --underline: var(--color-primary);
+    }
+
+    & blockquote {
+        padding-left: 1em;
+        border-left: 2px solid var(--color-primary);
+    }
+
+    & :is(code, pre) {
+        font-size: 0.875em;
+        background: var(--surface-2);
+        border-radius: 4px;
+    }
+
+    & code {
+        padding: 0.15em 0.35em;
+    }
+
+    & pre {
+        padding: 1em;
+        overflow-x: auto;
+
+        & code {
+            padding: 0;
+            font-size: 1em;
+        }
+    }
+
+    & img {
+        height: auto;
+        border-radius: 4px;
+    }
 }

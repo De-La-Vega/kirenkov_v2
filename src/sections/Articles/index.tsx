@@ -1,0 +1,46 @@
+import { useMemo } from 'react';
+import { useTranslation } from 'react-i18next';
+
+import { CARD_GRID, Card } from '../../components/Card';
+import { Section } from '../../components/Section';
+import { ARTICLES_URL, getArticlesData } from '../../data/articles';
+import { SECTION } from '../../enums';
+import { useLanguage } from '../../hooks/useLanguage';
+
+const LATEST_ARTICLES = 6;
+
+export const Articles = () => {
+    const { t } = useTranslation();
+    const language = useLanguage();
+    const articles = useMemo(() => getArticlesData(language).slice(0, LATEST_ARTICLES), [language]);
+
+    return (
+        <Section
+            id={SECTION.ARTICLES}
+            title={t('articles.title')}
+            kicker={t('kickers.articles')}
+            className="bg-surface-1"
+        >
+            <ul className={CARD_GRID}>
+                {articles.map(({ slug, link, image, label, tags, lang }) => (
+                    <li key={slug}>
+                        <Card
+                            link={link}
+                            image={image}
+                            label={label}
+                            tags={tags}
+                            lang={lang === language ? undefined : lang}
+                            isWide
+                        />
+                    </li>
+                ))}
+            </ul>
+
+            <p className="mt-10 text-sm">
+                <a href={ARTICLES_URL} className="link-underline font-semibold">
+                    {t('articles.all')}
+                </a>
+            </p>
+        </Section>
+    );
+};

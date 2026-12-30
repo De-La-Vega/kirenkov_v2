@@ -194,5 +194,145 @@
       "ru": "Блоггинг",
       "en": "Blogging"
     }
+  },
+  {
+    "id": "ai-agents",
+    "title": {
+      "ru": "ИИ-агенты",
+      "en": "AI Agents"
+    }
+  },
+  {
+    "id": "code-quality",
+    "title": {
+      "ru": "Качество кода",
+      "en": "Code Quality"
+    }
+  },
+  {
+    "id": "ci",
+    "title": {
+      "ru": "CI",
+      "en": "CI"
+    }
+  },
+  {
+    "id": "estimation",
+    "title": {
+      "ru": "Оценка задач",
+      "en": "Estimation"
+    }
+  },
+  {
+    "id": "project-management",
+    "title": {
+      "ru": "Управление проектами",
+      "en": "Project Management"
+    }
+  },
+  {
+    "id": "testing",
+    "title": {
+      "ru": "Тестирование",
+      "en": "Testing"
+    }
+  },
+  {
+    "id": "relocation",
+    "title": {
+      "ru": "Релокация",
+      "en": "Relocation"
+    }
+  },
+  {
+    "id": "career",
+    "title": {
+      "ru": "Карьера",
+      "en": "Career"
+    }
+  },
+  {
+    "id": "leadership",
+    "title": {
+      "ru": "Лидерство",
+      "en": "Leadership"
+    }
+  },
+  {
+    "id": "onboarding",
+    "title": {
+      "ru": "Онбординг",
+      "en": "Onboarding"
+    }
+  },
+  {
+    "id": "product",
+    "title": {
+      "ru": "Продукт",
+      "en": "Product"
+    }
+  },
+  {
+    "id": "backlog",
+    "title": {
+      "ru": "Бэклог",
+      "en": "Backlog"
+    }
+  },
+  {
+    "id": "english",
+    "title": {
+      "ru": "Английский",
+      "en": "English"
+    }
+  },
+  {
+    "id": "communication",
+    "title": {
+      "ru": "Коммуникация",
+      "en": "Communication"
+    }
+  },
+  {
+    "id": "teams",
+    "title": {
+      "ru": "Команды",
+      "en": "Teams"
+    }
+  },
+  {
+    "id": "culture",
+    "title": {
+      "ru": "Культура",
+      "en": "Culture"
+    }
+  },
+  {
+    "id": "qa",
+    "title": {
+      "ru": "QA",
+      "en": "QA"
+    }
+  },
+  {
+    "id": "bugs",
+    "title": {
+      "ru": "Баги",
+      "en": "Bugs"
+    }
+  },
+  {
+    "id": "process",
+    "title": {
+      "ru": "Процессы",
+      "en": "Process"
+    }
+  },
+  {
+    "id": "mentorship",
+    "title": {
+      "ru": "Менторство",
+      "en": "Mentorship"
+    }
   }
 ]

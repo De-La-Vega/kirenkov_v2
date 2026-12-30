@@ -8,6 +8,7 @@
             "!**/*.scss",
             "!.claude",
             "!index.html",
+            "!article.html",
             "!public",
             "!**/*.md",
             "!src/content/**/*.json",

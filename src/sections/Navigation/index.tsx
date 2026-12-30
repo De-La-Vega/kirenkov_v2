@@ -1,4 +1,3 @@
-import { faBars } from '@fortawesome/free-solid-svg-icons/faBars';
 import { faClose } from '@fortawesome/free-solid-svg-icons/faClose';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import classNames from 'classnames';
@@ -10,17 +9,22 @@ import { Logo } from '../../components/Logo';
 import { ThemeSwitcher } from '../../components/ThemeSwitcher';
 import { SECTION } from '../../enums';
 
+import { NavigationBar, ROUND_BUTTON } from './NavigationBar';
+
 const LINKS = [
     { section: SECTION.TIMELINE, labelKey: 'navigation.timeline' },
     { section: SECTION.SKILLS, labelKey: 'navigation.skills' },
     { section: SECTION.PORTFOLIO, labelKey: 'navigation.portfolio' },
-    { section: SECTION.VIEWS_AND_IDEAS, labelKey: 'navigation.viewsAndIdeas' },
+    { section: SECTION.ARTICLES, labelKey: 'articles.title' },
+    { section: SECTION.PUBLICATIONS, labelKey: 'publications.title' },
 ];
 
-const ROUND_BUTTON =
-    'flex items-center justify-center rounded-full border-2 border-primary bg-button text-md text-white transition-all hover:text-primary';
+type TProps = {
+    /** Address of the page with the sections, empty on that page itself */
+    homeUrl?: string;
+};
 
-export const Navigation = () => {
+export const Navigation = ({ homeUrl = '' }: TProps) => {
     const { t } = useTranslation();
     const [isOpen, setIsOpen] = useState(false);
     const close = () => setIsOpen(false);
@@ -32,36 +36,27 @@ export const Navigation = () => {
             if (event.key === 'Escape') setIsOpen(false);
         };
 
-        // Lock the page scroll and compensate for the disappeared scrollbar
-        const { style } = document.body;
-        style.paddingRight = `${window.innerWidth - document.documentElement.clientWidth}px`;
-        style.overflow = 'hidden';
+        // Lock the page scroll. The content and the fixed elements make up for the disappeared scrollbar, see index.css
+        const root = document.documentElement;
+        root.style.setProperty('--scrollbar-width', `${window.innerWidth - root.clientWidth}px`);
+        document.body.style.overflow = 'hidden';
         document.addEventListener('keydown', handleKeyDown);
 
         return () => {
-            style.paddingRight = '';
-            style.overflow = '';
+            root.style.removeProperty('--scrollbar-width');
+            document.body.style.overflow = '';
             document.removeEventListener('keydown', handleKeyDown);
         };
     }, [isOpen]);
 
     return (
         <>
-            <a href={`#${SECTION.HERO}`} aria-label="Logo" className="absolute top-10 left-[12px] z-10 md:left-10">
-                <Logo />
-            </a>
+            <NavigationBar homeUrl={homeUrl} isOpen={isOpen} onOpen={() => setIsOpen(true)} />
 
-            <button
-                type="button"
-                aria-label={t('a11y.openNavigation')}
-                aria-expanded={isOpen}
-                className={classNames(ROUND_BUTTON, 'fixed top-10 right-10 z-10 size-[50px]')}
-                onClick={() => setIsOpen(true)}
-            >
-                <FontAwesomeIcon icon={faBars} />
-            </button>
-
+            {/* For the mouse and touch only, the keyboard has Escape and the close button */}
             <div
+                aria-hidden="true"
+                onClick={close}
                 className={classNames(
                     'fixed inset-0 z-10 bg-ink transition-[opacity,visibility]',
                     isOpen ? 'opacity-70' : 'invisible opacity-0',
@@ -84,7 +79,12 @@ export const Navigation = () => {
                     <FontAwesomeIcon icon={faClose} />
                 </button>
 
-                <a href={`#${SECTION.HERO}`} aria-label="Logo" className="mx-auto mb-15 block" onClick={close}>
+                <a
+                    href={`${homeUrl}#${SECTION.HERO}`}
+                    aria-label="Logo"
+                    className="mx-auto mb-15 block"
+                    onClick={close}
+                >
                     <Logo />
                 </a>
 
@@ -92,9 +92,9 @@ export const Navigation = () => {
                     {LINKS.map(({ section, labelKey }) => (
                         <li key={section}>
                             <a
-                                href={`#${section}`}
+                                href={`${homeUrl}#${section}`}
                                 onClick={close}
-                                className="block p-4 text-md transition-all hover:bg-surface-0"
+                                className="block p-4 text-md transition-all hover:bg-primary hover:text-ink"
                             >
                                 {t(labelKey)}
                             </a>

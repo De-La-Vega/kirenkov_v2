@@ -23,6 +23,10 @@ export const getImage = (path: string, alt: string): TImage => {
     return { id: path, alt, preview, previewRetina, original, originalRetina };
 };
 
+/** All widths of the picture, for `srcset` together with `sizes` */
+export const getSrcSet = ({ preview, previewRetina, original, originalRetina }: TImage): string =>
+    [preview, previewRetina, original, originalRetina].map(({ src, width }) => `${src} ${width}w`).join(', ');
+
 export const getClip = (path: string): string => find(videos, path);
 
 export const getVideo = ({ youtubeId, thumbnail }: TVideoRecord, width: number, height: number): TVideo => ({

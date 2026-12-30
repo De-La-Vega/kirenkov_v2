@@ -1,17 +1,17 @@
-import type { TViewsAndIdeasRecord } from '../content/schema';
+import type { TPublicationRecord } from '../content/schema';
 import type { LANGUAGE } from '../enums';
-import type { TViewsAndIdeasItem } from '../models';
+import type { TPublication } from '../models';
 import { localize } from './localize';
 import { getImage } from './media';
 import { getTags } from './tags';
 
-const files = import.meta.glob<TViewsAndIdeasRecord>('../content/views-and-ideas/*.json', {
+const files = import.meta.glob<TPublicationRecord>('../content/publications/*.json', {
     eager: true,
     import: 'default',
 });
 const records = Object.values(files).sort((a, b) => a.order - b.order);
 
-export const getViewsAndIdeasData = (language: LANGUAGE): TViewsAndIdeasItem[] =>
+export const getPublicationsData = (language: LANGUAGE): TPublication[] =>
     records.map(({ title, link, image, tags }) => {
         const label = localize(title, language);
 

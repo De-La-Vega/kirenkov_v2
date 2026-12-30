@@ -30,9 +30,12 @@ export const FollowMe = ({ listClassName }: { listClassName?: string }) => {
                             target="_blank"
                             rel="noreferrer"
                             aria-label={label}
-                            className="block text-md transition-all hover:scale-110 hover:text-primary focus:scale-110 focus:text-primary"
+                            className="group/icon relative -m-1 block p-1 text-md after:absolute after:inset-x-1 after:bottom-0 after:h-0.5 after:scale-x-0 after:bg-primary after:transition-transform hover:after:scale-x-100 focus-visible:after:scale-x-100"
                         >
-                            <FontAwesomeIcon icon={icon} />
+                            <FontAwesomeIcon
+                                icon={icon}
+                                className="transition-transform motion-safe:group-hover/icon:-translate-y-0.5 motion-safe:group-focus-visible/icon:-translate-y-0.5"
+                            />
                         </a>
                     </li>
                 ))}
