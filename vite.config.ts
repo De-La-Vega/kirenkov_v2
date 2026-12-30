@@ -4,7 +4,8 @@ import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
     plugins: [react(), tailwindcss()],
-    build: { outDir: 'build' },
+    // Images are loaded lazily, inlining them would only bloat the script
+    build: { outDir: 'build', assetsInlineLimit: 0, chunkSizeWarningLimit: 700 },
     server: { port: 3000 },
     test: {
         environment: 'jsdom',
