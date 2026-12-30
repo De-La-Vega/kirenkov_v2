@@ -1,6 +1,6 @@
 import type { IconDefinition } from '@fortawesome/free-solid-svg-icons';
 
-import type { SKILLS_TYPE, TIMELINE_KIND, TIMELINE_SIDE } from './enums';
+import type { LANGUAGE, SKILLS_TYPE, TIMELINE_KIND, TIMELINE_SIDE } from './enums';
 
 export type TVideo = {
     id: string;
@@ -69,6 +69,19 @@ export type TViewsAndIdeasItem = {
     image: TImage;
     label: string;
     tags: string[];
+};
+
+export type TArticle = {
+    slug: string;
+    link: string;
+    lang: `${LANGUAGE}`;
+    /** YYYY-MM-DD */
+    date: string;
+    label: string;
+    description: string;
+    image: TImage;
+    tags: string[];
+    linkedin?: string;
 };
 
 export type TImageFile = {

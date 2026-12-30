@@ -4,7 +4,7 @@ import { z } from 'zod';
  * Shape of the content files, shared by the types of the app and the test that checks the files.
  * The app only imports types from here, so the validator is not shipped to visitors.
  *
- * The timeline, projects and external links are folders with one file per entry.
+ * The timeline, projects, external links and articles are folders with one file per entry.
  * Optional fields accept `null` and empty strings, because an editor form may save a blank field that way.
  */
 const text = z.string().trim().min(1);
@@ -22,6 +22,8 @@ const video = z.strictObject({ youtubeId: text, thumbnail: media });
 const captionedImage = z.strictObject({ title: text, image: media });
 /** `text` may contain **bold**, [links](https://…) and blank lines between paragraphs */
 const section = z.strictObject({ title: localized(text), text: localized(text) });
+
+const crosspost = z.strictObject({ url: z.url(), publishes: z.iso.date().nullish() });
 
 export const timelineSchema = z
     .strictObject({
@@ -95,6 +97,27 @@ export const profileSchema = z.strictObject({
     careerStart: year,
 });
 
+/** Front matter of `articles/<slug>.md`, the text of the article goes below it */
+export const articleSchema = z.strictObject({
+    title: text,
+    /** Address of the page: /articles/<slug>/, same as the file name */
+    slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'only a-z, 0-9 and single dashes'),
+    date: z.iso.date(),
+    lang: z.enum(['en', 'ru']),
+    /** For the list, search engines and link previews */
+    description: text,
+    cover: media.startsWith('/media/articles/'),
+    tags: z.array(text),
+    /** Only `true` puts the article on the site */
+    published: z.boolean().nullish(),
+    /** Slug of the same article in the other language */
+    translationOf: z.string().nullish(),
+    original: z.strictObject({ linkedin: z.url().or(z.literal('')).nullish() }).nullish(),
+    /** Copies on other platforms, not shown on the site */
+    crossposts: z.strictObject({ devto: crosspost.nullish(), medium: crosspost.nullish() }).nullish(),
+});
+
+export type TArticleRecord = z.infer<typeof articleSchema>;
 export type TTimelineRecord = z.infer<typeof timelineSchema>;
 export type TSkillsRecord = z.infer<typeof skillsSchema>[number];
 export type TPortfolioRecord = z.infer<typeof portfolioSchema>[number];

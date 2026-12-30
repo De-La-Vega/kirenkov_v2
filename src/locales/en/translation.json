@@ -46,6 +46,12 @@
             "tags": "Tags related to the content"
         }
     },
+    "articles": {
+        "title": "Articles",
+        "all": "All articles",
+        "description": "Articles by Vitaliy Kirenkov about engineering, management and working in a team.",
+        "original": "Originally published on LinkedIn"
+    },
     "systemInformation": {
         "videoSupport": "Your browser does not support the video tag.",
         "language": {

@@ -258,6 +258,68 @@ content:
         options: { media: images, path: src/media/views-and-ideas }
       - { name: tags, component: tags }
 
+  - name: articles
+    label: Статьи
+    type: collection
+    path: src/content/articles
+    format: yaml-frontmatter
+    subfolders: false
+    filename: '{fields.slug}.md'
+    view:
+      fields: [cover, title, date, lang, published]
+      primary: title
+      sort: [date, title, lang, published]
+      search: [title, description, body]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Заголовок, type: string, required: true }
+      - name: slug
+        label: Адрес страницы
+        description: 'Латиницей через дефис: `my-article` откроется как kirenkov.me/articles/my-article/. После публикации не меняй'
+        type: string
+        required: true
+        pattern: { regex: '^[a-z0-9]+(-[a-z0-9]+)*$', message: 'Только латиница в нижнем регистре, цифры и одиночные дефисы' }
+      - { name: date, label: Дата публикации, type: date, required: true }
+      - name: lang
+        label: Язык статьи
+        type: select
+        required: true
+        options:
+          values:
+            - { value: en, label: English }
+            - { value: ru, label: Русский }
+      - name: description
+        label: Короткое описание
+        description: Одно-два предложения для списка статей, поиска и превью ссылки
+        type: text
+        required: true
+      - name: cover
+        label: Обложка
+        description: 1200 × 675, только из папки articles
+        type: image
+        required: true
+        options: { media: images, path: src/media/articles }
+      - { name: tags, component: tags }
+      - name: published
+        label: Показывать на сайте
+        description: Выключенная статья не попадёт на сайт, но её файл виден всем в открытом репозитории на GitHub
+        type: boolean
+      - name: body
+        label: Текст
+        type: rich-text
+        required: true
+        options: { format: markdown, media: images, path: src/media/articles }
+      - name: translationOf
+        label: Перевод статьи
+        description: Заполни только у перевода, выбери исходную статью
+        type: reference
+        options: { collection: articles, value: '{fields.slug}', label: '{fields.title}', search: 'fields.title,fields.slug' }
+      - name: original
+        label: Первая публикация
+        type: object
+        fields:
+          - { name: linkedin, label: Ссылка на пост в LinkedIn, type: string }
+
   - name: tags
     label: Теги
     type: file

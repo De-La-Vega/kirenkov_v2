@@ -7,6 +7,7 @@ Personal website and portfolio — a minimalistic single-page application built 
 ## ✨ Highlights
 
 - Responsive SPA with light/dark theme
+- Articles as static pages with RSS, sitemap and structured data
 - Multilingual support (EN/RU) via `i18next`
 - Theme and language persisted in `localStorage`
 - Custom animated career timeline component
@@ -53,7 +54,21 @@ All texts, dates and links live in `src/content`, both languages side by side:
 - `skills.json`, `portfolio.json`: areas of expertise. Texts support `**bold**`, `[links](https://…)` and
   blank lines between paragraphs.
 - `projects/*.json`: portfolio projects, `area` puts them into a tab of the portfolio, `order` sorts them.
+- `articles/<slug>.md`: articles, see below.
 - `views-and-ideas/*.json`, `tags.json`, `profile.json`: external links, tags referred to by id, job titles.
+
+#### Articles
+
+An article is a Markdown file with its properties on top (`articleSchema` in `src/content/schema.ts`). The build turns
+it into a static page `/articles/<slug>/` with its own meta tags and adds it to the list `/articles/`, the home page
+(the latest six), `rss.xml` and `sitemap.xml`. The code is in `vite/articles.ts` and `src/articles`, the frame of the pages
+in `article.html`.
+
+- `slug` is the address and the file name. Do not change it after publishing.
+- `lang` is `en` or `ru`. An article has one language and is shown to everyone. A translation is a separate file with
+  `translationOf: <slug of the original>`, then visitors see the version in their language.
+- `cover` goes to `src/media/articles`, 1200 × 675. The picture for link previews is cut out of it.
+- Without `published: true` the article stays off the site, but the file is still visible in this public repository.
 
 Pictures and clips go to `src/media` as a single file and are referred to as `/media/…`, for pictures 1200px
 wide is enough. The build cuts the smaller versions. `npm test` checks the files against

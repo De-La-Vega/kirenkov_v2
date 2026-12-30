@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod';
 
+import { getArticlesData } from '../data/articles';
 import { getPortfolioData } from '../data/portfolio';
 import { getSkillsData } from '../data/skills';
 import { getTimelineData } from '../data/timeline';
@@ -12,6 +13,7 @@ import ru from '../locales/ru/translation.json';
 import portfolio from './portfolio.json';
 import profile from './profile.json';
 import {
+    articleSchema,
     portfolioSchema,
     profileSchema,
     projectSchema,
@@ -34,6 +36,8 @@ const expectValid = (schema: z.ZodType, data: unknown) => {
 };
 
 const entries = import.meta.glob('./*/*.json', { eager: true, import: 'default' });
+const articles = import.meta.glob<Record<string, unknown>>('./articles/*.md', { eager: true, import: 'default' });
+const articleTexts = import.meta.glob<string>('./articles/*.md', { eager: true, query: '?body', import: 'default' });
 const ENTRY_SCHEMA: Record<string, z.ZodType> = {
     timeline: timelineSchema,
     projects: projectSchema,
@@ -54,6 +58,21 @@ describe('content files', () => {
         expectValid(ENTRY_SCHEMA[path.split('/')[1]], data);
     });
 
+    it.each(Object.entries(articles))('%s has the expected shape', (path, data) => {
+        expectValid(articleSchema, data);
+        expect(path).toBe(`./articles/${data.slug}.md`);
+        expect(articleTexts[path]).not.toBe('');
+    });
+
+    it('link translations to an original in the other language', () => {
+        for (const { lang, translationOf } of Object.values(articles)) {
+            if (!translationOf) continue;
+            const original = articles[`./articles/${translationOf}.md`];
+            expect(original?.translationOf || '').toBe('');
+            expect([lang, original?.lang].sort()).toEqual(['en', 'ru']);
+        }
+    });
+
     it('have unique tags and links', () => {
         const links = getViewsAndIdeasData(LANGUAGE.EN).map(({ link }) => link);
 
@@ -69,7 +88,13 @@ describe('content files', () => {
 
     // The getters throw when a tag or a file is missing
     it.each(Object.values(LANGUAGE))('refer to existing tags and media: %s', (language) => {
-        for (const getData of [getTimelineData, getSkillsData, getPortfolioData, getViewsAndIdeasData]) {
+        for (const getData of [
+            getTimelineData,
+            getSkillsData,
+            getPortfolioData,
+            getViewsAndIdeasData,
+            getArticlesData,
+        ]) {
             expect(getData(language)).not.toHaveLength(0);
         }
     });

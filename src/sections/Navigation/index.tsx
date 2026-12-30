@@ -20,7 +20,13 @@ const LINKS = [
 const ROUND_BUTTON =
     'flex items-center justify-center rounded-full border-2 border-primary bg-button text-md text-white transition-all hover:text-primary';
 
-export const Navigation = () => {
+type TProps = {
+    /** Address of the page with the sections, empty on that page itself */
+    homeUrl?: string;
+    hasLanguageSwitcher?: boolean;
+};
+
+export const Navigation = ({ homeUrl = '', hasLanguageSwitcher = true }: TProps) => {
     const { t } = useTranslation();
     const [isOpen, setIsOpen] = useState(false);
     const close = () => setIsOpen(false);
@@ -47,7 +53,11 @@ export const Navigation = () => {
 
     return (
         <>
-            <a href={`#${SECTION.HERO}`} aria-label="Logo" className="absolute top-10 left-[12px] z-10 md:left-10">
+            <a
+                href={`${homeUrl}#${SECTION.HERO}`}
+                aria-label="Logo"
+                className="absolute top-10 left-[12px] z-10 md:left-10"
+            >
                 <Logo />
             </a>
 
@@ -84,7 +94,12 @@ export const Navigation = () => {
                     <FontAwesomeIcon icon={faClose} />
                 </button>
 
-                <a href={`#${SECTION.HERO}`} aria-label="Logo" className="mx-auto mb-15 block" onClick={close}>
+                <a
+                    href={`${homeUrl}#${SECTION.HERO}`}
+                    aria-label="Logo"
+                    className="mx-auto mb-15 block"
+                    onClick={close}
+                >
                     <Logo />
                 </a>
 
@@ -92,7 +107,7 @@ export const Navigation = () => {
                     {LINKS.map(({ section, labelKey }) => (
                         <li key={section}>
                             <a
-                                href={`#${section}`}
+                                href={`${homeUrl}#${section}`}
                                 onClick={close}
                                 className="block p-4 text-md transition-all hover:bg-surface-0"
                             >
@@ -103,7 +118,7 @@ export const Navigation = () => {
                 </ul>
 
                 <div className="mt-auto flex justify-between gap-4">
-                    <LanguageSwitcher />
+                    {hasLanguageSwitcher && <LanguageSwitcher />}
                     <ThemeSwitcher />
                 </div>
             </nav>
