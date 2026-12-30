@@ -3,9 +3,9 @@ import { z } from 'zod';
 
 import { getArticlesData } from '../data/articles';
 import { getPortfolioData } from '../data/portfolio';
+import { getPublicationsData } from '../data/publications';
 import { getSkillsData } from '../data/skills';
 import { getTimelineData } from '../data/timeline';
-import { getViewsAndIdeasData } from '../data/viewsAndIdeas';
 import { LANGUAGE, SKILLS_TYPE } from '../enums';
 import en from '../locales/en/translation.json';
 import ru from '../locales/ru/translation.json';
@@ -17,10 +17,10 @@ import {
     portfolioSchema,
     profileSchema,
     projectSchema,
+    publicationSchema,
     skillsSchema,
     tagsSchema,
     timelineSchema,
-    viewsAndIdeasSchema,
 } from './schema';
 import skills from './skills.json';
 import tags from './tags.json';
@@ -41,7 +41,7 @@ const articleTexts = import.meta.glob<string>('./articles/*.md', { eager: true, 
 const ENTRY_SCHEMA: Record<string, z.ZodType> = {
     timeline: timelineSchema,
     projects: projectSchema,
-    'views-and-ideas': viewsAndIdeasSchema,
+    publications: publicationSchema,
 };
 
 describe('content files', () => {
@@ -74,7 +74,7 @@ describe('content files', () => {
     });
 
     it('have unique tags and links', () => {
-        const links = getViewsAndIdeasData(LANGUAGE.EN).map(({ link }) => link);
+        const links = getPublicationsData(LANGUAGE.EN).map(({ link }) => link);
 
         for (const keys of [tags.map(({ id }) => id), links]) expect(keys).toEqual([...new Set(keys)]);
     });
@@ -92,7 +92,7 @@ describe('content files', () => {
             getTimelineData,
             getSkillsData,
             getPortfolioData,
-            getViewsAndIdeasData,
+            getPublicationsData,
             getArticlesData,
         ]) {
             expect(getData(language)).not.toHaveLength(0);

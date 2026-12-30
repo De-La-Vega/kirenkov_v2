@@ -82,7 +82,7 @@ export const projectSchema = z.strictObject({
     gallery: z.array(captionedImage).nullish(),
 });
 
-export const viewsAndIdeasSchema = z.strictObject({
+export const publicationSchema = z.strictObject({
     title: localized(text),
     order,
     link: z.url(),
@@ -123,6 +123,6 @@ export type TTimelineRecord = z.infer<typeof timelineSchema>;
 export type TSkillsRecord = z.infer<typeof skillsSchema>[number];
 export type TPortfolioRecord = z.infer<typeof portfolioSchema>[number];
 export type TProjectRecord = z.infer<typeof projectSchema>;
-export type TViewsAndIdeasRecord = z.infer<typeof viewsAndIdeasSchema>;
+export type TPublicationRecord = z.infer<typeof publicationSchema>;
 export type TSectionRecord = z.infer<typeof section>;
 export type TVideoRecord = z.infer<typeof video>;

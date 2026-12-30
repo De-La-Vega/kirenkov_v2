@@ -147,12 +147,18 @@ test('zooms on hover only the pictures that open in full size', async ({ page })
     await photo.hover();
     await expect.poll(() => getScale(photo)).toBe('1.1');
 
-    for (const cover of [
-        page.locator('#views-and-ideas a[href^="/articles/"] img').first(),
-        page.locator('#views-and-ideas a[target="_blank"] img').first(),
-    ]) {
+    for (const cover of [page.locator('#articles li a img').first(), page.locator('#publications li a img').first()]) {
         await cover.hover();
         await page.waitForTimeout(300);
         expect(await getScale(cover)).toBe('none');
     }
+});
+
+test('alternates the background of the sections', async ({ page }) => {
+    const colors = await page
+        .locator('main > *')
+        .evaluateAll((sections) => sections.map((section) => getComputedStyle(section).backgroundColor));
+
+    expect(colors).toHaveLength(8);
+    for (const [index, color] of colors.entries()) expect(color).not.toBe(colors[index + 1]);
 });

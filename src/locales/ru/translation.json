@@ -2,8 +2,7 @@
     "navigation": {
         "timeline": "Мой путь",
         "skills": "Навыки",
-        "portfolio": "Портфолио",
-        "viewsAndIdeas": "Взгляды и Идеи"
+        "portfolio": "Портфолио"
     },
     "hero": {
         "name": "Виталий \nКиренков",
@@ -40,7 +39,8 @@
             "gallery": "Галерея"
         }
     },
-    "viewsAndIdeas": {
+    "publications": {
+        "title": "Интервью и публикации",
         "semanticDescriptions": {
             "link": "узнайте больше об этой теме",
             "tags": "Теги, связанные с содержимым"

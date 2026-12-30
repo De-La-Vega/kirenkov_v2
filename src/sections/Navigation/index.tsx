@@ -15,7 +15,8 @@ const LINKS = [
     { section: SECTION.TIMELINE, labelKey: 'navigation.timeline' },
     { section: SECTION.SKILLS, labelKey: 'navigation.skills' },
     { section: SECTION.PORTFOLIO, labelKey: 'navigation.portfolio' },
-    { section: SECTION.VIEWS_AND_IDEAS, labelKey: 'navigation.viewsAndIdeas' },
+    { section: SECTION.ARTICLES, labelKey: 'articles.title' },
+    { section: SECTION.PUBLICATIONS, labelKey: 'publications.title' },
 ];
 
 type TProps = {

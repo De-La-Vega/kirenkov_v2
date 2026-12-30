@@ -52,7 +52,7 @@ test.describe('without scripts', () => {
 test('opens an article from the home page and returns to a section', async ({ page }) => {
     await preparePage(page);
     await page.goto('/');
-    await page.locator('#views-and-ideas').getByRole('link', { name: 'All articles' }).click();
+    await page.locator('#articles').getByRole('link', { name: 'All articles' }).click();
     await page.getByRole('link', { name: TITLE }).click();
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(TITLE);
 

@@ -226,10 +226,10 @@ content:
       - { name: tags, component: tags }
       - { name: gallery, component: captionedImages, label: Галерея }
 
-  - name: views-and-ideas
-    label: Взгляды и идеи
+  - name: publications
+    label: Интервью и публикации
     type: collection
-    path: src/content/views-and-ideas
+    path: src/content/publications
     format: json
     subfolders: false
     filename: '{title.en}.json'
@@ -255,7 +255,7 @@ content:
         label: Картинка
         type: image
         required: true
-        options: { media: images, path: src/media/views-and-ideas }
+        options: { media: images, path: src/media/publications }
       - { name: tags, component: tags }
 
   - name: articles

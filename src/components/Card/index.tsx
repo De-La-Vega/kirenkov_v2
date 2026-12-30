@@ -1,3 +1,5 @@
+import { faArrowUpRightFromSquare } from '@fortawesome/free-solid-svg-icons/faArrowUpRightFromSquare';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import classNames from 'classnames';
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -53,9 +55,12 @@ export const Card = ({
                 <span className="decoration-primary decoration-2 underline-offset-4 group-hover/card:underline">
                     {label}
                 </span>
+                {isExternal && (
+                    <FontAwesomeIcon icon={faArrowUpRightFromSquare} className="ml-2 text-2xs text-text-secondary" />
+                )}
             </Heading>
             {children}
-            <span className="sr-only">{t('viewsAndIdeas.semanticDescriptions.link')}</span>
+            <span className="sr-only">{t('publications.semanticDescriptions.link')}</span>
         </a>
     );
 };

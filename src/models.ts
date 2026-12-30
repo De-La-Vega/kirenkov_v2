@@ -64,7 +64,7 @@ export type TPortfolioItem = {
     video?: TVideo;
 } & TItemCommon;
 
-export type TViewsAndIdeasItem = {
+export type TPublication = {
     link: string;
     image: TImage;
     label: string;

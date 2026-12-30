@@ -55,7 +55,7 @@ All texts, dates and links live in `src/content`, both languages side by side:
   blank lines between paragraphs.
 - `projects/*.json`: portfolio projects, `area` puts them into a tab of the portfolio, `order` sorts them.
 - `articles/<slug>.md`: articles, see below.
-- `views-and-ideas/*.json`, `tags.json`, `profile.json`: external links, tags referred to by id, job titles.
+- `publications/*.json`, `tags.json`, `profile.json`: interviews and texts on other sites, tags referred to by id, job titles.
 
 #### Articles
 

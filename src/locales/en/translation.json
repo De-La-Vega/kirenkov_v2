@@ -2,8 +2,7 @@
     "navigation": {
         "timeline": "My way",
         "skills": "Skills",
-        "portfolio": "Portfolio",
-        "viewsAndIdeas": "Views and Ideas"
+        "portfolio": "Portfolio"
     },
     "hero": {
         "name": "Vitaliy \nKirenkov",
@@ -40,7 +39,8 @@
             "gallery": "Gallery"
         }
     },
-    "viewsAndIdeas": {
+    "publications": {
+        "title": "Interviews and Publications",
         "semanticDescriptions": {
             "link": "read more about this topic",
             "tags": "Tags related to the content"

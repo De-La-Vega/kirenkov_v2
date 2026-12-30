@@ -25,7 +25,7 @@ const FREEZE_MOTION = `
 // Everything outside <main> is fixed to the viewport and would land on sections at random offsets.
 const HIDE_FIXED = '#root > *:not(main) { display: none !important; }';
 
-const SECTIONS = ['hero', 'experience', 'timeline', 'skills', 'portfolio', 'views', 'footer'];
+const SECTIONS = ['hero', 'experience', 'timeline', 'skills', 'portfolio', 'articles', 'publications', 'footer'];
 
 for (const { viewport, theme, language, tab } of cases) {
     const name = [viewport, theme, language, tab].join('-');

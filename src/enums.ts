@@ -39,5 +39,6 @@ export enum SECTION {
     TIMELINE = 'timeline',
     SKILLS = 'skills',
     PORTFOLIO = 'portfolio',
-    VIEWS_AND_IDEAS = 'views-and-ideas',
+    ARTICLES = 'articles',
+    PUBLICATIONS = 'publications',
 }

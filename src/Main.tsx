@@ -3,13 +3,14 @@ import { useEffect } from 'react';
 import { BgLines } from './components/BgLines';
 import { Overlay } from './components/Overlay';
 import { ScrollTop } from './components/ScrollTop';
+import { Articles } from './sections/Articles';
 import { Footer } from './sections/Footer';
 import { Hero } from './sections/Hero';
 import { Navigation } from './sections/Navigation';
 import { Portfolio } from './sections/Portfolio';
+import { Publications } from './sections/Publications';
 import { Skills } from './sections/Skills';
 import { Timeline } from './sections/Timeline';
-import { ViewsAndIdeas } from './sections/ViewsAndIdeas';
 import { YearsOfExperience } from './sections/YearsOfExperience';
 
 export const Main = () => {
@@ -31,7 +32,8 @@ export const Main = () => {
                 <Timeline />
                 <Skills />
                 <Portfolio />
-                <ViewsAndIdeas />
+                <Articles />
+                <Publications />
                 <Footer />
             </main>
         </>
