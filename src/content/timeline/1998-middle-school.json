@@ -1,0 +1,15 @@
+{
+  "title": {
+    "ru": "Средние классы",
+    "en": "Middle School"
+  },
+  "text": {
+    "ru": "В этот период спорт стал моим верным спутником. Я стал капитаном баскетбольной команды и впервые столкнулся с компьютером, начав изучать HTML и CSS.",
+    "en": "During this period, sports became my faithful companion. I became the captain of the basketball team and first encountered computers, beginning to learn HTML and CSS."
+  },
+  "from": 1998,
+  "to": 2003,
+  "side": "right",
+  "kind": "education",
+  "image": "/media/timeline-photos/timeline_id_14.webp"
+}

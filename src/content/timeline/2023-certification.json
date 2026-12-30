@@ -1,0 +1,15 @@
+{
+  "title": {
+    "ru": "Сертификация",
+    "en": "Certification"
+  },
+  "text": {
+    "ru": "Я решил подтвердить свою квалификацию, получив сертификаты PMP и PMI-ACP, что подчеркивает мою приверженность профессиональному росту и развитию в сфере управления проектами.",
+    "en": "I decided to validate my qualifications by obtaining PMP and PMI-ACP certifications, underscoring my commitment to professional growth and development in project management."
+  },
+  "from": 2023,
+  "to": 2024,
+  "side": "left",
+  "level": 2,
+  "kind": "education"
+}

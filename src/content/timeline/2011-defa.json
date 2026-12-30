@@ -1,0 +1,22 @@
+{
+  "title": {
+    "ru": "DEFA",
+    "en": "DEFA"
+  },
+  "subtitle": {
+    "ru": "Junior Frontend developer",
+    "en": "Junior Frontend Developer"
+  },
+  "text": {
+    "ru": "В DEFA мне посчастливилось работать в студии, занимавшей 3-е место в рейтинге по России. Несмотря на быстрое освоение верстки, JavaScript стал для меня вызовом. Благодаря поддержке коллег, я освоил jQuery, хотя и столкнулся с трудностями с чистым JS. Работал над сайтами для заводов и автодилеров, в тандеме с дизайнерами и бэкендерами, интегрирующими верстку на Bitrix.",
+    "en": "At DEFA, I was fortunate to work in a studio ranked third in Russia. Despite quickly mastering HTML and CSS, JavaScript presented a challenge. Thanks to the support of my colleagues, I mastered jQuery, although I faced difficulties with vanilla JavaScript. I worked on websites for factories and auto dealers in tandem with designers and backend developers integrating layouts on Bitrix."
+  },
+  "from": 2011,
+  "to": 2013,
+  "side": "right",
+  "kind": "work",
+  "video": {
+    "youtubeId": "IeStuiaomis",
+    "thumbnail": "/media/timeline-photos/thumbnail-defa.jpeg"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "title": {
+    "ru": "Инновационный помощник геолога и унифицированная база данных",
+    "en": "Innovative Geologist's Assistant and Unified Database"
+  },
+  "area": "management",
+  "order": 110,
+  "role": {
+    "ru": "Engineering Manager",
+    "en": "Engineering Manager"
+  },
+  "goal": {
+    "ru": "Разработать и внедрить передовой инструмент для расчета вероятностей геологических гипотез с использованием шаблонов знаний и аналогов.",
+    "en": "Develop and implement an advanced tool for calculating probabilities of geological hypotheses using Knowledge Templates and Analogs."
+  },
+  "team": {
+    "ru": "Scrum-команда, включающая бизнеса-архитектора, бизнес-аналитика, фронтенд-разработчика, бэкенд-разработчика, UI-дизайнера, инженера по качеству, DevOps-инженера, а также других экспертов, специализирующихся на геологической разведке.",
+    "en": "Scrum team comprised of Business Architect, Business Analyst, Frontend Developer, Backend Developer, UI Designer, QA, DevOps Engineer, along with other experts specific to geological exploration"
+  },
+  "objectives": [
+    {
+      "ru": "Разработан передовой инструмент, способный рассчитывать вероятности геологических гипотез на основе утвержденных шаблонов знаний.",
+      "en": "Developed an advanced tool capable of calculating the probabilities of geological hypotheses based on approved Knowledge Templates."
+    },
+    {
+      "ru": "Реализована единая база данных геологических аналогов, обеспечивающая доступ к данным в режиме реального времени и точные расчеты на основе аналогов.",
+      "en": "Implemented a unified Database of Geological Analogs ensuring real-time data access and accurate analog-based calculations."
+    },
+    {
+      "ru": "Интегрирована система для расчета веса альтернативных геологических сценариев, повышающая точность прогнозов.",
+      "en": "Integrated a system for calculating weights of alternative geological scenarios, enhancing prediction accuracy."
+    },
+    {
+      "ru": "Установлена рекомендательная система, направляющая дальнейшие исследования и минимизирующая риски, связанные с исследованием объектов низкой значимости.",
+      "en": "Established a recommendation system that guides further studies, minimizing risks associated with low-level object exploration."
+    },
+    {
+      "ru": "Обеспечена непрерывная интеграция с другими геологическими системами, позволяющая бесперебойную передачу данных и сотрудничество.",
+      "en": "Ensured continuous integration with other geological systems, allowing for seamless data transfer and collaboration."
+    },
+    {
+      "ru": "Соответствие установленным стандартам качества и успешное прохождение строгих тестировочных протоколов, подтверждающих надежность и эффективность инструмента.",
+      "en": "Met the required quality standards and passed rigorous testing protocols, confirming the tool's reliability and effectiveness."
+    },
+    {
+      "ru": "Получена положительная обратная связь от первых групп пользователей, подтверждающая удобство использования и эффективность инструмента.",
+      "en": "Achieved a positive feedback loop from initial user groups, validating the tool's user-friendliness and efficiency."
+    }
+  ],
+  "technologies": [
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "Python",
+    "React",
+    "Redux"
+  ],
+  "tools": [
+    "Jira",
+    "Confluence",
+    "Git"
+  ],
+  "tags": [
+    "oil-gas",
+    "geology"
+  ]
+}

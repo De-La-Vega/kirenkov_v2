@@ -1,0 +1,19 @@
+{
+  "title": {
+    "ru": "Media-Storm",
+    "en": "Media-Storm"
+  },
+  "subtitle": {
+    "ru": "Middle Frontend developer",
+    "en": "Middle Frontend Developer"
+  },
+  "text": {
+    "ru": "Возврат в студийную работу в Media-Storm стал новым этапом моего развития. Работая над проектами для застройщиков, погрузился в мир векторной графики и анимаций.",
+    "en": "Returning to studio work at Media-Storm marked a new stage in my development. Working on projects for developers, I delved into the world of vector graphics and animations."
+  },
+  "from": 2014,
+  "to": 2015,
+  "side": "right",
+  "kind": "work",
+  "image": "/media/timeline-photos/timeline_id_22.webp"
+}

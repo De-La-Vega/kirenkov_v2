@@ -1,0 +1,64 @@
+{
+  "title": {
+    "ru": "Онлайн-банк нового поколения для малого и среднего бизнеса",
+    "en": "Next-Generation Online Bank for SMEs"
+  },
+  "area": "programming",
+  "order": 280,
+  "role": {
+    "ru": "Старший фронтенд-разработчик",
+    "en": "Senior Frontend Developer"
+  },
+  "goal": {
+    "ru": "Трансформация и разработка нового поколения онлайн-банка для корпоративных клиентов, ориентированного на малый и средний бизнес, в сотрудничестве с подразделением IBM Interactive Experience (iX).",
+    "en": "Transformation and development of a new-generation online bank for corporate clients, catering specifically to small and medium-sized businesses, by a top-3 bank in collaboration with IBM's Interactive Experience (iX) subdivision."
+  },
+  "team": {
+    "ru": "Совместная работа между командой банка из топ-3 и командой IBM iX, включая руководителя проекта, нескольких фронтенд и бэкенд разработчиков, инженеров QA, бизнес-аналитиков, дизайнеров UI и UX, инженеров DevOps",
+    "en": "Joint effort between the bank's team and IBM's iX team, including Project Manager, multiple Frontend and Backend Developers, QA, Business Analysts, and UX and UI Designers, DevOps Engineers"
+  },
+  "objectives": [
+    {
+      "ru": "Прототипирование продуктов и изменение их параметров в соответствии с бизнес-потребностями.",
+      "en": "Prototyping products and altering their parameters according to business needs."
+    },
+    {
+      "ru": "Разработка архитектуры компонентов и услуг.",
+      "en": "Developing the architecture for components and services."
+    },
+    {
+      "ru": "Декомпозиция, распределение и приоритизация задач.",
+      "en": "Decomposing, allocating, and prioritizing tasks."
+    },
+    {
+      "ru": "Поддержание рабочего графика и обеспечение своевременного завершения.",
+      "en": "Maintaining the work schedule and ensuring timely completion."
+    },
+    {
+      "ru": "Совместная разработка концепции UX, предлагающей упрощенный метод взаимодействия пользователей с ключевыми банковскими продуктами и услугами.",
+      "en": "Collaborative development of the UX concept, offering a simplified interaction method for users with key banking products and services."
+    },
+    {
+      "ru": "Создание нового поколения онлайн-банка вместе с магазином банковских и небанковских услуг в системе.",
+      "en": "Creation of a new-generation online bank alongside a store of both banking and non-banking services within the system."
+    }
+  ],
+  "technologies": [
+    "TypeScript",
+    "React",
+    "Java"
+  ],
+  "tools": [
+    "Jira",
+    "Confluence",
+    "GitHub",
+    "Slack",
+    "Figma",
+    "Jenkins"
+  ],
+  "tags": [
+    "banking",
+    "smes",
+    "digitalization"
+  ]
+}

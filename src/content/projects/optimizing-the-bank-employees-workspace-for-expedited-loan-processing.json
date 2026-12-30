@@ -1,0 +1,50 @@
+{
+  "title": {
+    "ru": "Оптимизация рабочего места банковского сотрудника для ускорения кредитных процессов",
+    "en": "Optimizing the Bank Employee's Workspace for Expedited Loan Processing"
+  },
+  "area": "programming",
+  "order": 240,
+  "role": {
+    "ru": "Ведущий фронтенд-разработчик",
+    "en": "Lead Frontend Developer"
+  },
+  "goal": {
+    "ru": "Оптимизация процесса подачи заявлений на кредиты за счет автоматизации принятия решений на основе данных клиентов, обеспечивая быстрые и эффективные одобрения кредитов.",
+    "en": "Streamline the loan application process by automating decision-making based on clients' data, facilitating swift and efficient loan approvals."
+  },
+  "team": {
+    "ru": "2 Scrum-команды (20 сотрудников: руководитель проекта, 2 бизнес-аналитика, 4 фронтенд-разработчика, 4 бэкенд-разработчика, UI-дизайнер, UX-дизайнер, 2 инженера по качеству, 2 DevOps-инженера, бизнес-архитектор и архитектор решений)",
+    "en": "2 Scrum teams (20 employees: Project Manager, 2 Business Analysts, 4 Frontend Developers, 4 Backend Developers, UI Designer, UX Designer, 2 QA Engineers, 2 DevOps Engineers, 2 Business and Solution Architects)"
+  },
+  "objectives": [
+    {
+      "ru": "Трансформация процесса подачи заявлений на кредиты, требующая только удостоверения личности клиентов.",
+      "en": "Transformed the loan application process to require only an identity card from clients."
+    },
+    {
+      "ru": "Автоматизация оценки ключевых данных клиентов, включая зарплату и кредитную историю, для определения условий кредита.",
+      "en": "Automated evaluation of critical client data, including salary and credit history, to derive loan conditions."
+    },
+    {
+      "ru": "Значительное сокращение времени выдачи кредитов, с одобрениями, теперь занимающими всего 10-15 минут.",
+      "en": "Drastically reduced the loan issuance time, with approvals now taking just 10-15 minutes."
+    }
+  ],
+  "technologies": [
+    "TypeScript",
+    "React",
+    "Java",
+    "Redux"
+  ],
+  "tools": [
+    "Jira",
+    "Confluence",
+    "BitBucket",
+    "Webpack"
+  ],
+  "tags": [
+    "banking",
+    "optimization"
+  ]
+}

@@ -4,17 +4,19 @@ import Typed from 'typed.js';
 import { Container } from '../../components/Container';
 import { FollowMe } from '../../components/FollowMe';
 import { WriteToMe } from '../../components/WriteToMe';
+import { getPositions } from '../../data/profile';
 import { SECTION } from '../../enums';
-import { translateObject } from '../../utils/translateObject';
+import { useLanguage } from '../../hooks/useLanguage';
 import { HeroPortrait } from './HeroPortrait';
 
 export const Hero = () => {
     const { t } = useTranslation();
+    const language = useLanguage();
     const positionRef = useRef<HTMLSpanElement>(null);
 
     useEffect(() => {
         const typed = new Typed(positionRef.current, {
-            strings: translateObject<string[]>(t, 'hero.position'),
+            strings: getPositions(language),
             typeSpeed: 30,
             backSpeed: 30,
             cursorChar: '|',
@@ -22,7 +24,7 @@ export const Hero = () => {
         });
 
         return () => typed.destroy();
-    }, [t]);
+    }, [language]);
 
     return (
         <header id={SECTION.HERO} className="relative h-screen min-h-[500px] overflow-hidden font-heading">

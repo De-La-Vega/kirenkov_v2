@@ -32,7 +32,7 @@
     "test:e2e": "playwright test --grep-invert @visual",
     "test:visual": "playwright test --grep @visual",
     "test:visual:update": "playwright test --grep @visual --update-snapshots",
-    "predeploy": "npm run build",
+    "predeploy": "npm test && npm run build",
     "deploy": "gh-pages -d build"
   },
   "devDependencies": {
@@ -52,7 +52,9 @@
     "tailwindcss": "^4.3.5",
     "typescript": "^7.1.2",
     "vite": "^8.4.6",
-    "vitest": "^5.1.2"
+    "vite-imagetools": "^12.0.2",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
   },
   "type": "module",
   "engines": {

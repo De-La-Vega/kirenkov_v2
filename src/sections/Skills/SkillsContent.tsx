@@ -21,7 +21,7 @@ export const SkillsContent = ({ item }: { item: TSkillsItem }) => (
             <RichText content={item.content} />
         </div>
 
-        {item.imageGallery && (
+        {!!item.imageGallery?.length && (
             <div className="mt-5 grid grid-cols-[repeat(2,49%)] justify-items-center gap-x-[2%] gap-y-5 sm:grid-cols-[repeat(3,33%)] sm:gap-x-[0.5%] md:grid-cols-[repeat(4,21.25%)] md:gap-x-[5%] md:gap-y-10">
                 <GalleryWrapper images={item.imageGallery} />
             </div>

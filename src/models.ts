@@ -12,16 +12,15 @@ export type TVideo = {
 export type TTimelineItem = {
     id: string;
     from: number;
+    /** Same as `from` for a single event */
     to: number | 'now';
-    side: TIMELINE_SIDE;
-    level?: 1 | 2;
-    kind?: TIMELINE_KIND;
+    side: `${TIMELINE_SIDE}`;
+    /** Distance of the bracket from the axis, for overlapping periods on the left side */
+    level?: 0 | 1 | 2;
+    kind?: `${TIMELINE_KIND}`;
     icon?: IconDefinition;
-    hasImage?: boolean;
+    image?: TImage;
     video?: TVideo;
-};
-
-export type TTimelineContent = {
     heading?: string;
     subheading?: string;
     description: string;
@@ -36,13 +35,12 @@ export type TProject = {
     completedObjectives: string[];
     technologies: string[];
     tools: string[];
-    imageGalleryKeys?: string[];
     classification: string[];
+    images: TImage[];
 };
 
 type TItemCommon = {
-    id: string;
-    type: SKILLS_TYPE;
+    type: `${SKILLS_TYPE}`;
     label: string;
     image?: TImage;
     icon: IconDefinition;
@@ -50,7 +48,8 @@ type TItemCommon = {
 
 export type TContentItem = {
     label: string;
-    text: string[];
+    /** May contain **bold**, [links](https://…) and blank lines between paragraphs */
+    text: string;
 };
 
 export type TSkillsItem = {
@@ -66,14 +65,13 @@ export type TPortfolioItem = {
 } & TItemCommon;
 
 export type TViewsAndIdeasItem = {
-    id: string;
     link: string;
     image: TImage;
     label: string;
     tags: string[];
 };
 
-type TImageFile = {
+export type TImageFile = {
     src: string;
     width: number;
     height: number;

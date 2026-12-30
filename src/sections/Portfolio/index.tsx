@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { Section } from '../../components/Section';
 import { getPortfolioData } from '../../data/portfolio';
 import { LOCAL_STORAGE_KEY, SECTION, SKILLS_TYPE } from '../../enums';
+import { useLanguage } from '../../hooks/useLanguage';
 import { useStoredState } from '../../hooks/useStoredState';
 import { ACCENT_CLASS } from '../../utils/accent';
 
@@ -16,8 +17,9 @@ import { PortfolioTab } from './PortfolioTab';
 
 export const Portfolio = () => {
     const { t } = useTranslation();
-    const portfolio = useMemo(() => getPortfolioData(t), [t]);
-    const [activeType, setActiveType] = useStoredState(
+    const language = useLanguage();
+    const portfolio = useMemo(() => getPortfolioData(language), [language]);
+    const [activeType, setActiveType] = useStoredState<`${SKILLS_TYPE}`>(
         LOCAL_STORAGE_KEY.ACTIVE_PORTFOLIO_TYPE,
         SKILLS_TYPE.MANAGEMENT,
         Object.values(SKILLS_TYPE),

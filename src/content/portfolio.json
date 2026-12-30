@@ -1,0 +1,104 @@
+[
+  {
+    "type": "management",
+    "title": {
+      "ru": "Управление проектами",
+      "en": "Project Management"
+    }
+  },
+  {
+    "type": "programming",
+    "title": {
+      "ru": "Разработка",
+      "en": "Development"
+    }
+  },
+  {
+    "type": "blogging",
+    "title": {
+      "ru": "YouTube & Видеопродакшн",
+      "en": "YouTube & Video Production"
+    },
+    "video": {
+      "youtubeId": "2Bo619QsSE4",
+      "thumbnail": "/media/portfolio/thumbnail-portfolio.jpeg"
+    },
+    "sections": [
+      {
+        "title": {
+          "ru": "Избранные проекты и достижения",
+          "en": "Selected Projects and Achievements"
+        },
+        "text": {
+          "ru": "Мои достижения, включая более **2 миллионов просмотров** и **50 тысяч подписчиков** на канале, а также ролики, собравшие более **100 тысяч просмотров**, демонстрируют мою способность создавать контент, который находит отклик у аудитории.",
+          "en": "My achievements, including more than **2 million views** and **50 thousand subscribers** on my channel, as well as videos that have garnered over **100 thousand views**, demonstrate my ability to create content that resonates with the audience."
+        }
+      },
+      {
+        "title": {
+          "ru": "Примеры работ и визуальное мастерство",
+          "en": "Work Samples and Visual Mastery"
+        },
+        "text": {
+          "ru": "Проекты, представленные в портфолио, включая фан видео и образовательный контент, иллюстрируют разнообразие моего портфолио и моё внимание к деталям при съёмке и монтаже, создавая содержательный и визуально привлекательный контент.",
+          "en": "Projects featured in my portfolio, including fan videos and educational content, showcase the diversity of my portfolio and my attention to detail in filming and editing, creating meaningful and visually appealing content."
+        }
+      },
+      {
+        "title": {
+          "ru": "Креативность и инновации",
+          "en": "Creativity and Innovation"
+        },
+        "text": {
+          "ru": "Эксперименты с фан видео для социальных сетей и использование спецэффектов подчёркивают моё мастерство в создании захватывающего визуального контента, подтверждая мою способность к креативному подходу и инновациям в видеопродакшне.",
+          "en": "Experiments with fan videos for social networks and the use of special effects highlight my expertise in creating engaging visual content, confirming my ability for creative approaches and innovations in video production."
+        }
+      }
+    ],
+    "clips": [
+      "/media/portfolio/blogging-1.mp4",
+      "/media/portfolio/blogging-2.mp4",
+      "/media/portfolio/blogging-3.mp4"
+    ]
+  },
+  {
+    "type": "consulting",
+    "title": {
+      "ru": "Обучение & Консультации",
+      "en": "Training & Consulting"
+    },
+    "image": "/media/portfolio/consulting_main.webp",
+    "sections": [
+      {
+        "title": {
+          "ru": "Онлайн-консультации и вебинары",
+          "en": "Online Consultations and Webinars"
+        },
+        "text": {
+          "ru": "Я активно провожу онлайн-консультации и вебинары, нацеленные на развитие и поддержку навыков **IT-специалистов**. Предлагая детальный анализ реальных проектов и демонстрируя лучшие практики, я помогаю участникам применять теоретические знания на практике.",
+          "en": "I actively conduct online consultations and webinars aimed at developing and supporting the skills of **IT professionals**. By providing detailed analysis of real projects and demonstrating best practices, I help participants apply theoretical knowledge in practice."
+        }
+      },
+      {
+        "title": {
+          "ru": "Мастер-классы и выступления",
+          "en": "Master Classes and Presentations"
+        },
+        "text": {
+          "ru": "Мои выступления и мастер-классы, проведённые в таких престижных учебных заведениях, как **МГТУ им. Баумана**, и ведущих дизайн-студиях, открывают уникальные возможности для обмена знаниями. Собирая от **30 до 100 участников**, эти мероприятия способствуют созданию сильного профессионального сообщества, заинтересованного в обучении и совместном развитии.",
+          "en": "My presentations and master classes held at prestigious educational institutions such as **Bauman Moscow State Technical University**, and leading design studios, open unique opportunities for knowledge exchange. Gathering from **30 to 100 participants**, these events contribute to the creation of a strong professional community interested in learning and joint development."
+        }
+      },
+      {
+        "title": {
+          "ru": "Индивидуальный подход",
+          "en": "Individual Approach"
+        },
+        "text": {
+          "ru": "Каждая личная консультация нацелена на достижение конкретных целей моих **слушателей**, обеспечивая персонализированный подход и внимание к их уникальным потребностям. Этот индивидуальный подход позволяет мне не только передать необходимые знания, но и адаптировать обучение для достижения максимального эффекта.",
+          "en": "Each personal consultation is aimed at achieving specific goals of my **listeners**, ensuring a personalized approach and attention to their unique needs. This individual approach allows me not only to impart necessary knowledge but also to adapt the training for maximum impact."
+        }
+      }
+    ]
+  }
+]

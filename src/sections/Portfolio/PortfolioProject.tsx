@@ -2,13 +2,11 @@ import { useTranslation } from 'react-i18next';
 
 import { GalleryWrapper } from '../../components/GalleryWrapper';
 import { Subheading } from '../../components/Subheading';
-import { getProjectImages } from '../../data/portfolio';
 import type { TProject } from '../../models';
 
 export const PortfolioProject = ({ project }: { project: TProject }) => {
     const { t } = useTranslation();
-    const { role, label, goal, team, completedObjectives, technologies, tools } = project;
-    const images = getProjectImages(project.imageGalleryKeys);
+    const { role, label, goal, team, completedObjectives, technologies, tools, images } = project;
 
     return (
         <div role="tabpanel" aria-label={label} className="border-t-2 border-primary pt-4 text-sm leading-normal">

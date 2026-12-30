@@ -1,0 +1,19 @@
+{
+  "title": {
+    "ru": "Presight",
+    "en": "Presight"
+  },
+  "subtitle": {
+    "ru": "Senior Frontend Engineer, Tech Lead",
+    "en": "Senior Frontend Engineer, Tech Lead"
+  },
+  "text": {
+    "ru": "После двух лет фриланса я вернулся в большую команду, теперь уже в Абу-Даби. Как техлид внутренних AI-продуктов провёл один из них от архитектуры до запуска в ноябре 2026-го. Ещё превратил сгенерированный AI прототип в полноценную кодовую базу, приложил руку к мультиагентной архитектуре и взялся за приложения для iOS и Android. А между делом — ревью, советы инженерам и забота о том, чтобы качество не держалось на честном слове.",
+    "en": "After two years of freelancing, I returned to a big team, this time in Abu Dhabi. As a tech lead for internal AI products, I took one of them all the way from architecture to launch in November 2026. I also turned an AI-generated prototype into a proper codebase, had a hand in its multi-agent architecture, and took on the iOS and Android apps. In between, there are code reviews, advice for fellow engineers, and making sure quality never relies on luck."
+  },
+  "from": 2026,
+  "ongoing": true,
+  "side": "right",
+  "kind": "work",
+  "image": "/media/timeline-photos/timeline_id_40.webp"
+}

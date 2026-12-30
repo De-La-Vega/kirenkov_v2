@@ -1,0 +1,48 @@
+{
+  "title": {
+    "ru": "Разработка внутренней библиотеки компонентов для ускорения прототипирования",
+    "en": "Development of an Internal Component Library to Accelerate Prototyping"
+  },
+  "area": "programming",
+  "order": 270,
+  "role": {
+    "ru": "Старший фронтенд-разработчик",
+    "en": "Senior Frontend Developer"
+  },
+  "goal": {
+    "ru": "Создать надежную и масштабируемую библиотеку компонентов, соответствующую бизнес-архитектуре и упрощающую процесс прототипирования и разработки продуктов.",
+    "en": "To create a robust and scalable components library that aligns with the business architecture, streamlining the process of product prototyping and development."
+  },
+  "team": {
+    "ru": "Scrum-команда (8 сотрудников: руководитель проекта, 2 бизнес-аналитика, фронтенд-разработчик, бэкенд-разработчик, UI-дизайнер, инженер по качеству, DevOps-инженер)",
+    "en": "Scrum team (8 employees: Project Manager, 2 Business Analysts, Frontend Developer, Backend Developer, UI Designer, QA, DevOps Engineer)"
+  },
+  "objectives": [
+    {
+      "ru": "Разработка и документация архитектуры компонентов, соответствующей бизнес-архитектуре.",
+      "en": "Development and documentation of a component architecture that corresponds to the business architecture."
+    },
+    {
+      "ru": "Эффективное разделение, распределение и приоритизация задач для обеспечения своевременного выполнения и оптимального использования ресурсов.",
+      "en": "Effective decomposition, allocation, and prioritization of tasks to ensure timely completion and optimal resource utilization."
+    },
+    {
+      "ru": "Создание комплексной системы, помогающей в прототипировании новых продуктов, обеспечивающей единообразие и сокращающей время вывода на рынок.",
+      "en": "Creation of a comprehensive framework that aids in prototyping new products, ensuring consistency and reducing the time-to-market."
+    }
+  ],
+  "technologies": [
+    "TypeScript",
+    "React"
+  ],
+  "tools": [
+    "Jira",
+    "Storybook",
+    "GitHub"
+  ],
+  "tags": [
+    "it",
+    "prototyping",
+    "library"
+  ]
+}

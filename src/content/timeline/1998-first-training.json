@@ -1,0 +1,16 @@
+{
+  "title": {
+    "ru": "Первые тренировки",
+    "en": "First Training"
+  },
+  "text": {
+    "ru": "С ранних лет я начал заниматься боевыми искусствами, что заложило фундамент для моей дисциплины и упорства.",
+    "en": "From an early age, I started practicing martial arts, which laid the foundation for my discipline and perseverance."
+  },
+  "from": 1998,
+  "to": 2000,
+  "side": "left",
+  "level": 1,
+  "kind": "hobby",
+  "image": "/media/timeline-photos/timeline_id_36.webp"
+}

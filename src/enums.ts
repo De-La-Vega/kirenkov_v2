@@ -12,9 +12,9 @@ export enum TIMELINE_SIDE {
 }
 
 export enum TIMELINE_KIND {
-    WORK = 'WORK',
-    EDUCATION = 'EDUCATION',
-    HOBBY = 'HOBBY',
+    WORK = 'work',
+    EDUCATION = 'education',
+    HOBBY = 'hobby',
 }
 
 export enum SKILLS_TYPE {

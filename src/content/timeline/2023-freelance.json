@@ -1,0 +1,18 @@
+{
+  "title": {
+    "ru": "Freelance",
+    "en": "Freelance"
+  },
+  "subtitle": {
+    "ru": "Software Engineer",
+    "en": "Software Engineer"
+  },
+  "text": {
+    "ru": "После многих лет в корпоративном консалтинге я решил сменить ритм и заняться собственными продуктами. В одиночку, от архитектуры до интерфейса, собрал прототип маркетинговой SaaS-платформы, где весь full-stack был на мне. А параллельно углубился в сферу криптовалют и ценных бумаг: прошел обучение, написал для себя несколько торговых ботов и инструменты для анализа рынка.",
+    "en": "After many years in corporate consulting, I decided to change pace and work on my own products. On my own, from architecture to UI, I built a prototype of a marketing SaaS platform, with the whole full stack on my shoulders. In parallel, I delved into cryptocurrencies and securities: I took training and wrote several trading bots and market analysis tools for myself."
+  },
+  "from": 2023,
+  "to": 2026,
+  "side": "right",
+  "kind": "work"
+}

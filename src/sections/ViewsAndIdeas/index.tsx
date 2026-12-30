@@ -6,16 +6,18 @@ import { Image } from '../../components/Image';
 import { Section } from '../../components/Section';
 import { getViewsAndIdeasData } from '../../data/viewsAndIdeas';
 import { SECTION } from '../../enums';
+import { useLanguage } from '../../hooks/useLanguage';
 
 export const ViewsAndIdeas = () => {
     const { t } = useTranslation();
-    const items = useMemo(() => getViewsAndIdeasData(t), [t]);
+    const language = useLanguage();
+    const items = useMemo(() => getViewsAndIdeasData(language), [language]);
 
     return (
         <Section id={SECTION.VIEWS_AND_IDEAS} title={t('navigation.viewsAndIdeas')} className="bg-surface-1">
             <ul className="grid grid-cols-[repeat(2,47.5%)] gap-x-[5%] gap-y-10 lg:grid-cols-[repeat(3,30%)]">
-                {items.map(({ id, link, image, label, tags }) => (
-                    <li key={id}>
+                {items.map(({ link, image, label, tags }) => (
+                    <li key={link}>
                         <a
                             href={link}
                             target="_blank"

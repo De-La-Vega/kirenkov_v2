@@ -1,0 +1,64 @@
+{
+  "title": {
+    "ru": "Разработка ИТ-стратегии для Дома моды",
+    "en": "Developing IT Strategy for the Fashion House"
+  },
+  "area": "management",
+  "order": 150,
+  "role": {
+    "ru": "Руководитель проекта",
+    "en": "Project Manager"
+  },
+  "goal": {
+    "ru": "Оптимизация систем и процессов ИТ-инфраструктуры компании в соответствии с бизнес-целями модного дома.",
+    "en": "Optimize the company's IT infrastructure, systems, and processes in alignment with the Fashion House's business goals."
+  },
+  "team": {
+    "ru": "Scrum-команда, включающая руководителя проекта, архитектора решений, эксперта по информационной безопасности, бизнес-аналитика, несколько инженеров данных, бизнес-архитектора",
+    "en": "Scrum team comprised of Project Manager, Solution Architect, Information Security Expert, Business Analyst, multiple Data Engineers, Business Architect"
+  },
+  "objectives": [
+    {
+      "ru": "Разработана высокоуровневая карта бизнес-процессов, определены области для улучшения и проанализирована цифровая зрелость клиента по сравнению с международными лучшими практиками.",
+      "en": "Developed a high-level map of business processes, identified areas for improvement, and analyzed the client's digital maturity against international best practices."
+    },
+    {
+      "ru": "Проведена всесторонняя оценка текущего ИТ-ландшафта, предложены рекомендации по быстрым победам и определена целевая ИТ-архитектура в соответствии со стандартами IBM.",
+      "en": "Conducted a comprehensive evaluation of the current IT landscape, provided quick-win recommendations, and defined a target IT architecture following IBM standards."
+    },
+    {
+      "ru": "Оценена зрелость критически важных процессов и рекомендована оптимальная целевая операционная модель для ИТ-отдела.",
+      "en": "Assessed the maturity of critical processes and recommended an optimal target operational model for the IT department."
+    },
+    {
+      "ru": "Подготовлен отчет об оценке инфраструктуры и предложены улучшения, соответствующие бизнес-целям.",
+      "en": "Delivered an infrastructure assessment report and suggested improvements aligned with business goals."
+    },
+    {
+      "ru": "Оценена текущая модель управления данными и разработан план развития практик управления данными.",
+      "en": "Evaluated the current data management model and developed an advancement plan for data management practices."
+    },
+    {
+      "ru": "Представлено краткое описание текущего и целевого состояния информационной безопасности с использованием 10 EP reference model и предоставлены стратегические рекомендации.",
+      "en": "Offered a brief description of the current and target states of information security using the 10 EP reference model and provided strategic-level recommendations."
+    },
+    {
+      "ru": "Сделан вывод о соответствии ИТ-процессов целям ИТ-отдела, оценены ИТ-процессы, выявлены области для улучшения и разработана дорожная карта для реализации.",
+      "en": "Concluded on IT processes' alignment with IT department goals, evaluated IT processes, identified improvement areas, and developed a roadmap for implementation."
+    }
+  ],
+  "technologies": [
+    "IBM standard IT architecture",
+    "Data management systems",
+    "10 EP reference model for information security"
+  ],
+  "tools": [
+    "Jira",
+    "Confluence"
+  ],
+  "tags": [
+    "fashion",
+    "it",
+    "strategy"
+  ]
+}

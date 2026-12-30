@@ -1,0 +1,52 @@
+{
+  "title": {
+    "ru": "Разработка унифицированной библиотеки UI компонентов",
+    "en": "Development of a Unified UI Component Library"
+  },
+  "area": "programming",
+  "order": 260,
+  "role": {
+    "ru": "Старший фронтенд-разработчик, руководитель проекта",
+    "en": "Senior Frontend Developer, Project Manager"
+  },
+  "goal": {
+    "ru": "Создать надежную библиотеку пользовательского интерфейса, которая упрощает разработку, обеспечивает единообразие между приложениями и поддерживает совместимость с устаревшими системами.",
+    "en": "To create a robust UI library that streamlines development, ensures consistency across applications, and maintains compatibility with legacy systems."
+  },
+  "team": {
+    "ru": "Внутренние разработчики с опытом работы с технологиями фронтенда, активно сотрудничающие с разработчиками приложений для получения обратной связи и улучшения",
+    "en": "In-house developers experienced with frontend technologies, actively collaborating with application developers for feedback and improvement"
+  },
+  "objectives": [
+    {
+      "ru": "Установлена поддержка браузеров начиная с IE8 и новее.",
+      "en": "Established browser support for IE8 and newer versions."
+    },
+    {
+      "ru": "Перевод большинства компонентов в 'stateless' для улучшения производительности.",
+      "en": "Transitioned majority of components to be \"stateless\" for performance improvements."
+    },
+    {
+      "ru": "Облегчена интеграция для разработчиков приложений с использованием TypeScript.",
+      "en": "Facilitated smooth integration for application developers using TypeScript."
+    },
+    {
+      "ru": "Разбиение крупных приложений на модульные единицы для загрузки по требованию.",
+      "en": "Broke down large applications into modular units for on-demand loading."
+    }
+  ],
+  "technologies": [
+    "TypeScript",
+    "React",
+    "Redux"
+  ],
+  "tools": [
+    "Jira",
+    "Confluence",
+    "BitBucket"
+  ],
+  "tags": [
+    "banking",
+    "library"
+  ]
+}

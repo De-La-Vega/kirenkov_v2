@@ -1,0 +1,18 @@
+{
+  "title": {
+    "ru": "QB",
+    "en": "QB"
+  },
+  "subtitle": {
+    "ru": "Верстальщик",
+    "en": "Markup Developer"
+  },
+  "text": {
+    "ru": "После получения диплома отправился в Москву, где встретил руководителя студии QB. Начал работать верстальщиком, полным новых идей и решимости расти.",
+    "en": "After graduation, I moved to Moscow where I met the head of the QB studio. I started working as a markup developer full of new ideas and a resolve to grow."
+  },
+  "from": 2010,
+  "to": 2011,
+  "side": "right",
+  "kind": "work"
+}

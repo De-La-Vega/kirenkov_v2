@@ -2,8 +2,9 @@ import { useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { Section } from '../../components/Section';
-import { TIMELINE } from '../../data/timeline';
+import { getTimelineData } from '../../data/timeline';
 import { SECTION, type TIMELINE_KIND } from '../../enums';
+import { useLanguage } from '../../hooks/useLanguage';
 
 import { getTimelineLayout } from './layout';
 import { TimelineFilters } from './TimelineFilters';
@@ -12,16 +13,17 @@ import { useWave } from './useWave';
 
 export const Timeline = () => {
     const { t } = useTranslation();
+    const language = useLanguage();
     const [kind, setKind] = useState<TIMELINE_KIND | null>(null);
     const gridRef = useRef<HTMLDivElement>(null);
 
     const { years, gridTemplateRows, rows } = useMemo(
         () =>
             getTimelineLayout(
-                TIMELINE.filter((item) => kind === null || item.kind === kind),
+                getTimelineData(language).filter((item) => kind === null || item.kind === kind),
                 new Date().getFullYear(),
             ),
-        [kind],
+        [kind, language],
     );
 
     useWave(gridRef, rows);

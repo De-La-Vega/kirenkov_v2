@@ -1,0 +1,19 @@
+{
+  "title": {
+    "ru": "АГЭУ",
+    "en": "Azerbaijan State Economic University"
+  },
+  "subtitle": {
+    "ru": "Бакалавр",
+    "en": "Bachelor's Degree"
+  },
+  "text": {
+    "ru": "Студенческие годы принесли новые вызовы и возможности. Обучение на заочном отделении позволило мне начать строить карьеру параллельно с учёбой.",
+    "en": "My college years brought new challenges and opportunities. Studying at the correspondence department allowed me to start building my career parallel to my studies."
+  },
+  "from": 2005,
+  "to": 2010,
+  "side": "left",
+  "kind": "education",
+  "image": "/media/timeline-photos/timeline_id_3.webp"
+}

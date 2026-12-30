@@ -1,0 +1,287 @@
+# Admin panel: https://app.pagescms.org. The same rules are checked by src/content/schema.ts
+settings:
+  content:
+    merge: true
+  commit:
+    templates:
+      create: 'chore(content): add {filename}'
+      update: 'chore(content): update {filename}'
+      delete: 'chore(content): delete {filename}'
+      rename: 'chore(content): rename {oldFilename} to {newFilename}'
+
+media:
+  - name: images
+    label: Картинки
+    input: src/media
+    output: /media
+    extensions: [webp, jpg, jpeg, png]
+    rename: safe
+    maxsize: 10MB
+  - name: videos
+    label: Видео
+    input: src/media
+    output: /media
+    extensions: [mp4]
+    rename: safe
+    maxsize: 20MB
+
+components:
+  # Both languages on one screen, stored as { "ru": …, "en": … }
+  titleRuEn:
+    type: object
+    required: true
+    fields:
+      - { name: ru, label: 'Заголовок, RU', type: string, required: true }
+      - { name: en, label: 'Заголовок, EN', type: string, required: true }
+  optionalTitleRuEn:
+    type: object
+    fields:
+      - { name: ru, label: 'Заголовок, RU', type: string, required: true }
+      - { name: en, label: 'Заголовок, EN', type: string, required: true }
+  lineRuEn:
+    type: object
+    required: true
+    fields:
+      - { name: ru, label: Русский, type: string, required: true }
+      - { name: en, label: English, type: string, required: true }
+  optionalLineRuEn:
+    type: object
+    fields:
+      - { name: ru, label: Русский, type: string, required: true }
+      - { name: en, label: English, type: string, required: true }
+  textRuEn:
+    type: object
+    required: true
+    fields:
+      - { name: ru, label: 'Текст, RU', type: text, required: true }
+      - { name: en, label: 'Текст, EN', type: text, required: true }
+  sections:
+    label: Блоки текста
+    type: object
+    list:
+      collapsible: { collapsed: true, summary: '{index}. {title.ru}' }
+    fields:
+      - { name: title, component: titleRuEn, label: Заголовок }
+      - name: text
+        label: Текст
+        description: 'Пустая строка начинает новый абзац. Жирный: `**текст**`, ссылка: `[текст](https://…)`.'
+        component: textRuEn
+  video:
+    label: Видео с YouTube
+    type: object
+    collapsible: { collapsed: true, summary: 'Видео с YouTube {youtubeId}' }
+    fields:
+      - name: youtubeId
+        label: ID видео
+        description: Часть ссылки после `youtu.be/` или `watch?v=`
+        type: string
+        required: true
+      - { name: thumbnail, label: Обложка, type: image, required: true, options: { media: images } }
+  captionedImages:
+    type: object
+    list:
+      collapsible: { collapsed: true, summary: '{index}. {title}' }
+    fields:
+      - { name: title, label: Подпись, type: string, required: true }
+      - { name: image, label: Картинка, type: image, required: true, options: { media: images } }
+  area:
+    label: Направление
+    type: select
+    required: true
+    options:
+      values:
+        - { value: management, label: Управление проектами }
+        - { value: programming, label: Разработка }
+        - { value: blogging, label: YouTube и видео }
+        - { value: consulting, label: Обучение и консультации }
+  tags:
+    label: Теги
+    type: reference
+    options:
+      collection: tags
+      multiple: true
+      value: '{id}'
+      label: '{fields.title.ru}'
+      search: fields.title.ru,id
+
+content:
+  - name: timeline
+    label: Мой путь
+    type: collection
+    path: src/content/timeline
+    format: json
+    subfolders: false
+    filename: '{from}-{title.en}.json'
+    view:
+      fields: [from, to, title.ru, text.ru, kind]
+      primary: title.ru
+      sort: [from, to, title.ru, kind]
+      search: [title.ru, title.en, text.ru, text.en]
+      default: { sort: from, order: desc }
+    fields:
+      - { name: title, component: optionalTitleRuEn, label: Заголовок }
+      - { name: subtitle, component: optionalLineRuEn, label: Должность или подзаголовок }
+      - { name: text, component: textRuEn, label: Текст }
+      - { name: from, label: Год начала, type: number, required: true, options: { min: 1988, max: 2100 } }
+      - name: to
+        label: Год окончания
+        description: Тот же год, что и начало, — разовое событие с иконкой
+        type: number
+        options: { min: 1988, max: 2100 }
+      - name: ongoing
+        label: По настоящее время
+        description: Включи и оставь год окончания пустым
+        type: boolean
+      - name: side
+        label: Сторона
+        type: select
+        required: true
+        options:
+          values:
+            - { value: left, label: 'Слева: учёба, хобби, этапы карьеры' }
+            - { value: right, label: 'Справа: работа и события' }
+      - name: level
+        label: Отступ скобки
+        description: 'Только слева, для периодов, которые идут одновременно: 0, 1 или 2'
+        type: number
+        options: { min: 0, max: 2 }
+      - name: kind
+        label: Тип для фильтра
+        type: select
+        options:
+          values:
+            - { value: work, label: Работа }
+            - { value: education, label: Образование }
+            - { value: hobby, label: Хобби }
+      - name: icon
+        label: Иконка
+        description: Только для разовых событий
+        type: select
+        options:
+          values:
+            - { value: route, label: Переезд }
+            - { value: friends, label: Друзья }
+            - { value: vacation, label: Отпуск }
+            - { value: injury, label: Травма }
+      - { name: image, label: Фото, type: image, options: { media: images, path: src/media/timeline-photos } }
+      - { name: video, component: video }
+
+  - name: skills
+    label: Навыки
+    type: file
+    path: src/content/skills.json
+    list:
+      collapsible: { collapsed: true, summary: '{title.ru}' }
+    fields:
+      - { name: type, component: area }
+      - { name: title, component: titleRuEn, label: Название }
+      - { name: image, label: Картинка, type: image, required: true, options: { media: images, path: src/media/skills } }
+      - { name: sections, component: sections }
+      - { name: certificates, component: captionedImages, label: Сертификаты }
+
+  - name: portfolio
+    label: 'Портфолио: направления'
+    type: file
+    path: src/content/portfolio.json
+    list:
+      collapsible: { collapsed: true, summary: '{title.ru}' }
+    fields:
+      - { name: type, component: area }
+      - { name: title, component: titleRuEn, label: Название }
+      - { name: image, label: Картинка, type: image, options: { media: images, path: src/media/portfolio } }
+      - { name: video, component: video }
+      - { name: sections, component: sections }
+      - name: clips
+        label: Вертикальные ролики
+        type: file
+        options: { media: videos, path: src/media/portfolio, multiple: true }
+
+  - name: projects
+    label: 'Портфолио: проекты'
+    type: collection
+    path: src/content/projects
+    format: json
+    subfolders: false
+    filename: '{title.en}.json'
+    view:
+      fields: [order, title.ru, area]
+      primary: title.ru
+      sort: [order, area, title.ru]
+      search: [title.ru, title.en, goal.ru, goal.en]
+      default: { sort: order, order: asc }
+    fields:
+      - { name: title, component: titleRuEn, label: Название }
+      - { name: area, component: area }
+      - name: order
+        label: Порядок
+        description: Чем меньше число, тем выше в списке
+        type: number
+        required: true
+      - { name: role, component: lineRuEn, label: Моя роль }
+      - { name: goal, component: textRuEn, label: Цель }
+      - { name: team, component: textRuEn, label: Команда }
+      - { name: objectives, component: textRuEn, label: Результаты, list: { min: 1, collapsible: { collapsed: true, summary: '{index}. {ru}' } } }
+      - { name: technologies, label: Технологии, type: string, list: true }
+      - { name: tools, label: Инструменты, type: string, list: true }
+      - { name: tags, component: tags }
+      - { name: gallery, component: captionedImages, label: Галерея }
+
+  - name: views-and-ideas
+    label: Взгляды и идеи
+    type: collection
+    path: src/content/views-and-ideas
+    format: json
+    subfolders: false
+    filename: '{title.en}.json'
+    view:
+      fields: [order, title.ru, link]
+      primary: title.ru
+      sort: [order, title.ru]
+      search: [title.ru, title.en, link]
+      default: { sort: order, order: asc }
+    fields:
+      - { name: title, component: titleRuEn, label: Заголовок }
+      - name: order
+        label: Порядок
+        description: Чем меньше число, тем выше в списке
+        type: number
+        required: true
+      - name: link
+        label: Ссылка
+        type: string
+        required: true
+        pattern: { regex: '^https?://\S+$', message: 'Полная ссылка, начиная с https://' }
+      - name: image
+        label: Картинка
+        type: image
+        required: true
+        options: { media: images, path: src/media/views-and-ideas }
+      - { name: tags, component: tags }
+
+  - name: tags
+    label: Теги
+    type: file
+    path: src/content/tags.json
+    list:
+      collapsible: { collapsed: true, summary: '{title.ru}' }
+    fields:
+      - name: id
+        label: ID
+        description: Уникальный, латиницей. На него ссылаются проекты и идеи
+        type: string
+        required: true
+        pattern: { regex: '^[a-z0-9-]+$', message: 'Только латиница в нижнем регистре, цифры и дефис' }
+      - { name: title, component: titleRuEn, label: Название }
+
+  - name: profile
+    label: Главный экран
+    type: file
+    path: src/content/profile.json
+    fields:
+      - { name: positions, component: lineRuEn, label: Должности, list: { min: 1, collapsible: { summary: '{ru}' } } }
+      - name: careerStart
+        label: Год начала карьеры
+        description: От него считается число лет опыта
+        type: number
+        required: true
+        options: { min: 1988, max: 2100 }

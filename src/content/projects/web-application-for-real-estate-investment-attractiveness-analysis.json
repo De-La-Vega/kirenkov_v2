@@ -1,0 +1,57 @@
+{
+  "title": {
+    "ru": "Веб-приложение для анализа инвестиционной привлекательности недвижимости",
+    "en": "Web Application for Real Estate Investment Attractiveness Analysis"
+  },
+  "area": "management",
+  "order": 140,
+  "role": {
+    "ru": "Engineering Manager",
+    "en": "Engineering Manager"
+  },
+  "goal": {
+    "ru": "Создать геоинформационную систему для управления базой данных существующих строительных проектов и предоставления автоматизированного пространственного анализа привлекательности земельных участков для строительства многоквартирных жилых комплексов в регионах присутствия заказчика.",
+    "en": "Create a geoinformation software system to manage a database of existing construction projects and provide automated spatial analysis of land parcels' investment attractiveness for constructing multi-apartment residential complexes in the customer's regions of presence."
+  },
+  "team": {
+    "ru": "Scrum-команда, состоящая из руководителя проекта, бизнес-аналитика, инженера данных, фронтенд-разработчика, бэкенд-разработчика, DevOps-инженера, UX/UI дизайнера, бизнес-архитектора",
+    "en": "Scrum team comprised of Project Manager, Business Analyst, Data Engineer, Frontend Developer, Backend Developer, DevOps Engineer, UX/UI Designer, Business Architect"
+  },
+  "objectives": [
+    {
+      "ru": "Обеспечено отображение строительных проектов на карте и поддержание актуальных баз данных строительных проектов заказчика и его конкурентов в разных городах.",
+      "en": "Enabled the display of construction projects on a map and maintained updated databases of the customer's and competitors' construction projects across multiple cities."
+    },
+    {
+      "ru": "Осуществлен автоматизированный пространственный анализ земельных участков, интегрируя данные из различных источников, включая внутренние и внешние наборы данных, информацию об атрибутах, а также общедоступные и коммерческие картографические сервисы.",
+      "en": "Facilitated automated spatial analysis of land parcels integrating data from various sources including internal and external datasets, attribute information, and both public and commercial map services."
+    },
+    {
+      "ru": "Предоставлен автоматизированный анализ эффективного использования земли на основе градостроительного планирования, оценки местоположения, анализа конкуренции, прогнозирования продаж и финансового моделирования.",
+      "en": "Provided automated analysis of efficient land use based on urban planning, location assessment, competitive analysis, sales forecasting, and financial modeling."
+    },
+    {
+      "ru": "Разработано удобное в использовании веб-приложение для реального времени визуализации и анализа земельных участков для инвестиций.",
+      "en": "Developed a user-friendly web application for real-time visualization and analysis of land parcels for investment."
+    },
+    {
+      "ru": "Пользователям предоставлена возможность оценить привлекательность потенциальных строительных проектов, выбрать типы разработки и изучить стратегии продаж.",
+      "en": "Enabled users to assess the attractiveness of potential construction projects, decide on development types, and explore sales strategies."
+    }
+  ],
+  "technologies": [
+    "Python",
+    ".NET",
+    "JavaScript"
+  ],
+  "tools": [
+    "Jira",
+    "Confluence",
+    "Git",
+    "Microsoft Teams"
+  ],
+  "tags": [
+    "real-estate",
+    "analysis"
+  ]
+}

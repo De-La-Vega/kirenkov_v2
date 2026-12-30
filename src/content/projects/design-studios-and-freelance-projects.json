@@ -1,0 +1,87 @@
+{
+  "title": {
+    "ru": "Проекты Дизайн-студий и Фриланс",
+    "en": "Design Studios and Freelance Projects"
+  },
+  "area": "programming",
+  "order": 290,
+  "role": {
+    "ru": "Фронтенд-разработчик",
+    "en": "Frontend Developer"
+  },
+  "goal": {
+    "ru": "Выполнение проектных задач в студиях и реализация заказов на фрилансе с основной целью предоставления качественных веб-решений, соответствующих уникальным потребностям каждого клиента. Проекты охватывали широкий диапазон задач, от дизайна до разработки и поддержки, с акцентом на адаптивность, пользовательское удобство и современные веб-стандарты.",
+    "en": "Execution of project tasks in design studios and freelance orders with the main goal of providing high-quality web solutions that meet the unique needs of each client. The projects covered a wide range of tasks, from design to development and support, with a focus on adaptability, user-friendliness, and modern web standards."
+  },
+  "team": {
+    "ru": "Самостоятельная работа в качестве фронтенд-разработчика, сотрудничество с дизайнерами и бэкенд-разработчиками в рамках проектов студий.",
+    "en": "Independent work as a freelance frontend developer/designer, as well as collaboration with designers and backend developers within studio projects."
+  },
+  "objectives": [
+    {
+      "ru": "Разработка и запуск более 200 сайтов различной направленности в период с 2007 по 2015 год, включая производственные сайты, интернет-магазины, сайты-визитки и корпоративные сайты. Опыт охватывает работу в различных отраслях и демонстрирует способность успешно управлять и реализовывать многообразные веб-проекты.",
+      "en": "Development and launch of more than 200 websites of various orientations from 2007 to 2015, including industrial sites, e-commerce sites, business card sites, and corporate websites. The experience covers work in various industries and demonstrates the ability to successfully manage and implement diverse web projects."
+    },
+    {
+      "ru": "Все эти проекты были выполнены более десяти лет назад, подчёркивая моё долгосрочное присутствие и опыт в веб-разработке. За это время многие сайты были обновлены или перестали существовать, что делает сохранение полного списка работ бессмысленным. Отражены лишь скриншоты нескольких проектов.",
+      "en": "All these projects were completed over ten years ago, highlighting my long-standing presence and experience in web development. Over time, many sites have been updated or ceased to exist, making the preservation of a complete list of works meaningless. Only screenshots of several projects are reflected."
+    }
+  ],
+  "technologies": [
+    "JavaScript",
+    "jQuery",
+    "PHP",
+    "HTML",
+    "CSS",
+    "Bitrix",
+    "NetCat"
+  ],
+  "tools": [
+    "Photoshop",
+    "Sublime Text",
+    "Dreamviewer",
+    "Zeplin"
+  ],
+  "tags": [
+    "freelance",
+    "web-development"
+  ],
+  "gallery": [
+    {
+      "title": "Sibur",
+      "image": "/media/portfolio/freelanceAndStudios/studio_sibur.webp"
+    },
+    {
+      "title": "Brand Art",
+      "image": "/media/portfolio/freelanceAndStudios/fl_brand_art.webp"
+    },
+    {
+      "title": "Slavyanskiy dvor",
+      "image": "/media/portfolio/freelanceAndStudios/studio_slav_dvor.webp"
+    },
+    {
+      "title": "Ecos",
+      "image": "/media/portfolio/freelanceAndStudios/studio_ecos.webp"
+    },
+    {
+      "title": "TNK",
+      "image": "/media/portfolio/freelanceAndStudios/studio_tnk.webp"
+    },
+    {
+      "title": "Dreamline",
+      "image": "/media/portfolio/freelanceAndStudios/fl_dreamline.webp"
+    },
+    {
+      "title": "Home sea",
+      "image": "/media/portfolio/freelanceAndStudios/fl_home_sea.webp"
+    },
+    {
+      "title": "Lansklad",
+      "image": "/media/portfolio/freelanceAndStudios/fl_lansklad.webp"
+    },
+    {
+      "title": "Uralkali",
+      "image": "/media/portfolio/freelanceAndStudios/studio_uralkali.webp"
+    }
+  ]
+}

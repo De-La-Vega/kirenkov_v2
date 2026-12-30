@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 
-const CAREER_START_YEAR = 2007;
+import { CAREER_START_YEAR } from '../../data/profile';
 
 export const YearsOfExperience = () => {
     const { t } = useTranslation();
