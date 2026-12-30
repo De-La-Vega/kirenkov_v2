@@ -27,7 +27,7 @@ export const Timeline = () => {
     useWave(gridRef, rows);
 
     return (
-        <Section id={SECTION.TIMELINE} title={t('navigation.timeline')} className="overflow-hidden">
+        <Section id={SECTION.TIMELINE} title={t('navigation.timeline')} className="overflow-clip">
             <TimelineFilters value={kind} onChange={setKind} />
 
             <div

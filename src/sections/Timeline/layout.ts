@@ -73,7 +73,9 @@ export const getTimelineLayout = (timeline: TTimelineItem[], currentYear: number
 
         // Periods on the left overlap, so a text may only use the space before the next one starts
         const next = items.slice(index + 1).find(({ side, from }) => side === item.side && from > item.from);
-        const contentEnd = item.side === TIMELINE_SIDE.LEFT ? (next ? getBadgeLine(next.from) + 1 : lastLine) : end;
+        // A single event sits next to the badge, a period starts below it
+        const nextStart = next ? getBadgeLine(next.from) + (next.from === next.to ? 0 : 1) : lastLine;
+        const contentEnd = item.side === TIMELINE_SIDE.LEFT && !isPoint ? nextStart : end;
 
         return { item, isPoint, gridRow: `${start} / ${end}`, contentGridRow: `${start} / ${contentEnd}` };
     });

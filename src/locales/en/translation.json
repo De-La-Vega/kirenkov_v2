@@ -325,7 +325,7 @@
                 "content": [
                     {
                         "id": "management-project-1",
-                        "role": "Project Manager",
+                        "role": "Engineering Manager",
                         "label": "Innovative Geologist's Assistant and Unified Database",
                         "goal": "Develop and implement an advanced tool for calculating probabilities of geological hypotheses using Knowledge Templates and Analogs.",
                         "team": "Scrum team comprised of Business Architect, Business Analyst, Frontend Developer, Backend Developer, UI Designer, QA, DevOps Engineer, along with other experts specific to geological exploration",
@@ -344,7 +344,7 @@
                     },
                     {
                         "id": "management-project-2",
-                        "role": "Project Manager",
+                        "role": "Engineering Manager",
                         "label": "Expert System for Selecting Technical Solutions in Oil Reservoir Development",
                         "goal": "Develop and implement an advanced AI and ML-powered tool to optimize the planning and management of geological projects, providing project managers with strategic insights for project success and integrating the tool with current software and systems for seamless project management.",
                         "team": "Scrum team which included Business Architect, Business Analyst, Frontend Developer, Backend Developer, UI Designer, DevOps Engineer, QA, complemented by domain-specific experts in geological exploration",
@@ -372,7 +372,7 @@
                     },
                     {
                         "id": "management-project-3",
-                        "role": "Project Manager",
+                        "role": "Engineering Manager",
                         "label": "Tool for Optimizing Geological Exploration Project Planning and Management",
                         "goal": "Develop a comprehensive tool that enhances and streamlines the planning and management processes within geological exploration, integrating multiple facets like geological knowledge, project administration, scenario modeling, risk analysis, Gantt charting, cost engineering, and others.",
                         "team": "Scrum team which included Business Architect, Business Analyst, Frontend Developer, Backend Developer, UI Designer, DevOps Engineer, complemented by domain-specific experts in geological exploration",
@@ -391,7 +391,7 @@
                     },
                     {
                         "id": "management-project-4",
-                        "role": "Project Manager",
+                        "role": "Engineering Manager",
                         "label": "Web Application for Real Estate Investment Attractiveness Analysis",
                         "goal": "Create a geoinformation software system to manage a database of existing construction projects and provide automated spatial analysis of land parcels' investment attractiveness for constructing multi-apartment residential complexes in the customer's regions of presence.",
                         "team": "Scrum team comprised of Project Manager, Business Analyst, Data Engineer, Frontend Developer, Backend Developer, DevOps Engineer, UX/UI Designer, Business Architect",
@@ -454,7 +454,7 @@
                     },
                     {
                         "id": "programming-project-1",
-                        "role": "Frontend developer",
+                        "role": "Lead Frontend Developer",
                         "label": "Cognitive Cost Optimization System",
                         "goal": "Enhancing the efficiency of managing capital projects by deploying automated optimization tools and cost analysis of construction objects.",
                         "team": "Scrum team (12 employees: Project Manager, 2 Business Analysts, 2 Frontend Developers, 2 Backend Developers, UI Designer, UX Designer, QA Engineer, DevOps Engineer, Solution Architect)",
@@ -470,7 +470,7 @@
                     },
                     {
                         "id": "programming-project-2",
-                        "role": "Frontend developer",
+                        "role": "Lead Frontend Developer",
                         "label": "Cognitive Project Planning and Control System",
                         "goal": "Enhance the efficiency of project execution by leveraging historical project information and cognitive functions.",
                         "team": "Scrum team (13 employees: Project Manager, 2 Business Analysts, 2 Frontend Developers, 2 Backend Developers, UI Designer, UX Designer, 2 QA Engineers, DevOps Engineer, Business Architect)",
@@ -488,7 +488,7 @@
                     },
                     {
                         "id": "programming-project-3",
-                        "role": "Frontend developer",
+                        "role": "Lead Frontend Developer",
                         "label": "Optimizing the Bank Employee's Workspace for Expedited Loan Processing",
                         "goal": "Streamline the loan application process by automating decision-making based on clients' data, facilitating swift and efficient loan approvals.",
                         "team": "2 Scrum teams (20 employees: Project Manager, 2 Business Analysts, 4 Frontend Developers, 4 Backend Developers, UI Designer, UX Designer, 2 QA Engineers, 2 DevOps Engineers, 2 Business and Solution Architects)",
@@ -503,7 +503,7 @@
                     },
                     {
                         "id": "programming-project-5",
-                        "role": "Frontend developer",
+                        "role": "Senior Frontend Developer",
                         "label": "MVP Development for Bank's Digital Transformation",
                         "goal": "To pave the way for the bank's digital transformation by developing and piloting a MVP (Minimum Viable Product) of the digital and IT-architecture.",
                         "team": "Scrum team (10 employees: Project Manager, Business Analyst, 2 Frontend Developers, 2 Backend Developers, UI Designer, QA, DevOps Engineer)",
@@ -522,7 +522,7 @@
                     },
                     {
                         "id": "programming-project-6",
-                        "role": "Frontend developer",
+                        "role": "Senior Frontend Developer, Project Manager",
                         "label": "Development of a Unified UI Component Library",
                         "goal": "To create a robust UI library that streamlines development, ensures consistency across applications, and maintains compatibility with legacy systems.",
                         "team": "In-house developers experienced with frontend technologies, actively collaborating with application developers for feedback and improvement",
@@ -538,7 +538,7 @@
                     },
                     {
                         "id": "programming-project-7",
-                        "role": "Frontend developer",
+                        "role": "Senior Frontend Developer",
                         "label": "Development of an Internal Component Library to Accelerate Prototyping",
                         "goal": "To create a robust and scalable components library that aligns with the business architecture, streamlining the process of product prototyping and development.",
                         "team": "Scrum team (8 employees: Project Manager, 2 Business Analysts, Frontend Developer, Backend Developer, UI Designer, QA, DevOps Engineer)",
@@ -553,10 +553,10 @@
                     },
                     {
                         "id": "programming-project-8",
-                        "role": "Frontend developer",
+                        "role": "Senior Frontend Developer",
                         "label": "Next-Generation Online Bank for SMEs",
-                        "goal": "Transformation and development of a new-generation online bank for corporate clients, catering specifically to small and medium-sized businesses, by Sberbank in collaboration with IBM's Interactive Experience (iX) subdivision.",
-                        "team": "Joint effort between Sberbank and IBM's iX team, including Project Manager, multiple Frontend and Backend Developers, QA, Business Analysts, and UX and UI Designers, DevOps Engineers",
+                        "goal": "Transformation and development of a new-generation online bank for corporate clients, catering specifically to small and medium-sized businesses, by a top-3 bank in collaboration with IBM's Interactive Experience (iX) subdivision.",
+                        "team": "Joint effort between the bank's team and IBM's iX team, including Project Manager, multiple Frontend and Backend Developers, QA, Business Analysts, and UX and UI Designers, DevOps Engineers",
                         "completedObjectives": [
                             "Prototyping products and altering their parameters according to business needs.",
                             "Developing the architecture for components and services.",
@@ -571,7 +571,7 @@
                     },
                     {
                         "id": "programming-project-9",
-                        "role": "Frontend developer",
+                        "role": "Frontend Developer",
                         "label": "Design Studios and Freelance Projects",
                         "goal": "Execution of project tasks in design studios and freelance orders with the main goal of providing high-quality web solutions that meet the unique needs of each client. The projects covered a wide range of tasks, from design to development and support, with a focus on adaptability, user-friendliness, and modern web standards.",
                         "team": "Independent work as a freelance frontend developer/designer, as well as collaboration with designers and backend developers within studio projects.",

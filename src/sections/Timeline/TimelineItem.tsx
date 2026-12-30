@@ -53,6 +53,20 @@ const LEVEL_CLASS = {
 };
 
 export const TimelineItem = ({ item, isPoint, gridRow, contentGridRow }: TTimelineRow) => {
+    if (item.side === TIMELINE_SIDE.LEFT && isPoint) {
+        return (
+            <div
+                data-wave
+                data-timeline-item
+                className="fade-wave z-5 col-start-1 flex items-center gap-5 pr-2 max-md:py-1"
+                style={{ gridRow }}
+            >
+                <Text item={item} className="text-right" />
+                {item.icon && <FontAwesomeIcon icon={item.icon} />}
+            </div>
+        );
+    }
+
     if (item.side === TIMELINE_SIDE.LEFT) {
         const level = LEVEL_CLASS[item.level ?? 0];
 

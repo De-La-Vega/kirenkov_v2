@@ -44,6 +44,16 @@ describe('getTimelineLayout', () => {
         expect(rows[0]).toMatchObject({ gridRow: '2 / 11', contentGridRow: '2 / 6' });
     });
 
+    it('keeps texts on the left clear of a single event', () => {
+        const { rows } = getTimelineLayout(
+            [item(2015, 2017, TIMELINE_SIDE.LEFT), item(2017, 2017, TIMELINE_SIDE.LEFT)],
+            2026,
+        );
+
+        expect(rows[0]).toMatchObject({ contentGridRow: '2 / 5' });
+        expect(rows[1]).toMatchObject({ isPoint: true, gridRow: '5 / 6', contentGridRow: '5 / 6' });
+    });
+
     it('extends ongoing periods every year', () => {
         const items = [item(2024, 'now')];
 

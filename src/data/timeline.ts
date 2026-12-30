@@ -25,13 +25,14 @@ export const TIMELINE: TTimelineItem[] = [
     { id: 'timeline-id-4', from: 2007, to: 2015, side: SIDE.LEFT, level: 1, kind: KIND.WORK },
     { id: 'timeline-id-5', from: 2010, to: 2015, side: SIDE.LEFT, kind: KIND.WORK },
     { id: 'timeline-id-34', from: 2011, to: 2012, side: SIDE.LEFT, level: 2, kind: KIND.HOBBY },
-    { id: 'timeline-id-6', from: 2015, to: 2024, side: SIDE.LEFT, kind: KIND.WORK, hasImage: true },
+    { id: 'timeline-id-6', from: 2015, to: 2023, side: SIDE.LEFT, kind: KIND.WORK, hasImage: true },
     { id: 'timeline-id-7', from: 2017, to: 2018, side: SIDE.LEFT, level: 1, kind: KIND.EDUCATION, hasImage: true },
     { id: 'timeline-id-8', from: 2018, to: 2021, side: SIDE.LEFT, level: 1, kind: KIND.HOBBY, hasImage: true },
     { id: 'timeline-id-35', from: 2019, to: 2023, side: SIDE.LEFT, level: 2, kind: KIND.HOBBY },
     { id: 'timeline-id-9', from: 2021, to: 2022, side: SIDE.LEFT, level: 1, kind: KIND.HOBBY, hasImage: true },
     { id: 'timeline-id-10', from: 2022, to: 2024, side: SIDE.LEFT, level: 1, kind: KIND.HOBBY, hasImage: true },
     { id: 'timeline-id-11', from: 2023, to: 2024, side: SIDE.LEFT, level: 2, kind: KIND.EDUCATION },
+    { id: 'timeline-id-38', from: 2024, to: 2024, side: SIDE.LEFT, icon: faRoute },
 
     // Right: life events and jobs
     { id: 'timeline-id-12', from: 1988, to: 1994, side: SIDE.RIGHT, hasImage: true },
@@ -61,9 +62,8 @@ export const TIMELINE: TTimelineItem[] = [
     { id: 'timeline-id-27', from: 2019, to: 2019, side: SIDE.RIGHT, icon: faRoute },
     { id: 'timeline-id-28', from: 2019, to: 2021, side: SIDE.RIGHT, kind: KIND.WORK, hasImage: true },
     { id: 'timeline-id-29', from: 2021, to: 2021, side: SIDE.RIGHT, icon: faUmbrellaBeach },
-    { id: 'timeline-id-30', from: 2021, to: 2024, side: SIDE.RIGHT, kind: KIND.WORK, hasImage: true },
-    { id: 'timeline-id-38', from: 2024, to: 2024, side: SIDE.RIGHT, icon: faRoute },
-    { id: 'timeline-id-31', from: 2024, to: 2026, side: SIDE.RIGHT, kind: KIND.WORK },
+    { id: 'timeline-id-30', from: 2021, to: 2023, side: SIDE.RIGHT, kind: KIND.WORK, hasImage: true },
+    { id: 'timeline-id-31', from: 2023, to: 2026, side: SIDE.RIGHT, kind: KIND.WORK },
     { id: 'timeline-id-39', from: 2026, to: 2026, side: SIDE.RIGHT, icon: faRoute },
     { id: 'timeline-id-40', from: 2026, to: 'now', side: SIDE.RIGHT, kind: KIND.WORK, hasImage: true },
 ];
