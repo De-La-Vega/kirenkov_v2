@@ -2,11 +2,12 @@ import type { ReactNode } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { I18nextProvider } from 'react-i18next';
 
-import { Logo } from '../components/Logo';
 import type { TArticleRecord } from '../content/schema';
 import { createI18n } from '../createI18n';
 import { ARTICLES_URL, articleRecords, getArticle, getVersions } from '../data/articles';
 import { LANGUAGE } from '../enums';
+import { HeroShell } from '../sections/Hero/HeroShell';
+import { NavigationBar } from '../sections/Navigation/NavigationBar';
 
 import { ArticleList } from './ArticleList';
 import { ArticlePage } from './ArticlePage';
@@ -75,9 +76,7 @@ const renderBody = (lang: string, children: ReactNode, id?: string) =>
             <Layout
                 controls={
                     <div id={id}>
-                        <a href="/" aria-label="Logo" className="absolute top-10 left-[12px] z-10 md:left-10">
-                            <Logo />
-                        </a>
+                        <NavigationBar homeUrl="/" />
                     </div>
                 }
             >
@@ -166,3 +165,15 @@ export const getFiles = (): Record<string, string> => {
         'sitemap.xml': createSitemap([{ url: toAbsolute('/') }, { url: toAbsolute(ARTICLES_URL) }, ...items]),
     };
 };
+
+/** First screen of the home page in every language */
+export const getHero = (): string =>
+    Object.values(LANGUAGE)
+        .map((language) =>
+            renderToStaticMarkup(
+                <I18nextProvider i18n={createI18n(language)}>
+                    <HeroShell language={language} />
+                </I18nextProvider>,
+            ),
+        )
+        .join('');

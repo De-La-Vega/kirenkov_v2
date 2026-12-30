@@ -112,11 +112,12 @@ test('plays the YouTube video after a click', async ({ page }) => {
 });
 
 for (const width of [375, 800, 1440]) {
-    test(`static portrait matches the rendered one: ${width}px`, async ({ page }) => {
+    test(`static first screen matches the rendered one: ${width}px`, async ({ page }) => {
         const getLayout = () =>
-            page.locator('header').evaluate((header) => {
+            page.locator('header:visible').evaluate((header) => {
                 const image = header.querySelector('img') as HTMLImageElement;
-                const boxes = [image, ...header.querySelectorAll('picture + div > div')].map((element) => {
+                const parts = header.querySelectorAll('picture + div > div, h1, li, a');
+                const boxes = [image, ...parts].map((element) => {
                     const { x, y, width, height } = element.getBoundingClientRect();
                     return [x, y, width, height].map(Math.round).join();
                 });
@@ -126,13 +127,15 @@ for (const width of [375, 800, 1440]) {
         await page.setViewportSize({ width, height: 900 });
         await page.route(/\/assets\/index-.*\.js/, (route) => route.abort());
         await page.reload();
-        await expect(page.locator('[data-hero-shell] img')).toBeVisible();
+        await expect(page.locator('h1:visible')).toHaveText(/Vitaliy/);
+        await page.evaluate(() => document.fonts.ready);
         const staticLayout = await getLayout();
 
         await page.unroute(/\/assets\/index-.*\.js/);
         await page.reload();
-        await expect(page.locator('h1')).toBeVisible();
         await expect(page.locator('[data-hero-shell]')).toHaveCount(0);
+        await expect(page.locator('h1')).toBeVisible();
+        await page.evaluate(() => document.fonts.ready);
         expect(await getLayout()).toEqual(staticLayout);
     });
 }

@@ -1,6 +1,8 @@
 @import 'tailwindcss';
 @import '@fontsource-variable/inter/wght.css';
 @import '@fontsource-variable/roboto/wght.css';
+/* The script would add it too late for the static pages */
+@import '@fortawesome/fontawesome-svg-core/styles.css';
 
 @custom-variant dark ([data-theme='dark'] &);
 
@@ -167,6 +169,21 @@
             animation: none !important;
         }
     }
+}
+
+/* Static first screen, see HeroShell */
+html:lang(ru) [data-hero-shell='en'],
+html:not(:lang(ru)) [data-hero-shell='ru'] {
+    display: none;
+}
+
+html[data-opens-below] [data-hero-shell] :is(main, a) {
+    visibility: hidden;
+}
+
+/* Starts together with the page, not twice */
+[data-hero-shell] .animate-bg-line {
+    animation: none;
 }
 
 /* Underline that collapses on hover; `--underline` overrides its color */

@@ -1,4 +1,3 @@
-import { faBars } from '@fortawesome/free-solid-svg-icons/faBars';
 import { faClose } from '@fortawesome/free-solid-svg-icons/faClose';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import classNames from 'classnames';
@@ -10,15 +9,14 @@ import { Logo } from '../../components/Logo';
 import { ThemeSwitcher } from '../../components/ThemeSwitcher';
 import { SECTION } from '../../enums';
 
+import { NavigationBar, ROUND_BUTTON } from './NavigationBar';
+
 const LINKS = [
     { section: SECTION.TIMELINE, labelKey: 'navigation.timeline' },
     { section: SECTION.SKILLS, labelKey: 'navigation.skills' },
     { section: SECTION.PORTFOLIO, labelKey: 'navigation.portfolio' },
     { section: SECTION.VIEWS_AND_IDEAS, labelKey: 'navigation.viewsAndIdeas' },
 ];
-
-const ROUND_BUTTON =
-    'flex items-center justify-center rounded-full border-2 border-primary bg-button text-md text-white transition-all hover:text-primary';
 
 type TProps = {
     /** Address of the page with the sections, empty on that page itself */
@@ -53,23 +51,7 @@ export const Navigation = ({ homeUrl = '', hasLanguageSwitcher = true }: TProps)
 
     return (
         <>
-            <a
-                href={`${homeUrl}#${SECTION.HERO}`}
-                aria-label="Logo"
-                className="absolute top-10 left-[12px] z-10 md:left-10"
-            >
-                <Logo />
-            </a>
-
-            <button
-                type="button"
-                aria-label={t('a11y.openNavigation')}
-                aria-expanded={isOpen}
-                className={classNames(ROUND_BUTTON, 'fixed top-10 right-10 z-10 size-[50px]')}
-                onClick={() => setIsOpen(true)}
-            >
-                <FontAwesomeIcon icon={faBars} />
-            </button>
+            <NavigationBar homeUrl={homeUrl} isOpen={isOpen} onOpen={() => setIsOpen(true)} />
 
             <div
                 className={classNames(

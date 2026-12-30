@@ -6,12 +6,13 @@ import { parse } from 'yaml';
 
 import type { TPage } from '../src/articles/server';
 
+const HERO = '<!--hero-->';
 const TEMPLATE = 'article.html';
 const SERVER_ENTRY = 'src/articles/server.tsx';
 const ARTICLE = /\/src\/content\/articles\/[^/]+\.md$/;
 const FRONT_MATTER = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)([\s\S]*)$/;
 
-type TServerModule = { getPages: () => TPage[]; getFiles: () => Record<string, string> };
+type TServerModule = { getHero: () => string; getPages: () => TPage[]; getFiles: () => Record<string, string> };
 
 export const parseArticle = (source: string) => {
     const match = FRONT_MATTER.exec(source);
@@ -29,7 +30,7 @@ const fillTemplate = (template: string, { lang, head, body }: TPage) =>
 /**
  * Articles are Markdown files. `import '….md'` gives the front matter and `import '….md?body'` the text,
  * so the texts stay out of the scripts. Every article becomes a static page, together with the list of articles,
- * the RSS feed and the sitemap.
+ * the RSS feed and the sitemap. The first screen of the home page is rendered the same way.
  */
 export const articles = (): Plugin[] => {
     let config: ResolvedConfig;
@@ -56,6 +57,12 @@ export const articles = (): Plugin[] => {
         {
             name: 'articles:dev',
             apply: 'serve',
+            async transformIndexHtml(html, { server }) {
+                if (!server || !html.includes(HERO)) return;
+                const module = (await server.ssrLoadModule(`/${SERVER_ENTRY}`)) as TServerModule;
+
+                return html.replace(HERO, () => module.getHero());
+            },
             configureServer(server) {
                 server.middlewares.use(async (request, response, next) => {
                     const path = new URL(request.url ?? '/', 'http://localhost').pathname;
@@ -113,7 +120,9 @@ export const articles = (): Plugin[] => {
                 });
 
                 const template = await readFile(join(outDir, TEMPLATE), 'utf8');
+                const home = await readFile(join(outDir, 'index.html'), 'utf8');
                 const files = {
+                    'index.html': home.replace(HERO, () => module.getHero()),
                     ...module.getFiles(),
                     ...Object.fromEntries(
                         module.getPages().map((page) => [`${page.path}index.html`, fillTemplate(template, page)]),
@@ -126,7 +135,7 @@ export const articles = (): Plugin[] => {
 
                 await rm(join(outDir, TEMPLATE));
                 await rm(serverDir, { recursive: true });
-                config.logger.info(`✓ ${Object.keys(files).length} static files for the articles`);
+                config.logger.info(`✓ ${Object.keys(files).length} static files`);
             },
         },
     ];

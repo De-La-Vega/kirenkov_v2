@@ -1,3 +1,4 @@
+import { config } from '@fortawesome/fontawesome-svg-core';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { I18nextProvider } from 'react-i18next';
@@ -10,6 +11,9 @@ import { createI18n } from '../createI18n';
 import { Navigation } from '../sections/Navigation';
 
 import { CONTROLS_ID } from './constants';
+
+// Part of index.css
+config.autoAddCss = false;
 
 const controls = document.getElementById(CONTROLS_ID);
 const root = document.getElementById('root');

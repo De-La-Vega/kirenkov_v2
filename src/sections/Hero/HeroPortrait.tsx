@@ -9,7 +9,6 @@ import portraitMobile from '../../assets/hero-mobile_preview_400x500.webp';
 
 const DESKTOP = '(min-width: 768px)';
 
-/** `index.html` has a static copy of this picture that is shown until the script is loaded. Keep them in sync. */
 export const HeroPortrait = () => {
     const { t } = useTranslation();
 
