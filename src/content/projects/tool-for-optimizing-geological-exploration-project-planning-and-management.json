@@ -1,0 +1,67 @@
+{
+  "title": {
+    "ru": "Инструмент для оптимизации планирования и управления проектами геологической разведки",
+    "en": "Tool for Optimizing Geological Exploration Project Planning and Management"
+  },
+  "area": "management",
+  "order": 30,
+  "role": {
+    "ru": "Engineering Manager",
+    "en": "Engineering Manager"
+  },
+  "goal": {
+    "ru": "Разработать комплексный инструмент, который улучшит и оптимизирует процессы планирования и управления в области геологической разведки, интегрируя множество аспектов, таких как знания в области геологии, управление проектами, моделирование сценариев, анализ рисков, планирование по диаграмме Ганта, инжиниринг затрат и другие.",
+    "en": "Develop a comprehensive tool that enhances and streamlines the planning and management processes within geological exploration, integrating multiple facets like geological knowledge, project administration, scenario modeling, risk analysis, Gantt charting, cost engineering, and others."
+  },
+  "team": {
+    "ru": "Scrum-команда, включая бизнеса-архитектора, бизнес-аналитика, фронтенд-разработчика, бэкенд-разработчика, UI-дизайнера, DevOps-инженера, дополненная доменными экспертами в области геологической разведки.",
+    "en": "Scrum team which included Business Architect, Business Analyst, Frontend Developer, Backend Developer, UI Designer, DevOps Engineer, complemented by domain-specific experts in geological exploration"
+  },
+  "objectives": [
+    {
+      "ru": "Создана единая платформа, объединяющая геологические данные, инструменты управления проектами, функции моделирования сценариев и другое.",
+      "en": "Created a unified platform merging geological data, project administration tools, scenario modeling functions, and more."
+    },
+    {
+      "ru": "Интегрирована интуитивно понятная система детализации по диаграмме Ганта, оптимизирующая визуализацию временных рамок проектов.",
+      "en": "Integrated an intuitive Gantt chart detailing mechanism, optimizing the visualization of project timelines."
+    },
+    {
+      "ru": "Реализована надежная модуль планирования рисков и событий, обеспечивающая эффективное управление непредвиденными обстоятельствами.",
+      "en": "Implemented a robust risk and event planning module, ensuring contingencies are effectively addressed."
+    },
+    {
+      "ru": "Внедрена функция инжиниринга затрат, позволяющая точно планировать и прогнозировать финансовые показатели.",
+      "en": "Incorporated a cost engineering function, allowing precise financial planning and forecasting."
+    },
+    {
+      "ru": "Разработан интерфейс и бэкенд, приоритет которых - удобство пользователя и операционная эффективность.",
+      "en": "Designed an interface and backend that prioritized user-friendliness and operational efficiency."
+    },
+    {
+      "ru": "Успешно проведены строгие тесты и фазы доводки, обеспечивающие надежность и эффективность инструмента в реальных условиях.",
+      "en": "Successfully conducted rigorous testing and fine-tuning phases, ensuring the tool's reliability and efficacy in real-world scenarios."
+    },
+    {
+      "ru": "Запущен инструмент с соблюдением лучших практик отрасли, получив положительные отзывы за его трансформационное влияние на планирование и управление геологической разведкой.",
+      "en": "Launched the tool with adherence to industry's best practices, receiving positive feedback for its transformative impact on geological exploration planning and management."
+    }
+  ],
+  "technologies": [
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "React",
+    "Redux"
+  ],
+  "tools": [
+    "Jira",
+    "Confluence",
+    "Git"
+  ],
+  "tags": [
+    "oil-gas",
+    "geology",
+    "risk"
+  ]
+}

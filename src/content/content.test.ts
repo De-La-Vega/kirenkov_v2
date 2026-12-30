@@ -11,11 +11,10 @@ import ru from '../locales/ru/translation.json';
 
 import portfolio from './portfolio.json';
 import profile from './profile.json';
-import projects from './projects.json';
 import {
     portfolioSchema,
     profileSchema,
-    projectsSchema,
+    projectSchema,
     skillsSchema,
     tagsSchema,
     timelineSchema,
@@ -23,8 +22,6 @@ import {
 } from './schema';
 import skills from './skills.json';
 import tags from './tags.json';
-import timeline from './timeline.json';
-import viewsAndIdeas from './views-and-ideas.json';
 
 const getKeys = (value: unknown, path = ''): string[] =>
     typeof value === 'object' && value !== null
@@ -36,25 +33,31 @@ const expectValid = (schema: z.ZodType, data: unknown) => {
     expect(error ? z.prettifyError(error) : '').toBe('');
 };
 
+const entries = import.meta.glob('./*/*.json', { eager: true, import: 'default' });
+const ENTRY_SCHEMA: Record<string, z.ZodType> = {
+    timeline: timelineSchema,
+    projects: projectSchema,
+    'views-and-ideas': viewsAndIdeasSchema,
+};
+
 describe('content files', () => {
     it.each([
-        ['timeline', timelineSchema, timeline],
         ['skills', skillsSchema, skills],
         ['portfolio', portfolioSchema, portfolio],
-        ['projects', projectsSchema, projects],
-        ['views-and-ideas', viewsAndIdeasSchema, viewsAndIdeas],
         ['tags', tagsSchema, tags],
         ['profile', profileSchema, profile],
     ])('%s.json has the expected shape', (_, schema, data) => {
         expectValid(schema, data);
     });
 
-    it.each([
-        ['projects', projects.map(({ id }) => id)],
-        ['tags', tags.map(({ id }) => id)],
-        ['views and ideas', viewsAndIdeas.map(({ link }) => link)],
-    ])('%s have unique keys', (_, keys) => {
-        expect(keys).toEqual([...new Set(keys)]);
+    it.each(Object.entries(entries))('%s has the expected shape', (path, data) => {
+        expectValid(ENTRY_SCHEMA[path.split('/')[1]], data);
+    });
+
+    it('have unique tags and links', () => {
+        const links = getViewsAndIdeasData(LANGUAGE.EN).map(({ link }) => link);
+
+        for (const keys of [tags.map(({ id }) => id), links]) expect(keys).toEqual([...new Set(keys)]);
     });
 
     it.each([
@@ -85,7 +88,7 @@ describe('timeline schema', () => {
         ['a missing translation', { to: 2021, text: { en: 'Text', ru: '' } }, false],
         ['an unknown field', { to: 2021, foo: 1 }, false],
     ])('%s', (_, fields, isValid) => {
-        expect(timelineSchema.safeParse([{ ...item, ...fields }]).success).toBe(isValid);
+        expect(timelineSchema.safeParse({ ...item, ...fields }).success).toBe(isValid);
     });
 });
 

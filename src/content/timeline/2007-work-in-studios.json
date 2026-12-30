@@ -1,0 +1,15 @@
+{
+  "title": {
+    "ru": "Работа в студиях",
+    "en": "Work in Studios"
+  },
+  "text": {
+    "ru": "Погружение в мир веба: стартапы и студии открыли двери в место, где код — это искусство, а дедлайны — неизбежность. Обучение у мастеров и пара косяков на пути. Но, кого я обманываю? Косяков было много!",
+    "en": "Diving into the web world: startups and studios opened the doors to a place where code is art and deadlines are inevitable. Learning from the masters with a few bumps along the way. But who am I kidding? There were many bumps!"
+  },
+  "from": 2007,
+  "to": 2015,
+  "side": "left",
+  "level": 1,
+  "kind": "work"
+}

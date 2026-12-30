@@ -10,7 +10,7 @@
             "!index.html",
             "!public",
             "!**/*.md",
-            "!src/content/*.json",
+            "!src/content/**/*.json",
             "!.pages.yml"
         ]
     },

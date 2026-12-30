@@ -1,0 +1,62 @@
+{
+  "title": {
+    "ru": "Когнитивная система планирования и контроля проектов",
+    "en": "Cognitive Project Planning and Control System"
+  },
+  "area": "programming",
+  "order": 30,
+  "role": {
+    "ru": "Ведущий фронтенд-разработчик",
+    "en": "Lead Frontend Developer"
+  },
+  "goal": {
+    "ru": "Повышение эффективности исполнения проектов за счет использования исторической информации о проектах и когнитивных функций.",
+    "en": "Enhance the efficiency of project execution by leveraging historical project information and cognitive functions."
+  },
+  "team": {
+    "ru": "Scrum-команда (13 сотрудников: руководитель проекта, 2 бизнес-аналитика, 2 фронтенд-разработчика, 2 бэкенд-разработчика, UI-дизайнер, UX-дизайнер, 2 инженера по качеству, DevOps-инженер, бизнес-архитектор)",
+    "en": "Scrum team (13 employees: Project Manager, 2 Business Analysts, 2 Frontend Developers, 2 Backend Developers, UI Designer, UX Designer, 2 QA Engineers, DevOps Engineer, Business Architect)"
+  },
+  "objectives": [
+    {
+      "ru": "Обработка и систематизация исторических данных из завершенных проектов.",
+      "en": "Processed and systematized historical data from completed projects."
+    },
+    {
+      "ru": "Обеспечение быстрой перерасчета альтернативных траекторий проектов на основе исторических данных.",
+      "en": "Enabled swift recalculations of alternative project trajectories based on historical insights."
+    },
+    {
+      "ru": "Введение функции \"подсказок\", поддерживаемой онтологией, для помощи в реализации проекта.",
+      "en": "Introduced a \"hints\" feature to assist during project implementation, backed by ontology."
+    },
+    {
+      "ru": "Решение проблем, связанных с преодолением фрагментации репозиториев данных, интеграцией когнитивных функций в программное обеспечение и внедрением анализа \"что-если\".",
+      "en": "Addressed challenges like overcoming fragmented data repositories, integrating cognitive functionalities into software, and incorporating \"what-if\" analysis."
+    },
+    {
+      "ru": "Обогащение данных, разработка продукта для анализа фрагментированных данных и создание алгоритмов оптимальной реализации проектов.",
+      "en": "Contributed towards challenges by enriching data, developing a product for fragmented data analysis, and creating optimal project implementation algorithms."
+    },
+    {
+      "ru": "Определение KPI, включая сокращение сроков реализации проектов и времени на обработку и анализ проектных данных даже при росте их объёма.",
+      "en": "Set KPIs including streamlined project implementation timelines and reduced time spent on project data processing/analysis, even as data volume increases."
+    }
+  ],
+  "technologies": [
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Redux"
+  ],
+  "tools": [
+    "Jira",
+    "Confluence",
+    "Git"
+  ],
+  "tags": [
+    "oil-gas",
+    "ai",
+    "analytics"
+  ]
+}

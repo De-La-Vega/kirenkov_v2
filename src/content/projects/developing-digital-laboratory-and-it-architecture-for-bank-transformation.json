@@ -1,0 +1,62 @@
+{
+  "title": {
+    "ru": "Развитие цифровой лаборатории и ИТ-архитектуры для трансформации банка",
+    "en": "Developing Digital Laboratory and IT Architecture for Bank Transformation"
+  },
+  "area": "programming",
+  "order": 10,
+  "role": {
+    "ru": "Технический лидер",
+    "en": "Technical Leader"
+  },
+  "goal": {
+    "ru": "Разработать комплексную трехлетнюю стратегию цифровой и ИТ-трансформации бизнеса для трансформации банка клиента в ведущего цифрового игрока в финансовой индустрии, что позволит удвоить его кредитный портфель, выйти на рынок МСБ и перевести большинство операций его клиентов в цифровые каналы.",
+    "en": "Develop a comprehensive three-year business, digital, and IT transformation strategy to transform the client's bank into a leading digital player in the financial industry, enabling it to double its loan portfolio, tap into the SME market, and transition the majority of its customers' operations to digital channels."
+  },
+  "team": {
+    "ru": "Внутренняя цифровая лаборатория с 4 Scrum-командами (40 сотрудников: руководитель проекта, 4 бизнес-аналитика, 8 фронтенд-разработчиков, 8 бэкенд-разработчиков, 2 дизайнера UI, 2 дизайнера UX, 4 инженера по качеству, 4 DevOps-инженера, 4 бизнеса-архитектора и архитектора решений)",
+    "en": "In-house Digital Lab with 4 Scrum teams (40 employees: Project Manager, 4 Business Analysts, 8 Frontend Developers, 8 Backend Developers, 2 UI Designers, 2 UX Designers, 4 QA Engineers, 4 DevOps Engineers, 4 Business and Solution Architects)"
+  },
+  "objectives": [
+    {
+      "ru": "Успешно создана внутренняя Цифровая лаборатория, стимулирующая инновации с использованием методологий Design Thinking, Agile и DevOps.",
+      "en": "Successfully established an in-house Digital Lab, fostering innovation using Design Thinking, Agile, and DevOps methodologies."
+    },
+    {
+      "ru": "Запущено несколько MVP для новейших цифровых продуктов банка.",
+      "en": "Launched several MVPs for the bank's newest digital products."
+    },
+    {
+      "ru": "Достижение ускорения вывода на рынок в 4 раза.",
+      "en": "Achieved a 400% faster time-to-market."
+    },
+    {
+      "ru": "Увеличение числа активных цифровых клиентов на 16%.",
+      "en": "Saw a 16% increase in active digital customers."
+    },
+    {
+      "ru": "Снижение операционных затрат на 18%.",
+      "en": "Managed an 18% reduction in operations costs."
+    },
+    {
+      "ru": "Позиционирование банка клиента как лидера цифровой инновации в финансовой индустрии.",
+      "en": "Positioned the client's bank as a leader in digital innovation within the financial industry."
+    }
+  ],
+  "technologies": [
+    "TypeScript",
+    "React",
+    "Java",
+    "Redux"
+  ],
+  "tools": [
+    "Jira",
+    "Confluence",
+    "Git",
+    "Slack"
+  ],
+  "tags": [
+    "banking",
+    "transformation"
+  ]
+}

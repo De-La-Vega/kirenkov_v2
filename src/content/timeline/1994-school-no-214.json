@@ -1,0 +1,15 @@
+{
+  "title": {
+    "ru": "Школа №214",
+    "en": "School No. 214"
+  },
+  "text": {
+    "ru": "Весь мой школьный путь прошёл здесь. Футбол, баскетбол и волейбол заполнили мои дни, а химия и история так и остались чуждыми.",
+    "en": "All my school years were spent here. Football, basketball, and volleyball filled my days, while chemistry and history remained foreign to me."
+  },
+  "from": 1994,
+  "to": 2005,
+  "side": "left",
+  "kind": "education",
+  "image": "/media/timeline-photos/timeline_id_2.webp"
+}

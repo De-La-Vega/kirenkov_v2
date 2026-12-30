@@ -1,5 +1,4 @@
 import portfolio from '../content/portfolio.json';
-import projects from '../content/projects.json';
 import type { TPortfolioRecord, TProjectRecord } from '../content/schema';
 import type { LANGUAGE } from '../enums';
 import type { TPortfolioItem, TProject } from '../models';
@@ -8,13 +7,16 @@ import { getSections, localize } from './localize';
 import { getClip, getImage, getVideo } from './media';
 import { getTags } from './tags';
 
-const getProject = (project: TProjectRecord, language: LANGUAGE): TProject => ({
-    id: project.id,
+const files = import.meta.glob<TProjectRecord>('../content/projects/*.json', { eager: true, import: 'default' });
+const projects = Object.entries(files).sort(([, a], [, b]) => a.order - b.order);
+
+const getProject = ([id, project]: [string, TProjectRecord], language: LANGUAGE): TProject => ({
+    id,
     label: localize(project.title, language),
     role: localize(project.role, language),
     goal: localize(project.goal, language),
     team: localize(project.team, language),
-    completedObjectives: localize(project.objectives, language),
+    completedObjectives: project.objectives.map((objective) => localize(objective, language)),
     technologies: project.technologies,
     tools: project.tools,
     classification: getTags(project.tags, language),
@@ -24,7 +26,7 @@ const getProject = (project: TProjectRecord, language: LANGUAGE): TProject => ({
 export const getPortfolioData = (language: LANGUAGE): TPortfolioItem[] =>
     (portfolio as TPortfolioRecord[]).map(({ type, title, image, video, sections, clips }) => {
         const label = localize(title, language);
-        const areaProjects = (projects as TProjectRecord[]).filter(({ area }) => area === type);
+        const areaProjects = projects.filter(([, { area }]) => area === type);
 
         return {
             type,

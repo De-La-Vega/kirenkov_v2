@@ -1,0 +1,18 @@
+{
+  "title": {
+    "ru": "Продуктовые компании",
+    "en": "Product Companies"
+  },
+  "subtitle": {
+    "ru": "Middle Frontend developer",
+    "en": "Middle Frontend Developer"
+  },
+  "text": {
+    "ru": "В поисках новых вызовов за пределами студийной работы, я обнаружил их в продуктовых компаниях Dialoggy, Росконтроль, Бизнес-Молодость.",
+    "en": "In search of new challenges beyond studio work, I found them in product companies like Dialoggy, Roscontrol, and Business Youth."
+  },
+  "from": 2013,
+  "to": 2014,
+  "side": "right",
+  "kind": "work"
+}

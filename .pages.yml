@@ -9,12 +9,6 @@ settings:
       delete: 'chore(content): delete {filename}'
       rename: 'chore(content): rename {oldFilename} to {newFilename}'
 
-i18n:
-  default: ru
-  locales:
-    - { code: ru, label: Русский }
-    - { code: en, label: English }
-
 media:
   - name: images
     label: Картинки
@@ -32,19 +26,35 @@ media:
     maxsize: 20MB
 
 components:
+  # Both languages on one screen, stored as { "ru": …, "en": … }
+  titleRuEn:
+    type: object
+    required: true
+    fields:
+      - { name: ru, label: Русский, type: string, required: true }
+      - { name: en, label: English, type: string, required: true }
+  optionalTitleRuEn:
+    type: object
+    fields:
+      - { name: ru, label: Русский, type: string, required: true }
+      - { name: en, label: English, type: string, required: true }
+  textRuEn:
+    type: object
+    required: true
+    fields:
+      - { name: ru, label: Русский, type: text, required: true }
+      - { name: en, label: English, type: text, required: true }
   sections:
     label: Блоки текста
     type: object
     list:
       collapsible: { collapsed: true, summary: '{index}. {title.ru}' }
     fields:
-      - { name: title, label: Заголовок, type: string, required: true, localized: true }
+      - { name: title, component: titleRuEn, label: Заголовок }
       - name: text
         label: Текст
         description: 'Пустая строка начинает новый абзац. Жирный: `**текст**`, ссылка: `[текст](https://…)`.'
-        type: text
-        required: true
-        localized: true
+        component: textRuEn
   video:
     label: Видео с YouTube
     type: object
@@ -86,15 +96,21 @@ components:
 content:
   - name: timeline
     label: Мой путь
-    type: file
-    path: src/content/timeline.json
-    i18n: { scheme: fields }
-    list:
-      collapsible: { collapsed: true, summary: '{from} – {to} · {title.ru} {text.ru}' }
+    type: collection
+    path: src/content/timeline
+    format: json
+    subfolders: false
+    filename: { template: '{from}-{title.en}.json', field: create }
+    view:
+      fields: [from, to, title.ru, text.ru, kind, side]
+      primary: title.ru
+      sort: [from, to, title.ru, kind, side]
+      search: [title.ru, title.en, text.ru, text.en]
+      default: { sort: from, order: desc }
     fields:
-      - { name: title, label: Заголовок, type: string, localized: true }
-      - { name: subtitle, label: Должность или подзаголовок, type: string, localized: true }
-      - { name: text, label: Текст, type: text, required: true, localized: true }
+      - { name: title, component: optionalTitleRuEn, label: Заголовок }
+      - { name: subtitle, component: optionalTitleRuEn, label: Должность или подзаголовок }
+      - { name: text, component: textRuEn, label: Текст }
       - { name: from, label: Год начала, type: number, required: true, options: { min: 1988, max: 2100 } }
       - name: to
         label: Год окончания
@@ -143,12 +159,11 @@ content:
     label: Навыки
     type: file
     path: src/content/skills.json
-    i18n: { scheme: fields }
     list:
       collapsible: { collapsed: true, summary: '{title.ru}' }
     fields:
       - { name: type, component: area }
-      - { name: title, label: Название, type: string, required: true, localized: true }
+      - { name: title, component: titleRuEn, label: Название }
       - { name: image, label: Картинка, type: image, required: true, options: { media: images, path: src/media/skills } }
       - { name: sections, component: sections }
       - { name: certificates, component: captionedImages, label: Сертификаты }
@@ -157,12 +172,11 @@ content:
     label: 'Портфолио: направления'
     type: file
     path: src/content/portfolio.json
-    i18n: { scheme: fields }
     list:
       collapsible: { collapsed: true, summary: '{title.ru}' }
     fields:
       - { name: type, component: area }
-      - { name: title, label: Название, type: string, required: true, localized: true }
+      - { name: title, component: titleRuEn, label: Название }
       - { name: image, label: Картинка, type: image, options: { media: images, path: src/media/portfolio } }
       - { name: video, component: video }
       - { name: sections, component: sections }
@@ -173,24 +187,29 @@ content:
 
   - name: projects
     label: 'Портфолио: проекты'
-    type: file
-    path: src/content/projects.json
-    i18n: { scheme: fields }
-    list:
-      collapsible: { collapsed: true, summary: '{title.ru}' }
+    type: collection
+    path: src/content/projects
+    format: json
+    subfolders: false
+    filename: { template: '{title.en}.json', field: create }
+    view:
+      fields: [title.ru, area, role.ru, order]
+      primary: title.ru
+      sort: [order, area, title.ru]
+      search: [title.ru, title.en, goal.ru, goal.en]
+      default: { sort: area, order: desc }
     fields:
-      - name: id
-        label: ID
-        description: Уникальный, латиницей. У готового проекта лучше не менять
-        type: string
-        required: true
-        pattern: { regex: '^[a-z0-9-]+$', message: 'Только латиница в нижнем регистре, цифры и дефис' }
+      - { name: title, component: titleRuEn, label: Название }
       - { name: area, component: area }
-      - { name: title, label: Название, type: string, required: true, localized: true }
-      - { name: role, label: Моя роль, type: string, required: true, localized: true }
-      - { name: goal, label: Цель, type: text, required: true, localized: true }
-      - { name: team, label: Команда, type: text, required: true, localized: true }
-      - { name: objectives, label: Результаты, type: text, required: true, localized: true, list: { min: 1 } }
+      - name: order
+        label: Порядок
+        description: Чем меньше число, тем выше в списке
+        type: number
+        required: true
+      - { name: role, component: titleRuEn, label: Моя роль }
+      - { name: goal, component: textRuEn, label: Цель }
+      - { name: team, component: textRuEn, label: Команда }
+      - { name: objectives, component: textRuEn, label: Результаты, list: { min: 1, collapsible: { collapsed: true, summary: '{index}. {ru}' } } }
       - { name: technologies, label: Технологии, type: string, list: true }
       - { name: tools, label: Инструменты, type: string, list: true }
       - { name: tags, component: tags }
@@ -198,13 +217,24 @@ content:
 
   - name: views-and-ideas
     label: Взгляды и идеи
-    type: file
-    path: src/content/views-and-ideas.json
-    i18n: { scheme: fields }
-    list:
-      collapsible: { collapsed: true, summary: '{title.ru}' }
+    type: collection
+    path: src/content/views-and-ideas
+    format: json
+    subfolders: false
+    filename: { template: '{title.en}.json', field: create }
+    view:
+      fields: [title.ru, link, order]
+      primary: title.ru
+      sort: [order, title.ru]
+      search: [title.ru, title.en, link]
+      default: { sort: order, order: asc }
     fields:
-      - { name: title, label: Заголовок, type: string, required: true, localized: true }
+      - { name: title, component: titleRuEn, label: Заголовок }
+      - name: order
+        label: Порядок
+        description: Чем меньше число, тем выше в списке
+        type: number
+        required: true
       - name: link
         label: Ссылка
         type: string
@@ -221,7 +251,6 @@ content:
     label: Теги
     type: file
     path: src/content/tags.json
-    i18n: { scheme: fields }
     list:
       collapsible: { collapsed: true, summary: '{title.ru}' }
     fields:
@@ -231,15 +260,14 @@ content:
         type: string
         required: true
         pattern: { regex: '^[a-z0-9-]+$', message: 'Только латиница в нижнем регистре, цифры и дефис' }
-      - { name: title, label: Название, type: string, required: true, localized: true }
+      - { name: title, component: titleRuEn, label: Название }
 
   - name: profile
     label: Главный экран
     type: file
     path: src/content/profile.json
-    i18n: { scheme: fields }
     fields:
-      - { name: positions, label: Должности, type: string, required: true, localized: true, list: { min: 1 } }
+      - { name: positions, component: titleRuEn, label: Должности, list: { min: 1, collapsible: { summary: '{ru}' } } }
       - name: careerStart
         label: Год начала карьеры
         description: От него считается число лет опыта

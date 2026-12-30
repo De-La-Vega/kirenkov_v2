@@ -1,0 +1,19 @@
+{
+  "title": {
+    "ru": "IBM Russia",
+    "en": "IBM Russia"
+  },
+  "subtitle": {
+    "ru": "Senior Frontend developer",
+    "en": "Senior Frontend Developer"
+  },
+  "text": {
+    "ru": "После отдыха, с новыми силами, вернулся к работе в Москве. Собеседование в IBM стало неожиданным поворотом. Получив предложение, я не смог скрыть свой восторг. Работа с React предоставила возможность быстро расти, и вскоре я уже уверенно справлялся с задачами для банковской сферы.",
+    "en": "After some rest, I returned to work in Moscow with renewed energy. The interview at IBM was an unexpected turn. Receiving the offer, I could not hide my excitement. Working with React provided the opportunity to grow quickly, and soon I was confidently handling tasks for the banking sector."
+  },
+  "from": 2015,
+  "to": 2018,
+  "side": "right",
+  "kind": "work",
+  "image": "/media/timeline-photos/timeline_id_24.webp"
+}

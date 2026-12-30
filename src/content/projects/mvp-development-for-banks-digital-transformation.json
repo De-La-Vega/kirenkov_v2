@@ -1,0 +1,65 @@
+{
+  "title": {
+    "ru": "Разработка MVP для цифровой трансформации банка",
+    "en": "MVP Development for Bank's Digital Transformation"
+  },
+  "area": "programming",
+  "order": 50,
+  "role": {
+    "ru": "Старший фронтенд-разработчик",
+    "en": "Senior Frontend Developer"
+  },
+  "goal": {
+    "ru": "Проложить путь для цифровой трансформации банка, разработав и запустив MVP (минимально жизнеспособный продукт) цифровой и ИТ-архитектуры.",
+    "en": "To pave the way for the bank's digital transformation by developing and piloting a MVP (Minimum Viable Product) of the digital and IT-architecture."
+  },
+  "team": {
+    "ru": "Scrum-команда (10 сотрудников: руководитель проекта, бизнес-аналитик, 2 фронтенд-разработчика, 2 бэкенд-разработчика, UI-дизайнер, инженер по качеству, DevOps-инженер)",
+    "en": "Scrum team (10 employees: Project Manager, Business Analyst, 2 Frontend Developers, 2 Backend Developers, UI Designer, QA, DevOps Engineer)"
+  },
+  "objectives": [
+    {
+      "ru": "Спроектирован и разработан кликабельный прототип, имитирующий будущую цифровую платформу банка.",
+      "en": "Designed and developed a clickable prototype simulating the bank's future digital platform."
+    },
+    {
+      "ru": "Успешно запущен MVP цифровой и ИТ-архитектуры, отвечающий первоначальным требованиям и целям заинтересованных сторон.",
+      "en": "Successfully launched an MVP of the digital and IT-architecture, meeting the initial requirements and objectives set by stakeholders."
+    },
+    {
+      "ru": "Обеспечена бесперебойная интеграция с существующими системами банка, гарантирующая целостность данных и безопасность.",
+      "en": "Facilitated seamless integration with existing bank systems, ensuring data integrity and security."
+    },
+    {
+      "ru": "Проведены сессии пользовательского тестирования, сбор обратной связи для уточнения и оптимизации цифровой платформы для лучшего пользовательского опыта.",
+      "en": "Conducted user testing sessions, gathering feedback to refine and optimize the digital platform for better user experience."
+    },
+    {
+      "ru": "Установлена непрерывная интеграция и непрерывная доставка (CI/CD) для эффективных циклов разработки и развертывания.",
+      "en": "Established a continuous integration/continuous deployment (CI/CD) pipeline for efficient development and deployment cycles."
+    },
+    {
+      "ru": "Решены критические ошибки и проблемы после запуска, обеспечивая стабильность платформы и удовлетворенность пользователей.",
+      "en": "Addressed critical bugs and challenges post-launch, ensuring platform stability and user satisfaction."
+    },
+    {
+      "ru": "Предоставлена полная документация и руководства пользователя для сотрудников банка, обеспечивая плавное внедрение и адаптацию платформы.",
+      "en": "Delivered comprehensive documentation and user manuals for bank staff, ensuring smooth onboarding and adoption of the platform."
+    }
+  ],
+  "technologies": [
+    "TypeScript",
+    "React",
+    "Java",
+    "Redux"
+  ],
+  "tools": [
+    "Jira",
+    "Confluence",
+    "Git"
+  ],
+  "tags": [
+    "banking",
+    "transformation"
+  ]
+}

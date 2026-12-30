@@ -2,49 +2,49 @@
   {
     "type": "management",
     "title": {
-      "en": "Project Management",
-      "ru": "Управление проектами"
+      "ru": "Управление проектами",
+      "en": "Project Management"
     },
     "image": "/media/skills/management_main.webp",
     "sections": [
       {
         "title": {
-          "en": "Education and First Steps",
-          "ru": "Образование и первые шаги"
+          "ru": "Образование и первые шаги",
+          "en": "Education and First Steps"
         },
         "text": {
-          "en": "My journey into **project management** began with a course at **RANEPA \"IT Manager: Project Manager, Business Analyst\"** in 2017, which laid the foundation for my managerial skills. This experience was further solidified while working as a **Technical leader** on a significant project in Baku for one of Azerbaijan's largest banks in 2018, where managing multiple teams involved in critical banking operations allowed me to deepen my management and communication skills.",
-          "ru": "Моё погружение в **управление проектами** началось с курса в **РАНХиГС \"IT-Менеджер: менеджер проектов, бизнес-аналитик\"** в 2017 году, заложившего фундамент моих управленческих компетенций. Этот опыт укрепился во время работы **техническим лидером** в значимом проекте в Баку для одного из крупнейших банков Азербайджана в 2018 году, где управление несколькими командами, занимающимися критически важными операциями банка, позволило мне глубже погрузиться в навыки управления и коммуникации."
+          "ru": "Моё погружение в **управление проектами** началось с курса в **РАНХиГС \"IT-Менеджер: менеджер проектов, бизнес-аналитик\"** в 2017 году, заложившего фундамент моих управленческих компетенций. Этот опыт укрепился во время работы **техническим лидером** в значимом проекте в Баку для одного из крупнейших банков Азербайджана в 2018 году, где управление несколькими командами, занимающимися критически важными операциями банка, позволило мне глубже погрузиться в навыки управления и коммуникации.",
+          "en": "My journey into **project management** began with a course at **RANEPA \"IT Manager: Project Manager, Business Analyst\"** in 2017, which laid the foundation for my managerial skills. This experience was further solidified while working as a **Technical leader** on a significant project in Baku for one of Azerbaijan's largest banks in 2018, where managing multiple teams involved in critical banking operations allowed me to deepen my management and communication skills."
         }
       },
       {
         "title": {
-          "en": "Expanding Managerial Boundaries",
-          "ru": "Расширение управленческих границ"
+          "ru": "Расширение управленческих границ",
+          "en": "Expanding Managerial Boundaries"
         },
         "text": {
-          "en": "Returning to Moscow in 2019 marked the beginning of a new stage where I actively engaged in **budgeting**, **team selection**, and **documentation**, expanding my management expertise. Leading teams of up to **15 people** across diverse projects allowed me to explore complex managerial tasks in practice.",
-          "ru": "Возврат в Москву в 2019 году стал началом нового этапа, где я активно занялся **бюджетированием**, **подбором команд** и **документооборотом**, расширяя своё мастерство управления. Руководство командами до **15 человек** на разнообразных проектах позволило мне изучить комплексные управленческие задачи на практике."
+          "ru": "Возврат в Москву в 2019 году стал началом нового этапа, где я активно занялся **бюджетированием**, **подбором команд** и **документооборотом**, расширяя своё мастерство управления. Руководство командами до **15 человек** на разнообразных проектах позволило мне изучить комплексные управленческие задачи на практике.",
+          "en": "Returning to Moscow in 2019 marked the beginning of a new stage where I actively engaged in **budgeting**, **team selection**, and **documentation**, expanding my management expertise. Leading teams of up to **15 people** across diverse projects allowed me to explore complex managerial tasks in practice."
         }
       },
       {
         "title": {
-          "en": "Technological Stacks and Methodologies",
-          "ru": "Технологические стеки и методологии"
+          "ru": "Технологические стеки и методологии",
+          "en": "Technological Stacks and Methodologies"
         },
         "text": {
-          "en": "Over the years, my projects have spanned a wide range of industries from **oil and gas to retail**, demonstrating my ability to adapt and successfully manage diverse initiatives. The adoption of **Agile** methodologies, including hybrid approaches like **Scrum** and **Kanban** that I mastered back in 2015, laid the foundation for all my projects, along with working with technology stacks in **Python**, **Java**, **Node.js**, **React**, **Redux**, **MobX**, and **TypeScript**.",
-          "ru": "За годы работы мои проекты охватили широкий спектр отраслей, от **нефтегазовой до ритейла**, демонстрируя мою способность адаптироваться и успешно управлять разноплановыми инициативами. Применение методологий **Agile**, включая гибридные подходы **Scrum** и **Kanban**, которые я освоил ещё в 2015 году, легли в основу всех моих проектов, вместе с работой в технологических стеках на **Python**, **Java**, **Node.js**, **React**, **Redux**, **MobX** и **TypeScript**."
+          "ru": "За годы работы мои проекты охватили широкий спектр отраслей, от **нефтегазовой до ритейла**, демонстрируя мою способность адаптироваться и успешно управлять разноплановыми инициативами. Применение методологий **Agile**, включая гибридные подходы **Scrum** и **Kanban**, которые я освоил ещё в 2015 году, легли в основу всех моих проектов, вместе с работой в технологических стеках на **Python**, **Java**, **Node.js**, **React**, **Redux**, **MobX** и **TypeScript**.",
+          "en": "Over the years, my projects have spanned a wide range of industries from **oil and gas to retail**, demonstrating my ability to adapt and successfully manage diverse initiatives. The adoption of **Agile** methodologies, including hybrid approaches like **Scrum** and **Kanban** that I mastered back in 2015, laid the foundation for all my projects, along with working with technology stacks in **Python**, **Java**, **Node.js**, **React**, **Redux**, **MobX**, and **TypeScript**."
         }
       },
       {
         "title": {
-          "en": "Certification and Continuous Learning",
-          "ru": "Сертификация и обучение"
+          "ru": "Сертификация и обучение",
+          "en": "Certification and Continuous Learning"
         },
         "text": {
-          "en": "In 2023, with extensive experience, I successfully passed the **PMP** and **PMI-ACP** certifications, affirming my knowledge and skills in project management. Self-study of **PMBOK**, obtaining the **A-CSM** certificate in London in 2019, and interest in methodologies like **PRINCE2**, **Six Sigma**, and **ITIL** reflect my commitment to continuous learning and self-improvement.",
-          "ru": "В 2023 году, обладая обширным опытом, я успешно прошёл сертификацию **PMP** и **PMI-ACP**, подтвердив свои знания и умения в управлении проектами. Самостоятельная подготовка и изучение **PMBOK**, а также получение сертификата **A-CSM** в Лондоне в 2019 году и интерес к методологиям **PRINCE2**, **Six Sigma** и **ITIL** отражают моё стремление к непрерывному обучению и самосовершенствованию."
+          "ru": "В 2023 году, обладая обширным опытом, я успешно прошёл сертификацию **PMP** и **PMI-ACP**, подтвердив свои знания и умения в управлении проектами. Самостоятельная подготовка и изучение **PMBOK**, а также получение сертификата **A-CSM** в Лондоне в 2019 году и интерес к методологиям **PRINCE2**, **Six Sigma** и **ITIL** отражают моё стремление к непрерывному обучению и самосовершенствованию.",
+          "en": "In 2023, with extensive experience, I successfully passed the **PMP** and **PMI-ACP** certifications, affirming my knowledge and skills in project management. Self-study of **PMBOK**, obtaining the **A-CSM** certificate in London in 2019, and interest in methodologies like **PRINCE2**, **Six Sigma**, and **ITIL** reflect my commitment to continuous learning and self-improvement."
         }
       }
     ],
@@ -82,39 +82,39 @@
   {
     "type": "programming",
     "title": {
-      "en": "Development",
-      "ru": "Разработка"
+      "ru": "Разработка",
+      "en": "Development"
     },
     "image": "/media/skills/programming_main.webp",
     "sections": [
       {
         "title": {
-          "en": "Journey in IT and Web Development",
-          "ru": "Путь в IT и веб-разработке"
+          "ru": "Путь в IT и веб-разработке",
+          "en": "Journey in IT and Web Development"
         },
         "text": {
-          "en": "My passion for **IT** started with my first **Pentium 100**, opening the exciting world of technology to me. Early steps in web development, learning **HTML and CSS** from *.chm files, laid the foundation for my future career.\n\nAfter completing a web development course, supported by my mother, I began working at **DreamArt** as a **Content manager** and **Web Designer**, marking the start of my deep dive into development that opened the path to more complex projects.",
-          "ru": "Моё увлечение **IT** началось с первого **Pentium 100**, открывшего мне захватывающий мир технологий. Ранние шаги в веб-разработке, изучение **HTML и CSS** через файлики в формате *.chm, заложили фундамент для моей будущей карьеры.\n\nПройдя курс по веб-разработке благодаря поддержке моей мамы, я начал работу в **DreamArt** как **Контент-менеджер** и **Верстальщик**, начиная моё знакомство с **JavaScript** и **jQuery**. Это был старт моего глубокого погружения в разработку, открывшего дорогу к более сложным проектам."
+          "ru": "Моё увлечение **IT** началось с первого **Pentium 100**, открывшего мне захватывающий мир технологий. Ранние шаги в веб-разработке, изучение **HTML и CSS** через файлики в формате *.chm, заложили фундамент для моей будущей карьеры.\n\nПройдя курс по веб-разработке благодаря поддержке моей мамы, я начал работу в **DreamArt** как **Контент-менеджер** и **Верстальщик**, начиная моё знакомство с **JavaScript** и **jQuery**. Это был старт моего глубокого погружения в разработку, открывшего дорогу к более сложным проектам.",
+          "en": "My passion for **IT** started with my first **Pentium 100**, opening the exciting world of technology to me. Early steps in web development, learning **HTML and CSS** from *.chm files, laid the foundation for my future career.\n\nAfter completing a web development course, supported by my mother, I began working at **DreamArt** as a **Content manager** and **Web Designer**, marking the start of my deep dive into development that opened the path to more complex projects."
         }
       },
       {
         "title": {
-          "en": "Development and Professional Growth",
-          "ru": "Развитие и профессиональный рост"
+          "ru": "Развитие и профессиональный рост",
+          "en": "Development and Professional Growth"
         },
         "text": {
-          "en": "Working in various web studios and product companies helped me evolve into an experienced **Frontend developer**. Freelancing provided a unique opportunity to apply and develop my skills on real projects, keeping up with current technologies and trends.\n\nMy interest expanded beyond **jQuery**, embracing modern frameworks and libraries including **Angular**, **Vue**, and **React**. My role at **IBM Russia**, where React became the foundation for many projects, confirmed the right direction of my career and greatly enhanced my skills in **Redux**, **TypeScript**, as well as in using build and versioning tools such as **Webpack** and **GIT**.",
-          "ru": "Работа в различных веб-студиях и продуктовых компаниях помогла мне стать опытным **фронтенд разработчиком**. Фриланс предоставил уникальную возможность реализовывать и развивать мои навыки в реальных проектах, укрепляя связь с актуальными технологиями и трендами.\n\nМой интерес вышел за рамки **jQuery**, охватив современные фреймворки и библиотеки, включая **Angular**, **Vue**, и **React**. Работа в **IBM Russia**, где React стал основой множества проектов, подтвердила правильность моего направления и значительно расширила мои навыки в **Redux**, **TypeScript**, а также в использовании инструментов сборки и версионирования, таких как **Webpack** и **GIT**."
+          "ru": "Работа в различных веб-студиях и продуктовых компаниях помогла мне стать опытным **фронтенд разработчиком**. Фриланс предоставил уникальную возможность реализовывать и развивать мои навыки в реальных проектах, укрепляя связь с актуальными технологиями и трендами.\n\nМой интерес вышел за рамки **jQuery**, охватив современные фреймворки и библиотеки, включая **Angular**, **Vue**, и **React**. Работа в **IBM Russia**, где React стал основой множества проектов, подтвердила правильность моего направления и значительно расширила мои навыки в **Redux**, **TypeScript**, а также в использовании инструментов сборки и версионирования, таких как **Webpack** и **GIT**.",
+          "en": "Working in various web studios and product companies helped me evolve into an experienced **Frontend developer**. Freelancing provided a unique opportunity to apply and develop my skills on real projects, keeping up with current technologies and trends.\n\nMy interest expanded beyond **jQuery**, embracing modern frameworks and libraries including **Angular**, **Vue**, and **React**. My role at **IBM Russia**, where React became the foundation for many projects, confirmed the right direction of my career and greatly enhanced my skills in **Redux**, **TypeScript**, as well as in using build and versioning tools such as **Webpack** and **GIT**."
         }
       },
       {
         "title": {
-          "en": "Leadership and Technical Expertise",
-          "ru": "Лидерство и техническая экспертиза"
+          "ru": "Лидерство и техническая экспертиза",
+          "en": "Leadership and Technical Expertise"
         },
         "text": {
-          "en": "Achieving the position of **Technical leader** at **IBM Caspian** was a significant milestone in my career, affirming my abilities to solve technically complex tasks and effectively manage a team of developers.\n\nThis transition emphasized my capacity not only for technical development but also for project management, demonstrating my confidence in my leadership qualities and technical expertise.",
-          "ru": "Достижение позиции **технического лидера** в **IBM Caspian** стало значительным этапом в моей карьере, подтверждая мои способности к решению технически сложных задач и эффективному управлению командой разработчиков.\n\nЭтот переход подчеркнул мою способность не только к технической разработке, но и к управлению проектами, демонстрируя уверенность в моих лидерских качествах и технической экспертизе."
+          "ru": "Достижение позиции **технического лидера** в **IBM Caspian** стало значительным этапом в моей карьере, подтверждая мои способности к решению технически сложных задач и эффективному управлению командой разработчиков.\n\nЭтот переход подчеркнул мою способность не только к технической разработке, но и к управлению проектами, демонстрируя уверенность в моих лидерских качествах и технической экспертизе.",
+          "en": "Achieving the position of **Technical leader** at **IBM Caspian** was a significant milestone in my career, affirming my abilities to solve technically complex tasks and effectively manage a team of developers.\n\nThis transition emphasized my capacity not only for technical development but also for project management, demonstrating my confidence in my leadership qualities and technical expertise."
         }
       }
     ]
@@ -122,39 +122,39 @@
   {
     "type": "blogging",
     "title": {
-      "en": "YouTube & Video Production",
-      "ru": "YouTube и Видеопродакшн"
+      "ru": "YouTube и Видеопродакшн",
+      "en": "YouTube & Video Production"
     },
     "image": "/media/skills/blogging_main.webp",
     "sections": [
       {
         "title": {
-          "en": "Technical Expertise and Education",
-          "ru": "Техническая экспертиза и обучение"
+          "ru": "Техническая экспертиза и обучение",
+          "en": "Technical Expertise and Education"
         },
         "text": {
-          "en": "My YouTube channel [Simply: Development](https://www.youtube.com/@prosto_razrabotka) has become a platform for sharing knowledge on **web design** and **frontend development**. Creating educational content demonstrates the depth of my technical knowledge and my ability to present complex topics in an accessible language.",
-          "ru": "Мой YouTube-канал [Просто: разработка](https://www.youtube.com/@prosto_razrabotka) стал платформой для обмена знаниями по **верстке** и **фронтенд разработке**. Создание образовательного контента демонстрирует глубину моих технических знаний и мою способность преподносить сложные темы доступным языком."
+          "ru": "Мой YouTube-канал [Просто: разработка](https://www.youtube.com/@prosto_razrabotka) стал платформой для обмена знаниями по **верстке** и **фронтенд разработке**. Создание образовательного контента демонстрирует глубину моих технических знаний и мою способность преподносить сложные темы доступным языком.",
+          "en": "My YouTube channel [Simply: Development](https://www.youtube.com/@prosto_razrabotka) has become a platform for sharing knowledge on **web design** and **frontend development**. Creating educational content demonstrates the depth of my technical knowledge and my ability to present complex topics in an accessible language."
         }
       },
       {
         "title": {
-          "en": "Self-Learning and Mastery in Video Production",
-          "ru": "Самообучение и мастерство в видеопродакшне"
+          "ru": "Самообучение и мастерство в видеопродакшне",
+          "en": "Self-Learning and Mastery in Video Production"
         },
         "text": {
-          "en": "I independently completed **60 hours of training** in the basics of filmmaking, mastering **Adobe Premiere Pro**, **Adobe Audition**, **After Effects**, **Photoshop**, and **CapCut**. This experience has elevated the quality of my video content to a professional level.",
-          "ru": "Самостоятельно прошёл **60 часов обучения** по основам фильммейкинга, овладев **Adobe Premiere Pro**, **Adobe Audition**, **After Effects**, **Photoshop** и **CapCut**. Этот опыт повысил качество моего видеоконтента до профессионального уровня."
+          "ru": "Самостоятельно прошёл **60 часов обучения** по основам фильммейкинга, овладев **Adobe Premiere Pro**, **Adobe Audition**, **After Effects**, **Photoshop** и **CapCut**. Этот опыт повысил качество моего видеоконтента до профессионального уровня.",
+          "en": "I independently completed **60 hours of training** in the basics of filmmaking, mastering **Adobe Premiere Pro**, **Adobe Audition**, **After Effects**, **Photoshop**, and **CapCut**. This experience has elevated the quality of my video content to a professional level."
         }
       },
       {
         "title": {
-          "en": "Advanced Tools and Quality",
-          "ru": "Продвинутые инструменты и качество"
+          "ru": "Продвинутые инструменты и качество",
+          "en": "Advanced Tools and Quality"
         },
         "text": {
-          "en": "My mastery of advanced video production tools and choice of equipment, including a **Panasonic Lumix GH-5** camera with a **Sigma 18-35mm f/1.8** lens, **Godox SL-60W** light, and **Rode SmartLav+** microphone, ensure high quality and professionalism in every project. These investments have improved both the visual and auditory perception of my videos, opening up new possibilities for creativity.",
-          "ru": "Моё владение продвинутыми инструментами видеопродакшна и выбор оборудования, включая камеру **Panasonic Lumix GH-5** с объективом **Sigma 18-35mm f/1.8**, лампу **Godox SL-60W** и микрофон **Rode SmartLav+**, гарантируют высокое качество и профессионализм в каждом проекте. Эти инвестиции улучшили как визуальное, так и аудиальное восприятие моих видео, открывая новые возможности для творчества."
+          "ru": "Моё владение продвинутыми инструментами видеопродакшна и выбор оборудования, включая камеру **Panasonic Lumix GH-5** с объективом **Sigma 18-35mm f/1.8**, лампу **Godox SL-60W** и микрофон **Rode SmartLav+**, гарантируют высокое качество и профессионализм в каждом проекте. Эти инвестиции улучшили как визуальное, так и аудиальное восприятие моих видео, открывая новые возможности для творчества.",
+          "en": "My mastery of advanced video production tools and choice of equipment, including a **Panasonic Lumix GH-5** camera with a **Sigma 18-35mm f/1.8** lens, **Godox SL-60W** light, and **Rode SmartLav+** microphone, ensure high quality and professionalism in every project. These investments have improved both the visual and auditory perception of my videos, opening up new possibilities for creativity."
         }
       }
     ],
@@ -188,49 +188,49 @@
   {
     "type": "consulting",
     "title": {
-      "en": "Training & Consulting",
-      "ru": "Обучение и Консультации"
+      "ru": "Обучение и Консультации",
+      "en": "Training & Consulting"
     },
     "image": "/media/skills/consulting_main.webp",
     "sections": [
       {
         "title": {
-          "en": "Technical Expertise",
-          "ru": "Техническая экспертиза"
+          "ru": "Техническая экспертиза",
+          "en": "Technical Expertise"
         },
         "text": {
-          "en": "My deep understanding and expertise in **web development** and **frontend technologies** form the foundation for providing quality training and consulting. With my extensive experience, I can offer relevant and practically applicable knowledge, supporting professionals at various stages of their careers.",
-          "ru": "Моё глубокое понимание и экспертиза в сфере **веб-разработки** и **фронтенд технологий** являются основой для предоставления качественного обучения и консультаций. Благодаря накопленному опыту, я могу предложить актуальные и практически применимые знания, поддерживая специалистов на разных этапах их карьеры."
+          "ru": "Моё глубокое понимание и экспертиза в сфере **веб-разработки** и **фронтенд технологий** являются основой для предоставления качественного обучения и консультаций. Благодаря накопленному опыту, я могу предложить актуальные и практически применимые знания, поддерживая специалистов на разных этапах их карьеры.",
+          "en": "My deep understanding and expertise in **web development** and **frontend technologies** form the foundation for providing quality training and consulting. With my extensive experience, I can offer relevant and practically applicable knowledge, supporting professionals at various stages of their careers."
         }
       },
       {
         "title": {
-          "en": "Pedagogical Approach",
-          "ru": "Педагогический подход"
+          "ru": "Педагогический подход",
+          "en": "Pedagogical Approach"
         },
         "text": {
-          "en": "Developing educational programs and training sessions tailored to the individual goals and needs of the **audience** allows me to effectively impart knowledge. My aim is not just to share information but to ensure understanding and the ability to apply these insights in practice.",
-          "ru": "Разработка образовательных программ и сессий обучения, адаптированных под индивидуальные цели и потребности **аудитории**, позволяет мне эффективно передавать знания. Моя цель — не просто делиться информацией, а обеспечить понимание и способность применять эти знания на практике."
+          "ru": "Разработка образовательных программ и сессий обучения, адаптированных под индивидуальные цели и потребности **аудитории**, позволяет мне эффективно передавать знания. Моя цель — не просто делиться информацией, а обеспечить понимание и способность применять эти знания на практике.",
+          "en": "Developing educational programs and training sessions tailored to the individual goals and needs of the **audience** allows me to effectively impart knowledge. My aim is not just to share information but to ensure understanding and the ability to apply these insights in practice."
         }
       },
       {
         "title": {
-          "en": "Communication Skills",
-          "ru": "Коммуникационные навыки"
+          "ru": "Коммуникационные навыки",
+          "en": "Communication Skills"
         },
         "text": {
-          "en": "Effective communication and the ability to connect with **listeners** ensure successful interactions during training. I strive to create an open and supportive learning environment where everyone feels heard and motivated.",
-          "ru": "Эффективное общение и умение налаживать контакт с **слушателями** обеспечивают успешное взаимодействие в процессе обучения. Я стремлюсь к созданию открытой и поддерживающей обучающей среды, где каждый чувствует себя услышанным и мотивированным."
+          "ru": "Эффективное общение и умение налаживать контакт с **слушателями** обеспечивают успешное взаимодействие в процессе обучения. Я стремлюсь к созданию открытой и поддерживающей обучающей среды, где каждый чувствует себя услышанным и мотивированным.",
+          "en": "Effective communication and the ability to connect with **listeners** ensure successful interactions during training. I strive to create an open and supportive learning environment where everyone feels heard and motivated."
         }
       },
       {
         "title": {
-          "en": "Development of Educational Materials",
-          "ru": "Разработка учебных материалов"
+          "ru": "Разработка учебных материалов",
+          "en": "Development of Educational Materials"
         },
         "text": {
-          "en": "Creating and adapting educational content, including **webinars**, **masterclasses**, and teaching aids, is a key element of my work. I continually seek new ways to make learning accessible and engaging for my audience.",
-          "ru": "Создание и адаптация обучающего контента, включая **вебинары**, **мастер-классы** и учебные пособия, являются ключевым элементом моей работы. Я постоянно ищу новые способы сделать обучение доступным и интересным для моих слушателей."
+          "ru": "Создание и адаптация обучающего контента, включая **вебинары**, **мастер-классы** и учебные пособия, являются ключевым элементом моей работы. Я постоянно ищу новые способы сделать обучение доступным и интересным для моих слушателей.",
+          "en": "Creating and adapting educational content, including **webinars**, **masterclasses**, and teaching aids, is a key element of my work. I continually seek new ways to make learning accessible and engaging for my audience."
         }
       }
     ]

@@ -1,0 +1,19 @@
+{
+  "title": {
+    "ru": "DreamArt",
+    "en": "DreamArt"
+  },
+  "subtitle": {
+    "ru": "Контент-менеджер / Верстальщик",
+    "en": "Content Manager / Markup Developer"
+  },
+  "text": {
+    "ru": "Моя первая официальная работа в сфере IT. Начал с заполнения сайтов контентом и постепенно перешел к верстке, открывая для себя мир веб-разработки.",
+    "en": "My first official job in IT. I started by filling websites with content and gradually moved to web design, discovering the world of web development."
+  },
+  "from": 2007,
+  "to": 2010,
+  "side": "right",
+  "kind": "work",
+  "image": "/media/timeline-photos/timeline_id_18.webp"
+}

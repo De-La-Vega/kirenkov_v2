@@ -2,197 +2,197 @@
   {
     "id": "oil-gas",
     "title": {
-      "en": "Oil & Gas",
-      "ru": "Нефтегаз"
+      "ru": "Нефтегаз",
+      "en": "Oil & Gas"
     }
   },
   {
     "id": "geology",
     "title": {
-      "en": "Geology",
-      "ru": "Геология"
+      "ru": "Геология",
+      "en": "Geology"
     }
   },
   {
     "id": "ai",
     "title": {
-      "en": "AI",
-      "ru": "ИИ"
+      "ru": "ИИ",
+      "en": "AI"
     }
   },
   {
     "id": "optimization",
     "title": {
-      "en": "Optimization",
-      "ru": "Оптимизация"
+      "ru": "Оптимизация",
+      "en": "Optimization"
     }
   },
   {
     "id": "risk",
     "title": {
-      "en": "Risk",
-      "ru": "Риск"
+      "ru": "Риск",
+      "en": "Risk"
     }
   },
   {
     "id": "real-estate",
     "title": {
-      "en": "Real Estate",
-      "ru": "Недвижимость"
+      "ru": "Недвижимость",
+      "en": "Real Estate"
     }
   },
   {
     "id": "analysis",
     "title": {
-      "en": "Analysis",
-      "ru": "Анализ"
+      "ru": "Анализ",
+      "en": "Analysis"
     }
   },
   {
     "id": "fashion",
     "title": {
-      "en": "Fashion",
-      "ru": "Мода"
+      "ru": "Мода",
+      "en": "Fashion"
     }
   },
   {
     "id": "it",
     "title": {
-      "en": "IT",
-      "ru": "IT"
+      "ru": "IT",
+      "en": "IT"
     }
   },
   {
     "id": "strategy",
     "title": {
-      "en": "Strategy",
-      "ru": "Стратегия"
+      "ru": "Стратегия",
+      "en": "Strategy"
     }
   },
   {
     "id": "banking",
     "title": {
-      "en": "Banking",
-      "ru": "Банки"
+      "ru": "Банки",
+      "en": "Banking"
     }
   },
   {
     "id": "transformation",
     "title": {
-      "en": "Transformation",
-      "ru": "Цифровизация"
+      "ru": "Цифровизация",
+      "en": "Transformation"
     }
   },
   {
     "id": "analytics",
     "title": {
-      "en": "Analytics",
-      "ru": "Аналитика"
+      "ru": "Аналитика",
+      "en": "Analytics"
     }
   },
   {
     "id": "library",
     "title": {
-      "en": "Library",
-      "ru": "Библиотека"
+      "ru": "Библиотека",
+      "en": "Library"
     }
   },
   {
     "id": "prototyping",
     "title": {
-      "en": "Prototyping",
-      "ru": "Прототипирование"
+      "ru": "Прототипирование",
+      "en": "Prototyping"
     }
   },
   {
     "id": "smes",
     "title": {
-      "en": "SMEs",
-      "ru": "SMEs"
+      "ru": "SMEs",
+      "en": "SMEs"
     }
   },
   {
     "id": "digitalization",
     "title": {
-      "en": "Digitalization",
-      "ru": "Цифровизация"
+      "ru": "Цифровизация",
+      "en": "Digitalization"
     }
   },
   {
     "id": "freelance",
     "title": {
-      "en": "Freelance",
-      "ru": "Фриланс"
+      "ru": "Фриланс",
+      "en": "Freelance"
     }
   },
   {
     "id": "web-development",
     "title": {
-      "en": "Web Development",
-      "ru": "Веб-разработка"
+      "ru": "Веб-разработка",
+      "en": "Web Development"
     }
   },
   {
     "id": "management",
     "title": {
-      "en": "Management",
-      "ru": "Менеджмент"
+      "ru": "Менеджмент",
+      "en": "Management"
     }
   },
   {
     "id": "productivity",
     "title": {
-      "en": "Productivity",
-      "ru": "Продуктивность"
+      "ru": "Продуктивность",
+      "en": "Productivity"
     }
   },
   {
     "id": "publication",
     "title": {
-      "en": "Publication",
-      "ru": "Публикация"
+      "ru": "Публикация",
+      "en": "Publication"
     }
   },
   {
     "id": "development",
     "title": {
-      "en": "Development",
-      "ru": "Разработка"
+      "ru": "Разработка",
+      "en": "Development"
     }
   },
   {
     "id": "ui",
     "title": {
-      "en": "UI",
-      "ru": "UI"
+      "ru": "UI",
+      "en": "UI"
     }
   },
   {
     "id": "article",
     "title": {
-      "en": "Article",
-      "ru": "Статья"
+      "ru": "Статья",
+      "en": "Article"
     }
   },
   {
     "id": "consulting",
     "title": {
-      "en": "Consulting",
-      "ru": "Консалтинг"
+      "ru": "Консалтинг",
+      "en": "Consulting"
     }
   },
   {
     "id": "interview",
     "title": {
-      "en": "Interview",
-      "ru": "Интервью"
+      "ru": "Интервью",
+      "en": "Interview"
     }
   },
   {
     "id": "blogging",
     "title": {
-      "en": "Blogging",
-      "ru": "Блоггинг"
+      "ru": "Блоггинг",
+      "en": "Blogging"
     }
   }
 ]

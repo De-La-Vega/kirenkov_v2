@@ -1,0 +1,54 @@
+{
+  "title": {
+    "ru": "Когнитивная система оптимизации затрат",
+    "en": "Cognitive Cost Optimization System"
+  },
+  "area": "programming",
+  "order": 20,
+  "role": {
+    "ru": "Ведущий фронтенд-разработчик",
+    "en": "Lead Frontend Developer"
+  },
+  "goal": {
+    "ru": "Повышение эффективности управления капитальными проектами за счет использования автоматизированных инструментов оптимизации и анализа стоимости строительных объектов.",
+    "en": "Enhancing the efficiency of managing capital projects by deploying automated optimization tools and cost analysis of construction objects."
+  },
+  "team": {
+    "ru": "Scrum-команда (12 сотрудников: руководитель проекта, 2 бизнес-аналитика, 2 фронтенд-разработчика, 2 бэкенд-разработчика, UI-дизайнер, UX-дизайнер, инженер по качеству, DevOps-инженер, архитектор решений)",
+    "en": "Scrum team (12 employees: Project Manager, 2 Business Analysts, 2 Frontend Developers, 2 Backend Developers, UI Designer, UX Designer, QA Engineer, DevOps Engineer, Solution Architect)"
+  },
+  "objectives": [
+    {
+      "ru": "Автоматизированная генерация множества вариантов снижения затрат для проекта и строительных объектов с учетом приоритетных изменений параметров.",
+      "en": "Automated generation of multiple cost-reduction variants for the project and construction objects, considering priority changes in parameters."
+    },
+    {
+      "ru": "Ручной и автоматизированный поиск оптимальных значений параметров строительных объектов.",
+      "en": "Manual and automated searching for optimal values of construction object parameters."
+    },
+    {
+      "ru": "Автоматизированный анализ зависимости стоимости строительных объектов от различных параметров.",
+      "en": "Automated dependency analysis of the cost of construction objects based on various parameters."
+    },
+    {
+      "ru": "Сравнение расчетов стоимости строительных объектов с шаблонами в информационной системе.",
+      "en": "Comparison of construction object cost calculations with templates in the Information System."
+    }
+  ],
+  "technologies": [
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Redux"
+  ],
+  "tools": [
+    "Jira",
+    "Confluence",
+    "Git"
+  ],
+  "tags": [
+    "oil-gas",
+    "ai",
+    "optimization"
+  ]
+}

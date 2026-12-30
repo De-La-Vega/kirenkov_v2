@@ -1,0 +1,70 @@
+{
+  "title": {
+    "ru": "Экспертная система для выбора технических решений в разработке нефтяных месторождений",
+    "en": "Expert System for Selecting Technical Solutions in Oil Reservoir Development"
+  },
+  "area": "management",
+  "order": 20,
+  "role": {
+    "ru": "Engineering Manager",
+    "en": "Engineering Manager"
+  },
+  "goal": {
+    "ru": "Разработать и внедрить передовой инструмент на основе ИИ и машинного обучения для оптимизации планирования и управления геологическими проектами, предоставляющий руководителям проектов стратегические данные для успеха проекта и интеграцию инструмента с текущими программными средствами и системами для бесшовного управления проектами.",
+    "en": "Develop and implement an advanced AI and ML-powered tool to optimize the planning and management of geological projects, providing project managers with strategic insights for project success and integrating the tool with current software and systems for seamless project management."
+  },
+  "team": {
+    "ru": "Scrum-команда, включая бизнеса-архитектора, бизнес-аналитика, фронтенд-разработчика, бэкенд-разработчика, UI-дизайнера, DevOps-инженера, инженера по качеству, дополненная доменными экспертами в области геологической разведки.",
+    "en": "Scrum team which included Business Architect, Business Analyst, Frontend Developer, Backend Developer, UI Designer, DevOps Engineer, QA, complemented by domain-specific experts in geological exploration"
+  },
+  "objectives": [
+    {
+      "ru": "Разработан алгоритм ИИ и машинного обучения, способный анализировать сложные геологические данные.",
+      "en": "Developed an AI and ML algorithm capable of analyzing intricate geological data."
+    },
+    {
+      "ru": "Интегрирован передовой инструмент с существующими программными средствами и системами для обеспечения бесперебойного пользовательского опыта.",
+      "en": "Integrated the advanced tool with existing software and systems for seamless user experience."
+    },
+    {
+      "ru": "Проведено множество тестов качества для обеспечения надежности инструмента и точности обработки данных.",
+      "en": "Conducted multiple quality assurance tests to ensure tool's reliability and accuracy in data processing."
+    },
+    {
+      "ru": "Созданы подробные руководства пользователя и учебные материалы для облегчения внедрения инструмента клиентами.",
+      "en": "Created comprehensive user manuals and training materials to aid in the client's adoption of the tool."
+    },
+    {
+      "ru": "Успешно сгенерированы стратегические данные для успеха геологических проектов с использованием разработанного инструмента.",
+      "en": "Successfully generated insights into effective strategies for geological project success using the developed tool."
+    },
+    {
+      "ru": "Оптимизированы процессы планирования и управления геологическими проектами, что позволяет руководителям проектов легко адаптироваться и использовать инструмент.",
+      "en": "Streamlined the workflow for planning and managing geological projects, ensuring project managers can easily adopt and utilize the tool."
+    },
+    {
+      "ru": "Улучшена способность клиента оптимизировать ресурсы, сократить временные рамки проектов и уменьшить риски неудач проектов с использованием нового инструмента.",
+      "en": "Enhanced the client's ability to optimize resources, improve project timelines, and reduce the risk of project failures using the new tool."
+    }
+  ],
+  "technologies": [
+    "AI (Artificial Intelligence)",
+    "ML (Machine Learning)",
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "Python",
+    "React",
+    "MobX"
+  ],
+  "tools": [
+    "Jira",
+    "Confluence",
+    "Git"
+  ],
+  "tags": [
+    "oil-gas",
+    "ai",
+    "optimization"
+  ]
+}

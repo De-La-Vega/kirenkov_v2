@@ -1,0 +1,14 @@
+{
+  "title": {
+    "ru": "HTML и CSS в Современной Веб-Разработке: Необходимость или Выбор?",
+    "en": "HTML and CSS in Modern Web Development: Necessity or Choice?"
+  },
+  "order": 60,
+  "link": "https://ru.hexlet.io/blog/posts/zachem-izuchat-html-i-css-ili-kogda-roboty-zamenyat-verstalschikov-na-rynke-truda",
+  "image": "/media/views-and-ideas/views_and_ideas_id_6.webp",
+  "tags": [
+    "development",
+    "consulting",
+    "article"
+  ]
+}
