@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Vitaliy Kirenkov</title>
+<link>https://kirenkov.me/articles/</link>
+<description>Articles by Vitaliy Kirenkov about engineering, management and working in a team.</description>
+<atom:link href="https://kirenkov.me/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A mentor who asked instead of answering</title>
+<link>https://kirenkov.me/articles/a-mentor-who-asked-instead-of-answering/</link>
+<guid>https://kirenkov.me/articles/a-mentor-who-asked-instead-of-answering/</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+<description>My move from engineering into management came at a difficult time. In 2020, a couple of months into the pandemic, I was assigned to my first project purely as a project manager.</description>
+</item>
+<item>
+<title>A closed bug is not a solved problem</title>
+<link>https://kirenkov.me/articles/a-closed-bug-is-not-a-solved-problem/</link>
+<guid>https://kirenkov.me/articles/a-closed-bug-is-not-a-solved-problem/</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<description>Every bug ticket gets closed eventually. A fair share of them come back.</description>
+</item>
+<item>
+<title>Don&apos;t drink your coffee alone</title>
+<link>https://kirenkov.me/articles/dont-drink-your-coffee-alone/</link>
+<guid>https://kirenkov.me/articles/dont-drink-your-coffee-alone/</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+<description>When I moved to Abu Dhabi, I expected to work with people from all over the world. The first colleague I met turned out to be from my own city.</description>
+</item>
+<item>
+<title>83 videos taught me to speak</title>
+<link>https://kirenkov.me/articles/83-videos-taught-me-to-speak/</link>
+<guid>https://kirenkov.me/articles/83-videos-taught-me-to-speak/</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+<description>Some years ago I spent my evenings cutting the word &quot;um&quot; out of my own voice.</description>
+</item>
+<item>
+<title>English after relocation: I stopped sweating when I speak it</title>
+<link>https://kirenkov.me/articles/english-after-relocation-i-stopped-sweating-when-i-speak-it/</link>
+<guid>https://kirenkov.me/articles/english-after-relocation-i-stopped-sweating-when-i-speak-it/</guid>
+<pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+<description>I moved to Abu Dhabi with two expectations about my English: that it would improve by itself, and that it might not be enough.</description>
+</item>
+<item>
+<title>A parked idea in the backlog isn&apos;t free</title>
+<link>https://kirenkov.me/articles/a-parked-idea-in-the-backlog-isnt-free/</link>
+<guid>https://kirenkov.me/articles/a-parked-idea-in-the-backlog-isnt-free/</guid>
+<pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+<description>Some decisions cost more in the backlog than they would cost to test.</description>
+</item>
+<item>
+<title>Onboarding: show the running product before the code</title>
+<link>https://kirenkov.me/articles/onboarding-show-the-running-product-before-the-code/</link>
+<guid>https://kirenkov.me/articles/onboarding-show-the-running-product-before-the-code/</guid>
+<pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+<description>Before a new engineer sees any code, I think they need to understand the product: why it exists, what is already built and where it is heading.</description>
+</item>
+<item>
+<title>AI built the prototype. AI rebuilt it. I held the plan</title>
+<link>https://kirenkov.me/articles/ai-built-the-prototype-ai-rebuilt-it-i-held-the-plan/</link>
+<guid>https://kirenkov.me/articles/ai-built-the-prototype-ai-rebuilt-it-i-held-the-plan/</guid>
+<pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+<description>AI made prototypes cheap. It did not make products cheap.</description>
+</item>
+<item>
+<title>The manager who writes code: one rule that kept the roles from colliding</title>
+<link>https://kirenkov.me/articles/the-manager-who-writes-code-one-rule-that-kept-the-roles-from-colliding/</link>
+<guid>https://kirenkov.me/articles/the-manager-who-writes-code-one-rule-that-kept-the-roles-from-colliding/</guid>
+<pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+<description>For two years I was a project manager, a team lead and a developer at the same time. People assume those roles must have collided every week.</description>
+</item>
+<item>
+<title>Relocating to Abu Dhabi as an engineer: the hardest part was Saturdays</title>
+<link>https://kirenkov.me/articles/relocating-to-abu-dhabi-as-an-engineer-the-hardest-part-was-saturdays/</link>
+<guid>https://kirenkov.me/articles/relocating-to-abu-dhabi-as-an-engineer-the-hardest-part-was-saturdays/</guid>
+<pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+<description>Nobody told me the hardest part of relocating would be Saturdays.</description>
+</item>
+<item>
+<title>Catch early what you can. Give the rest a place in CI</title>
+<link>https://kirenkov.me/articles/catch-early-what-you-can-give-the-rest-a-place-in-ci/</link>
+<guid>https://kirenkov.me/articles/catch-early-what-you-can-give-the-rest-a-place-in-ci/</guid>
+<pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+<description>I stopped asking whether a piece of code is good. I ask what kinds of mistakes can get through, and what stops each one.</description>
+</item>
+<item>
+<title>Estimates lie at first. Keep them anyway</title>
+<link>https://kirenkov.me/articles/estimates-lie-at-first-keep-them-anyway/</link>
+<guid>https://kirenkov.me/articles/estimates-lie-at-first-keep-them-anyway/</guid>
+<pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
+<description>When tickets close in hours and the board keeps moving, story points start to look like a waste of time. It is tempting to think estimation is dead.</description>
+</item>
+<item>
+<title>I don&apos;t trust the agent&apos;s code. I trust the three gates it has to pass</title>
+<link>https://kirenkov.me/articles/i-dont-trust-the-agents-code-i-trust-the-three-gates-it-has-to-pass/</link>
+<guid>https://kirenkov.me/articles/i-dont-trust-the-agents-code-i-trust-the-three-gates-it-has-to-pass/</guid>
+<pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+<description>People ask me how I can trust code that an agent wrote. I don&apos;t. I trust the gates it has to pass.</description>
+</item>
+<item>
+<title>Certification Navigator: A Roadmap for Managers and Developers</title>
+<link>https://kirenkov.me/articles/certification-navigator-a-roadmap-for-managers-and-developers/</link>
+<guid>https://kirenkov.me/articles/certification-navigator-a-roadmap-for-managers-and-developers/</guid>
+<pubDate>Tue, 03 Oct 2023 00:00:00 GMT</pubDate>
+<description>As a long-time front-end engineer, I noticed a gap. Unlike the PMP for Project Managers, we lacked a recognized universal certification.</description>
+</item>
+<item>
+<title>Maximizing Productivity: Backlog Template in Excel</title>
+<link>https://kirenkov.me/articles/maximizing-productivity-backlog-template-in-excel/</link>
+<guid>https://kirenkov.me/articles/maximizing-productivity-backlog-template-in-excel/</guid>
+<pubDate>Sun, 06 Aug 2023 00:00:00 GMT</pubDate>
+<description>I&apos;m thrilled to share a new tool I&apos;ve been developing: a unique project backlog template.</description>
+</item>
+<item>
+<title>The Art of UI: Developing a Floating Line Under the Menu</title>
+<link>https://kirenkov.me/articles/the-art-of-ui-developing-a-floating-line-under-the-menu/</link>
+<guid>https://kirenkov.me/articles/the-art-of-ui-developing-a-floating-line-under-the-menu/</guid>
+<pubDate>Fri, 25 Jun 2021 00:00:00 GMT</pubDate>
+<description>Sometimes in accordance with the design idea it is required that you should not only draw a line under the hovered menu item, but that line should also “flow” from one item to another.</description>
+</item>
+</channel>
+</rss>
