@@ -221,3 +221,12 @@
         }
     }
 }
+
+/* Timeline items fade out and move away with their distance from the center of the screen, see useWave */
+@utility fade-wave {
+    opacity: calc(1 - var(--wave, 0));
+}
+
+@utility slide-wave {
+    transform: translateX(calc(var(--wave, 0) * var(--wave, 0) * 90px));
+}

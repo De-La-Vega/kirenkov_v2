@@ -1,135 +1,55 @@
-import classNames from 'classnames';
-import throttle from 'lodash/throttle';
-import type React from 'react';
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { Section } from '../../components/Section';
-import { getTimelineData } from '../../data/timeline';
-import { SECTION, TIMELINE_INFORMATION_TYPE, TIMELINE_ITEM_POSITION, TIMELINE_ITEM_TYPE } from '../../enums';
-import type { TTimelineItem } from '../../models';
+import { TIMELINE } from '../../data/timeline';
+import { SECTION, type TIMELINE_KIND } from '../../enums';
 
-import TimelineItem from './TimelineItem';
-import { calculateHeightAndTop, getUniqueYearsFromItems, handleScroll } from './utils';
-import { YearItem } from './YearItem';
+import { getTimelineLayout } from './layout';
+import { TimelineFilters } from './TimelineFilters';
+import { TimelineItem } from './TimelineItem';
+import { useWave } from './useWave';
 
-import './index.scss';
-
-type TTabConfigItem = {
-    labelKey: string;
-    value: TIMELINE_INFORMATION_TYPE | null;
-};
-
-const getSeparatedData = (
-    data: TTimelineItem[],
-    yearHeight: number,
-    uniqueYears: number[],
-    setRefs: (el: HTMLElement | null, index: number) => void,
-) => {
-    const dataLeft: React.ReactElement[] = [];
-    const dataRight: React.ReactElement[] = [];
-
-    data.forEach((item, index) => {
-        const { dateRange } = item;
-        const timelineItemType = dateRange[0] === dateRange[1] ? TIMELINE_ITEM_TYPE.POINT : TIMELINE_ITEM_TYPE.RANGE;
-        const { itemHeight, itemTop } = calculateHeightAndTop(item, timelineItemType, yearHeight, uniqueYears);
-        const refCallback = (el: HTMLElement | null) => setRefs(el, index);
-
-        const itemNode = (
-            <TimelineItem
-                key={item.id}
-                ref={refCallback}
-                item={item}
-                height={itemHeight}
-                offsetTop={itemTop}
-                type={timelineItemType}
-            />
-        );
-
-        if (item.position === TIMELINE_ITEM_POSITION.LEFT) {
-            dataLeft.push(itemNode);
-        } else {
-            dataRight.push(itemNode);
-        }
-    });
-
-    return {
-        dataLeft,
-        dataRight,
-    };
-};
-
-export const Timeline: React.FC = () => {
-    const yearHeight = 52;
+export const Timeline = () => {
     const { t } = useTranslation();
-    const itemRefs = useRef<(HTMLElement | null)[]>([]);
+    const [kind, setKind] = useState<TIMELINE_KIND | null>(null);
+    const gridRef = useRef<HTMLDivElement>(null);
 
-    const [activeFilter, setActiveFilter] = useState<null | TIMELINE_INFORMATION_TYPE>(null);
-
-    const toggleTab = useCallback((type: TIMELINE_INFORMATION_TYPE | null) => {
-        setActiveFilter(type);
-    }, []);
-
-    const setRefs = useCallback((el: HTMLElement | null, index: number) => {
-        itemRefs.current[index] = el;
-    }, []);
-
-    const tabsConfig: TTabConfigItem[] = useMemo(
-        () => [
-            { labelKey: t('timeline.tabs.all'), value: null },
-            { labelKey: t('timeline.tabs.work'), value: TIMELINE_INFORMATION_TYPE.WORK },
-            { labelKey: t('timeline.tabs.education'), value: TIMELINE_INFORMATION_TYPE.EDUCATION },
-            { labelKey: t('timeline.tabs.hobby'), value: TIMELINE_INFORMATION_TYPE.HOBBY },
-        ],
-        [t],
-    );
-
-    // Фильтрация данных на основе активного фильтра
-    const memoizedData = useMemo(
+    const { years, gridTemplateRows, rows } = useMemo(
         () =>
-            getTimelineData(t).filter((item) => {
-                return activeFilter === null || item.informationType === activeFilter;
-            }),
-        [t, activeFilter],
+            getTimelineLayout(
+                TIMELINE.filter((item) => kind === null || item.kind === kind),
+                new Date().getFullYear(),
+            ),
+        [kind],
     );
 
-    const uniqueYears = useMemo(() => getUniqueYearsFromItems(memoizedData), [memoizedData]);
-    const { dataLeft, dataRight } = getSeparatedData(memoizedData, yearHeight, uniqueYears, setRefs);
-
-    const years = useMemo(() => {
-        return uniqueYears.map((year) => <YearItem key={year} year={year} yearHeight={yearHeight} />);
-    }, [uniqueYears]);
-
-    useEffect(() => {
-        const throttledHandleScroll = throttle(handleScroll, 100);
-        window.addEventListener('scroll', throttledHandleScroll);
-        throttledHandleScroll();
-
-        return () => {
-            window.removeEventListener('scroll', throttledHandleScroll);
-        };
-    }, [memoizedData, activeFilter]);
+    useWave(gridRef, rows);
 
     return (
-        <Section id={SECTION.TIMELINE} title={t('navigation.timeline')} className="section-timeline overflow-hidden">
-            <ul className="timeline-filters">
-                {tabsConfig.map((tab) => (
-                    <li
-                        key={tab.labelKey}
-                        className={classNames('timeline-filters__item', {
-                            'timeline-filters__item_status-active': activeFilter === tab.value,
-                        })}
-                        onClick={() => toggleTab(tab.value)}
-                    >
-                        {tab.labelKey}
-                    </li>
-                ))}
-            </ul>
+        <Section id={SECTION.TIMELINE} title={t('navigation.timeline')} className="overflow-hidden">
+            <TimelineFilters value={kind} onChange={setKind} />
 
-            <div className="timeline">
-                <div className="timeline-left">{dataLeft}</div>
-                <div className="timeline-years">{years}</div>
-                <div className="timeline-right">{dataRight}</div>
+            <div
+                ref={gridRef}
+                className="grid grid-cols-[minmax(0,1fr)_1px_minmax(0,1fr)] gap-x-7 md:gap-x-10"
+                style={{ gridTemplateRows }}
+            >
+                <div className="col-start-2 row-span-full border-l border-dashed border-gray" />
+
+                {years.map(({ year, isNow, gridRow }) => (
+                    <div
+                        key={year}
+                        className="col-start-2 ml-px self-center justify-self-center rounded-[10px] border-2 border-dashed border-primary bg-surface-0 px-1 text-xs leading-[48px] md:px-2"
+                        style={{ gridRow }}
+                    >
+                        {isNow ? t('timeline.now') : year}
+                    </div>
+                ))}
+
+                {rows.map((row) => (
+                    <TimelineItem key={row.item.id} {...row} />
+                ))}
             </div>
         </Section>
     );

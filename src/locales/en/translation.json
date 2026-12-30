@@ -17,13 +17,14 @@
         "aboutMe": "about me"
     },
     "timeline": {
-        "description": "Дополнительное описание.",
         "tabs": {
             "all": "All",
             "work": "Work",
             "education": "Education",
             "hobby": "Hobby"
         },
+        "now": "Now",
+        "description": "Дополнительное описание.",
         "list": {
             "timeline-id-1": {
                 "heading": "My First Place in This World",
