@@ -5,28 +5,26 @@
         "portfolio": "Portfolio",
         "viewsAndIdeas": "Views and Ideas"
     },
-
     "hero": {
         "name": "Vitaliy \nKirenkov",
         "alt": "Vitaliy Kirenkov",
         "position": ["Engineering Manager", "Technical Leader", "Youtuber", "Consultant"],
         "download-cv": "Download CV"
     },
-
     "yearsOfExperience": {
         "years": "years",
         "experience": "of experience",
         "aboutMe": "about me"
     },
-
     "timeline": {
-        "description": "Дополнительное описание.",
         "tabs": {
             "all": "All",
             "work": "Work",
             "education": "Education",
             "hobby": "Hobby"
         },
+        "now": "Now",
+        "description": "Дополнительное описание.",
         "list": {
             "timeline-id-1": {
                 "heading": "My First Place in This World",
@@ -127,7 +125,7 @@
             "timeline-id-24": {
                 "heading": "IBM Russia",
                 "subheading": "Senior Frontend Developer",
-                "description": "After two months of rest, I returned to work in Moscow with renewed energy. The interview at IBM was an unexpected turn. Receiving the offer, I could not hide my excitement. The position of a mid-level developer was just right, and working with React provided the opportunity to grow quickly. Within a year, I felt at the level of a senior developer, successfully managing tasks for the banking sector."
+                "description": "After some rest, I returned to work in Moscow with renewed energy. The interview at IBM was an unexpected turn. Receiving the offer, I could not hide my excitement. Working with React provided the opportunity to grow quickly, and soon I was confidently handling tasks for the banking sector."
             },
             "timeline-id-25": {
                 "description": "A short-term relocation to Baku on a project brought new challenges and experiences."
@@ -142,8 +140,8 @@
             },
             "timeline-id-28": {
                 "heading": "IBM Russia",
-                "subheading": "Delivery Manager",
-                "description": "The variety of consulting projects became an excellent proving ground for development. Starting as a technical lead in the banking sector, I transitioned to the new role of Delivery Manager with a team of 6-8 people. Managing IT strategy became a new challenge, but with the support of a mentor, I successfully coped and continued to work with less consultation."
+                "subheading": "Technical Lead, Project Manager",
+                "description": "The variety of consulting projects became an excellent proving ground for development. I started as a technical lead on projects for an oil and gas company, then moved into the new role of Project Manager with a team of seven. An IT strategy project became a new challenge, but with the support of a mentor, I successfully coped and continued to work with less consultation."
             },
             "timeline-id-29": {
                 "description": "After the department at IBM closed, I used the time for rest and sports."
@@ -155,8 +153,8 @@
             },
             "timeline-id-31": {
                 "heading": "Freelance",
-                "subheading": "Technical Consultant & Full-Stack Developer",
-                "description": "After many years in corporate consulting, I decided to change pace and immerse myself in the world of small projects and startups. This environment allowed me to combine consulting expertise with hands-on development: I helped teams with idea evaluation and building financial models, while simultaneously delving into the realm of cryptocurrencies and securities, where I pursued training and wrote several trading bots for myself. Within the framework of various projects, I also had the opportunity to engage in full-stack development, building marketing and analytics tools from scratch."
+                "subheading": "Software Engineer",
+                "description": "After many years in corporate consulting, I decided to change pace and work on my own products. On my own, from architecture to UI, I built a prototype of a marketing SaaS platform, with the whole full stack on my shoulders. In parallel, I delved into cryptocurrencies and securities: I took training and wrote several trading bots and market analysis tools for myself."
             },
             "timeline-id-32": {
                 "description": "Relocation to Moscow."
@@ -182,10 +180,17 @@
             },
             "timeline-id-38": {
                 "description": "Life's journey brought me back to my native places."
+            },
+            "timeline-id-39": {
+                "description": "A new chapter: relocation to Abu Dhabi."
+            },
+            "timeline-id-40": {
+                "heading": "Presight",
+                "subheading": "Senior Frontend Engineer, Tech Lead",
+                "description": "After two years of freelancing, I returned to a big team, this time in Abu Dhabi. As a tech lead for internal AI products, I took one of them all the way from architecture to launch in November 2026. I also turned an AI-generated prototype into a proper codebase, had a hand in its multi-agent architecture, and took on the iOS and Android apps. In between, there are code reviews, advice for fellow engineers, and making sure quality never relies on luck."
             }
         }
     },
-
     "skills": {
         "description": "Переходя от обзора Моего пути, я приглашаю вас углубиться в каждую из ключевых сфер моей экспертизы. ",
         "list": {
@@ -194,23 +199,30 @@
                 "content": [
                     {
                         "label": "Education and First Steps",
-                        "text": ["My journey into <strong>project management</strong> began with a course at <strong>RANEPA \"IT Manager: Project Manager, Business Analyst\"</strong> in 2017, which laid the foundation for my managerial skills. This experience was further solidified while working as a <strong>Technical leader</strong> on a significant project in Baku for one of Azerbaijan's largest banks in 2018, where managing multiple teams involved in critical banking operations allowed me to deepen my management and communication skills."]
+                        "text": [
+                            "My journey into <strong>project management</strong> began with a course at <strong>RANEPA \"IT Manager: Project Manager, Business Analyst\"</strong> in 2017, which laid the foundation for my managerial skills. This experience was further solidified while working as a <strong>Technical leader</strong> on a significant project in Baku for one of Azerbaijan's largest banks in 2018, where managing multiple teams involved in critical banking operations allowed me to deepen my management and communication skills."
+                        ]
                     },
                     {
                         "label": "Expanding Managerial Boundaries",
-                        "text": ["Returning to Moscow in 2019 marked the beginning of a new stage where I actively engaged in <strong>budgeting</strong>, <strong>team selection</strong>, and <strong>documentation</strong>, expanding my management expertise. Leading teams of up to <strong>15 people</strong> across diverse projects allowed me to explore complex managerial tasks in practice."]
+                        "text": [
+                            "Returning to Moscow in 2019 marked the beginning of a new stage where I actively engaged in <strong>budgeting</strong>, <strong>team selection</strong>, and <strong>documentation</strong>, expanding my management expertise. Leading teams of up to <strong>15 people</strong> across diverse projects allowed me to explore complex managerial tasks in practice."
+                        ]
                     },
                     {
                         "label": "Technological Stacks and Methodologies",
-                        "text": ["Over the years, my projects have spanned a wide range of industries from <strong>oil and gas to retail</strong>, demonstrating my ability to adapt and successfully manage diverse initiatives. The adoption of <strong>Agile</strong> methodologies, including hybrid approaches like <strong>Scrum</strong> and <strong>Kanban</strong> that I mastered back in 2015, laid the foundation for all my projects, along with working with technology stacks in <strong>Python</strong>, <strong>Java</strong>, <strong>Node.js</strong>, <strong>React</strong>, <strong>Redux</strong>, <strong>MobX</strong>, and <strong>TypeScript</strong>."]
+                        "text": [
+                            "Over the years, my projects have spanned a wide range of industries from <strong>oil and gas to retail</strong>, demonstrating my ability to adapt and successfully manage diverse initiatives. The adoption of <strong>Agile</strong> methodologies, including hybrid approaches like <strong>Scrum</strong> and <strong>Kanban</strong> that I mastered back in 2015, laid the foundation for all my projects, along with working with technology stacks in <strong>Python</strong>, <strong>Java</strong>, <strong>Node.js</strong>, <strong>React</strong>, <strong>Redux</strong>, <strong>MobX</strong>, and <strong>TypeScript</strong>."
+                        ]
                     },
                     {
                         "label": "Certification and Continuous Learning",
-                        "text": ["In 2023, with extensive experience, I successfully passed the <strong>PMP</strong> and <strong>PMI-ACP</strong> certifications, affirming my knowledge and skills in project management. Self-study of <strong>PMBOK</strong>, obtaining the <strong>A-CSM</strong> certificate in London in 2019, and interest in methodologies like <strong>PRINCE2</strong>, <strong>Six Sigma</strong>, and <strong>ITIL</strong> reflect my commitment to continuous learning and self-improvement."]
+                        "text": [
+                            "In 2023, with extensive experience, I successfully passed the <strong>PMP</strong> and <strong>PMI-ACP</strong> certifications, affirming my knowledge and skills in project management. Self-study of <strong>PMBOK</strong>, obtaining the <strong>A-CSM</strong> certificate in London in 2019, and interest in methodologies like <strong>PRINCE2</strong>, <strong>Six Sigma</strong>, and <strong>ITIL</strong> reflect my commitment to continuous learning and self-improvement."
+                        ]
                     }
                 ]
             },
-
             "programming": {
                 "label": "Development",
                 "content": [
@@ -237,49 +249,60 @@
                     }
                 ]
             },
-
             "blogging": {
                 "label": "YouTube & Video Production",
                 "content": [
                     {
                         "label": "Technical Expertise and Education",
-                        "text": ["My YouTube channel <youtube>Simply: Development</youtube> has become a platform for sharing knowledge on <strong>web design</strong> and <strong>frontend development</strong>. Creating educational content demonstrates the depth of my technical knowledge and my ability to present complex topics in an accessible language."]
+                        "text": [
+                            "My YouTube channel <youtube>Simply: Development</youtube> has become a platform for sharing knowledge on <strong>web design</strong> and <strong>frontend development</strong>. Creating educational content demonstrates the depth of my technical knowledge and my ability to present complex topics in an accessible language."
+                        ]
                     },
                     {
                         "label": "Self-Learning and Mastery in Video Production",
-                        "text": ["I independently completed <strong>60 hours of training</strong> in the basics of filmmaking, mastering <strong>Adobe Premiere Pro</strong>, <strong>Adobe Audition</strong>, <strong>After Effects</strong>, <strong>Photoshop</strong>, and <strong>CapCut</strong>. This experience has elevated the quality of my video content to a professional level."]
+                        "text": [
+                            "I independently completed <strong>60 hours of training</strong> in the basics of filmmaking, mastering <strong>Adobe Premiere Pro</strong>, <strong>Adobe Audition</strong>, <strong>After Effects</strong>, <strong>Photoshop</strong>, and <strong>CapCut</strong>. This experience has elevated the quality of my video content to a professional level."
+                        ]
                     },
                     {
                         "label": "Advanced Tools and Quality",
-                        "text": ["My mastery of advanced video production tools and choice of equipment, including a <strong>Panasonic Lumix GH-5</strong> camera with a <strong>Sigma 18-35mm f/1.8</strong> lens, <strong>Godox SL-60W</strong> light, and <strong>Rode SmartLav+</strong> microphone, ensure high quality and professionalism in every project. These investments have improved both the visual and auditory perception of my videos, opening up new possibilities for creativity."]
+                        "text": [
+                            "My mastery of advanced video production tools and choice of equipment, including a <strong>Panasonic Lumix GH-5</strong> camera with a <strong>Sigma 18-35mm f/1.8</strong> lens, <strong>Godox SL-60W</strong> light, and <strong>Rode SmartLav+</strong> microphone, ensure high quality and professionalism in every project. These investments have improved both the visual and auditory perception of my videos, opening up new possibilities for creativity."
+                        ]
                     }
                 ]
             },
-
             "consulting": {
                 "label": "Training & Consulting",
                 "content": [
                     {
                         "label": "Technical Expertise",
-                        "text": ["My deep understanding and expertise in <strong>web development</strong> and <strong>frontend technologies</strong> form the foundation for providing quality training and consulting. With my extensive experience, I can offer relevant and practically applicable knowledge, supporting professionals at various stages of their careers."]
+                        "text": [
+                            "My deep understanding and expertise in <strong>web development</strong> and <strong>frontend technologies</strong> form the foundation for providing quality training and consulting. With my extensive experience, I can offer relevant and practically applicable knowledge, supporting professionals at various stages of their careers."
+                        ]
                     },
                     {
                         "label": "Pedagogical Approach",
-                        "text": ["Developing educational programs and training sessions tailored to the individual goals and needs of the <strong>audience</strong> allows me to effectively impart knowledge. My aim is not just to share information but to ensure understanding and the ability to apply these insights in practice."]
+                        "text": [
+                            "Developing educational programs and training sessions tailored to the individual goals and needs of the <strong>audience</strong> allows me to effectively impart knowledge. My aim is not just to share information but to ensure understanding and the ability to apply these insights in practice."
+                        ]
                     },
                     {
                         "label": "Communication Skills",
-                        "text": ["Effective communication and the ability to connect with <strong>listeners</strong> ensure successful interactions during training. I strive to create an open and supportive learning environment where everyone feels heard and motivated."]
+                        "text": [
+                            "Effective communication and the ability to connect with <strong>listeners</strong> ensure successful interactions during training. I strive to create an open and supportive learning environment where everyone feels heard and motivated."
+                        ]
                     },
                     {
                         "label": "Development of Educational Materials",
-                        "text": ["Creating and adapting educational content, including <strong>webinars</strong>, <strong>masterclasses</strong>, and teaching aids, is a key element of my work. I continually seek new ways to make learning accessible and engaging for my audience."]
+                        "text": [
+                            "Creating and adapting educational content, including <strong>webinars</strong>, <strong>masterclasses</strong>, and teaching aids, is a key element of my work. I continually seek new ways to make learning accessible and engaging for my audience."
+                        ]
                     }
                 ]
             }
         }
     },
-
     "portfolio": {
         "subheading": {
             "fieldOfActivity": "Field of Activity",
@@ -302,7 +325,7 @@
                 "content": [
                     {
                         "id": "management-project-1",
-                        "role": "Project Manager",
+                        "role": "Engineering Manager",
                         "label": "Innovative Geologist's Assistant and Unified Database",
                         "goal": "Develop and implement an advanced tool for calculating probabilities of geological hypotheses using Knowledge Templates and Analogs.",
                         "team": "Scrum team comprised of Business Architect, Business Analyst, Frontend Developer, Backend Developer, UI Designer, QA, DevOps Engineer, along with other experts specific to geological exploration",
@@ -319,10 +342,9 @@
                         "tools": ["Jira", "Confluence", "Git"],
                         "classification": ["Oil & Gas", "Geology"]
                     },
-
                     {
                         "id": "management-project-2",
-                        "role": "Project Manager",
+                        "role": "Engineering Manager",
                         "label": "Expert System for Selecting Technical Solutions in Oil Reservoir Development",
                         "goal": "Develop and implement an advanced AI and ML-powered tool to optimize the planning and management of geological projects, providing project managers with strategic insights for project success and integrating the tool with current software and systems for seamless project management.",
                         "team": "Scrum team which included Business Architect, Business Analyst, Frontend Developer, Backend Developer, UI Designer, DevOps Engineer, QA, complemented by domain-specific experts in geological exploration",
@@ -335,14 +357,22 @@
                             "Streamlined the workflow for planning and managing geological projects, ensuring project managers can easily adopt and utilize the tool.",
                             "Enhanced the client's ability to optimize resources, improve project timelines, and reduce the risk of project failures using the new tool."
                         ],
-                        "technologies": ["AI (Artificial Intelligence)", "ML (Machine Learning)", "JavaScript", "TypeScript", "Node.js", "Python", "React", "MobX"],
+                        "technologies": [
+                            "AI (Artificial Intelligence)",
+                            "ML (Machine Learning)",
+                            "JavaScript",
+                            "TypeScript",
+                            "Node.js",
+                            "Python",
+                            "React",
+                            "MobX"
+                        ],
                         "tools": ["Jira", "Confluence", "Git"],
                         "classification": ["Oil & Gas", "AI", "Optimization"]
                     },
-
                     {
                         "id": "management-project-3",
-                        "role": "Project Manager",
+                        "role": "Engineering Manager",
                         "label": "Tool for Optimizing Geological Exploration Project Planning and Management",
                         "goal": "Develop a comprehensive tool that enhances and streamlines the planning and management processes within geological exploration, integrating multiple facets like geological knowledge, project administration, scenario modeling, risk analysis, Gantt charting, cost engineering, and others.",
                         "team": "Scrum team which included Business Architect, Business Analyst, Frontend Developer, Backend Developer, UI Designer, DevOps Engineer, complemented by domain-specific experts in geological exploration",
@@ -359,10 +389,9 @@
                         "tools": ["Jira", "Confluence", "Git"],
                         "classification": ["Oil & Gas", "Geology", "Risk"]
                     },
-
                     {
                         "id": "management-project-4",
-                        "role": "Project Manager",
+                        "role": "Engineering Manager",
                         "label": "Web Application for Real Estate Investment Attractiveness Analysis",
                         "goal": "Create a geoinformation software system to manage a database of existing construction projects and provide automated spatial analysis of land parcels' investment attractiveness for constructing multi-apartment residential complexes in the customer's regions of presence.",
                         "team": "Scrum team comprised of Project Manager, Business Analyst, Data Engineer, Frontend Developer, Backend Developer, DevOps Engineer, UX/UI Designer, Business Architect",
@@ -377,7 +406,6 @@
                         "tools": ["Jira", "Confluence", "Git", "Microsoft Teams"],
                         "classification": ["Real Estate", "Analysis"]
                     },
-
                     {
                         "id": "management-project-5",
                         "role": "Project Manager",
@@ -393,7 +421,11 @@
                             "Offered a brief description of the current and target states of information security using the 10 EP reference model and provided strategic-level recommendations.",
                             "Concluded on IT processes' alignment with IT department goals, evaluated IT processes, identified improvement areas, and developed a roadmap for implementation."
                         ],
-                        "technologies": ["IBM standard IT architecture", "Data management systems", "10 EP reference model for information security"],
+                        "technologies": [
+                            "IBM standard IT architecture",
+                            "Data management systems",
+                            "10 EP reference model for information security"
+                        ],
                         "tools": ["Jira", "Confluence"],
                         "classification": ["Fashion", "IT", "Strategy"]
                     }
@@ -420,10 +452,9 @@
                         "tools": ["Jira", "Confluence", "Git", "Slack"],
                         "classification": ["Banking", "Transformation"]
                     },
-
                     {
                         "id": "programming-project-1",
-                        "role": "Frontend developer",
+                        "role": "Lead Frontend Developer",
                         "label": "Cognitive Cost Optimization System",
                         "goal": "Enhancing the efficiency of managing capital projects by deploying automated optimization tools and cost analysis of construction objects.",
                         "team": "Scrum team (12 employees: Project Manager, 2 Business Analysts, 2 Frontend Developers, 2 Backend Developers, UI Designer, UX Designer, QA Engineer, DevOps Engineer, Solution Architect)",
@@ -437,10 +468,9 @@
                         "tools": ["Jira", "Confluence", "Git"],
                         "classification": ["Oil & Gas", "AI", "Optimization"]
                     },
-
                     {
                         "id": "programming-project-2",
-                        "role": "Frontend developer",
+                        "role": "Lead Frontend Developer",
                         "label": "Cognitive Project Planning and Control System",
                         "goal": "Enhance the efficiency of project execution by leveraging historical project information and cognitive functions.",
                         "team": "Scrum team (13 employees: Project Manager, 2 Business Analysts, 2 Frontend Developers, 2 Backend Developers, UI Designer, UX Designer, 2 QA Engineers, DevOps Engineer, Business Architect)",
@@ -456,10 +486,9 @@
                         "tools": ["Jira", "Confluence", "Git"],
                         "classification": ["Oil & Gas", "AI", "Analytics"]
                     },
-
                     {
                         "id": "programming-project-3",
-                        "role": "Frontend developer",
+                        "role": "Lead Frontend Developer",
                         "label": "Optimizing the Bank Employee's Workspace for Expedited Loan Processing",
                         "goal": "Streamline the loan application process by automating decision-making based on clients' data, facilitating swift and efficient loan approvals.",
                         "team": "2 Scrum teams (20 employees: Project Manager, 2 Business Analysts, 4 Frontend Developers, 4 Backend Developers, UI Designer, UX Designer, 2 QA Engineers, 2 DevOps Engineers, 2 Business and Solution Architects)",
@@ -472,10 +501,9 @@
                         "tools": ["Jira", "Confluence", "BitBucket", "Webpack"],
                         "classification": ["Banking", "Optimization"]
                     },
-
                     {
                         "id": "programming-project-5",
-                        "role": "Frontend developer",
+                        "role": "Senior Frontend Developer",
                         "label": "MVP Development for Bank's Digital Transformation",
                         "goal": "To pave the way for the bank's digital transformation by developing and piloting a MVP (Minimum Viable Product) of the digital and IT-architecture.",
                         "team": "Scrum team (10 employees: Project Manager, Business Analyst, 2 Frontend Developers, 2 Backend Developers, UI Designer, QA, DevOps Engineer)",
@@ -492,10 +520,9 @@
                         "tools": ["Jira", "Confluence", "Git"],
                         "classification": ["Banking", "Transformation"]
                     },
-
                     {
                         "id": "programming-project-6",
-                        "role": "Frontend developer",
+                        "role": "Senior Frontend Developer, Project Manager",
                         "label": "Development of a Unified UI Component Library",
                         "goal": "To create a robust UI library that streamlines development, ensures consistency across applications, and maintains compatibility with legacy systems.",
                         "team": "In-house developers experienced with frontend technologies, actively collaborating with application developers for feedback and improvement",
@@ -509,10 +536,9 @@
                         "tools": ["Jira", "Confluence", "BitBucket"],
                         "classification": ["Banking", "Library"]
                     },
-
                     {
                         "id": "programming-project-7",
-                        "role": "Frontend developer",
+                        "role": "Senior Frontend Developer",
                         "label": "Development of an Internal Component Library to Accelerate Prototyping",
                         "goal": "To create a robust and scalable components library that aligns with the business architecture, streamlining the process of product prototyping and development.",
                         "team": "Scrum team (8 employees: Project Manager, 2 Business Analysts, Frontend Developer, Backend Developer, UI Designer, QA, DevOps Engineer)",
@@ -525,13 +551,12 @@
                         "tools": ["Jira", "Storybook", "GitHub"],
                         "classification": ["IT", "Prototyping", "Library"]
                     },
-
                     {
                         "id": "programming-project-8",
-                        "role": "Frontend developer",
+                        "role": "Senior Frontend Developer",
                         "label": "Next-Generation Online Bank for SMEs",
-                        "goal": "Transformation and development of a new-generation online bank for corporate clients, catering specifically to small and medium-sized businesses, by Sberbank in collaboration with IBM's Interactive Experience (iX) subdivision.",
-                        "team": "Joint effort between Sberbank and IBM's iX team, including Project Manager, multiple Frontend and Backend Developers, QA, Business Analysts, and UX and UI Designers, DevOps Engineers",
+                        "goal": "Transformation and development of a new-generation online bank for corporate clients, catering specifically to small and medium-sized businesses, by a top-3 bank in collaboration with IBM's Interactive Experience (iX) subdivision.",
+                        "team": "Joint effort between the bank's team and IBM's iX team, including Project Manager, multiple Frontend and Backend Developers, QA, Business Analysts, and UX and UI Designers, DevOps Engineers",
                         "completedObjectives": [
                             "Prototyping products and altering their parameters according to business needs.",
                             "Developing the architecture for components and services.",
@@ -544,10 +569,9 @@
                         "tools": ["Jira", "Confluence", "GitHub", "Slack", "Figma", "Jenkins"],
                         "classification": ["Banking", "SMEs", "Digitalization"]
                     },
-
                     {
                         "id": "programming-project-9",
-                        "role": "Frontend developer",
+                        "role": "Frontend Developer",
                         "label": "Design Studios and Freelance Projects",
                         "goal": "Execution of project tasks in design studios and freelance orders with the main goal of providing high-quality web solutions that meet the unique needs of each client. The projects covered a wide range of tasks, from design to development and support, with a focus on adaptability, user-friendliness, and modern web standards.",
                         "team": "Independent work as a freelance frontend developer/designer, as well as collaboration with designers and backend developers within studio projects.",
@@ -557,7 +581,17 @@
                         ],
                         "technologies": ["JavaScript", "jQuery", "PHP", "HTML", "CSS", "Bitrix", "NetCat"],
                         "tools": ["Photoshop", "Sublime Text", "Dreamviewer", "Zeplin"],
-                        "imageGalleryKeys": ["studio_sibur", "fl_brand_art", "studio_slav_dvor", "studio_ecos", "studio_tnk", "fl_dreamline", "fl_home_sea", "fl_lansklad", "studio_uralkali"],
+                        "imageGalleryKeys": [
+                            "studio_sibur",
+                            "fl_brand_art",
+                            "studio_slav_dvor",
+                            "studio_ecos",
+                            "studio_tnk",
+                            "fl_dreamline",
+                            "fl_home_sea",
+                            "fl_lansklad",
+                            "studio_uralkali"
+                        ],
                         "classification": ["Freelance", "Web Development"]
                     }
                 ]
@@ -567,15 +601,21 @@
                 "content": [
                     {
                         "label": "Selected Projects and Achievements",
-                        "text": ["My achievements, including more than <strong>2 million views</strong> and <strong>50 thousand subscribers</strong> on my channel, as well as videos that have garnered over <strong>100 thousand views</strong>, demonstrate my ability to create content that resonates with the audience."]
+                        "text": [
+                            "My achievements, including more than <strong>2 million views</strong> and <strong>50 thousand subscribers</strong> on my channel, as well as videos that have garnered over <strong>100 thousand views</strong>, demonstrate my ability to create content that resonates with the audience."
+                        ]
                     },
                     {
                         "label": "Work Samples and Visual Mastery",
-                        "text": ["Projects featured in my portfolio, including fan videos and educational content, showcase the diversity of my portfolio and my attention to detail in filming and editing, creating meaningful and visually appealing content."]
+                        "text": [
+                            "Projects featured in my portfolio, including fan videos and educational content, showcase the diversity of my portfolio and my attention to detail in filming and editing, creating meaningful and visually appealing content."
+                        ]
                     },
                     {
                         "label": "Creativity and Innovation",
-                        "text": ["Experiments with fan videos for social networks and the use of special effects highlight my expertise in creating engaging visual content, confirming my ability for creative approaches and innovations in video production."]
+                        "text": [
+                            "Experiments with fan videos for social networks and the use of special effects highlight my expertise in creating engaging visual content, confirming my ability for creative approaches and innovations in video production."
+                        ]
                     }
                 ]
             },
@@ -584,21 +624,26 @@
                 "content": [
                     {
                         "label": "Online Consultations and Webinars",
-                        "text": ["I actively conduct online consultations and webinars aimed at developing and supporting the skills of <strong>IT professionals</strong>. By providing detailed analysis of real projects and demonstrating best practices, I help participants apply theoretical knowledge in practice."]
+                        "text": [
+                            "I actively conduct online consultations and webinars aimed at developing and supporting the skills of <strong>IT professionals</strong>. By providing detailed analysis of real projects and demonstrating best practices, I help participants apply theoretical knowledge in practice."
+                        ]
                     },
                     {
                         "label": "Master Classes and Presentations",
-                        "text": ["My presentations and master classes held at prestigious educational institutions such as <strong>Bauman Moscow State Technical University</strong>, and leading design studios, open unique opportunities for knowledge exchange. Gathering from <strong>30 to 100 participants</strong>, these events contribute to the creation of a strong professional community interested in learning and joint development."]
+                        "text": [
+                            "My presentations and master classes held at prestigious educational institutions such as <strong>Bauman Moscow State Technical University</strong>, and leading design studios, open unique opportunities for knowledge exchange. Gathering from <strong>30 to 100 participants</strong>, these events contribute to the creation of a strong professional community interested in learning and joint development."
+                        ]
                     },
                     {
                         "label": "Individual Approach",
-                        "text": ["Each personal consultation is aimed at achieving specific goals of my <strong>listeners</strong>, ensuring a personalized approach and attention to their unique needs. This individual approach allows me not only to impart necessary knowledge but also to adapt the training for maximum impact."]
+                        "text": [
+                            "Each personal consultation is aimed at achieving specific goals of my <strong>listeners</strong>, ensuring a personalized approach and attention to their unique needs. This individual approach allows me not only to impart necessary knowledge but also to adapt the training for maximum impact."
+                        ]
                     }
                 ]
             }
         }
     },
-
     "viewsAndIdeas": {
         "tags": {
             "management": "Management",
@@ -636,7 +681,6 @@
             "tags": "Tags related to the content"
         }
     },
-
     "systemInformation": {
         "videoSupport": "Your browser does not support the video tag.",
         "language": {
@@ -651,5 +695,11 @@
         },
         "subscribe": "Subscribe",
         "writeToMe": "Write to me"
+    },
+    "a11y": {
+        "openNavigation": "Open navigation",
+        "closeNavigation": "Close navigation",
+        "scrollToTop": "Scroll to top",
+        "playVideo": "Play video"
     }
 }

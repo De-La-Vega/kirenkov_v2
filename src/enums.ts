@@ -6,17 +6,12 @@ export enum LOCAL_STORAGE_KEY {
     ACTIVE_PORTFOLIO_PROJECT = 'active_portfolio_project',
 }
 
-export enum TIMELINE_ITEM_TYPE {
-    POINT = 'point',
-    RANGE = 'range',
-}
-
-export enum TIMELINE_ITEM_POSITION {
+export enum TIMELINE_SIDE {
     LEFT = 'left',
     RIGHT = 'right',
 }
 
-export enum TIMELINE_INFORMATION_TYPE {
+export enum TIMELINE_KIND {
     WORK = 'WORK',
     EDUCATION = 'EDUCATION',
     HOBBY = 'HOBBY',
@@ -39,9 +34,10 @@ export enum LANGUAGE {
     RU = 'ru',
 }
 
-export enum ID {
-    TIMELINE = "TIMELINE",
-    SKILLS = "SKILLS",
-    PORTFOLIO = "PORTFOLIO",
-    VIEWS_AND_IDEAS = "VIEWS_AND_IDEAS"
+export enum SECTION {
+    HERO = 'hero',
+    TIMELINE = 'timeline',
+    SKILLS = 'skills',
+    PORTFOLIO = 'portfolio',
+    VIEWS_AND_IDEAS = 'views-and-ideas',
 }

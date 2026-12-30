@@ -1,40 +1,29 @@
-import React from 'react';
 import classNames from 'classnames';
-import { useTranslation } from 'react-i18next';
 
-import './index.scss';
-
-type TSwitcherProps = {
-    labelKey: string;
-    options: {
-        value: string;
-        labelKey: string;
-        isActive: boolean;
-    }[];
-    onChange: (value: string) => void;
-}
-
-export const Switcher: React.FC<TSwitcherProps> = ({ labelKey, options, onChange }) => {
-    const { t } = useTranslation();
-
-    return (
-        <div className="switcher">
-            <div className="switcher__label">
-                {t(labelKey)}
-            </div>
-            <div className="switcher__buttons">
-                {options.map(option => (
-                    <button
-                        key={option.value}
-                        className={classNames('switcher__button', {
-                            'switcher__button_status-active': option.isActive
-                        })}
-                        onClick={() => onChange(option.value)}
-                    >
-                        {t(option.labelKey)}
-                    </button>
-                ))}
-            </div>
-        </div>
-    );
+type TProps<T extends string> = {
+    label: string;
+    value: T | undefined;
+    options: { value: T; label: string }[];
+    onChange: (value: T) => void;
 };
+
+export const Switcher = <T extends string>({ label, value, options, onChange }: TProps<T>) => (
+    <fieldset>
+        <legend className="mb-2">{label}</legend>
+        <div className="inline-flex gap-1 rounded-[100px] border border-primary p-1">
+            {options.map((option) => (
+                <button
+                    key={option.value}
+                    type="button"
+                    aria-pressed={option.value === value}
+                    onClick={() => onChange(option.value)}
+                    className={classNames('hover-fill rounded-[100px] px-3 py-2 text-xs transition-all', {
+                        'bg-primary text-ink': option.value === value,
+                    })}
+                >
+                    {option.label}
+                </button>
+            ))}
+        </div>
+    </fieldset>
+);

@@ -1,60 +1,46 @@
-import React, { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { GalleryWrapper } from '../../components/GalleryWrapper';
-import { TProject } from '../../models';
+import { Subheading } from '../../components/Subheading';
+import { getProjectImages } from '../../data/portfolio';
+import type { TProject } from '../../models';
 
-import { getGallery } from '../../data/portfolioGallery';
-
-import './index.scss';
-
-type TProps = {
-    project: TProject;
-};
-
-export const PortfolioProject: React.FC<TProps> = ({ project }) => {
+export const PortfolioProject = ({ project }: { project: TProject }) => {
     const { t } = useTranslation();
-    const { role, label, goal, team, completedObjectives, technologies, tools, imageGalleryKeys } = project;
-    const technologiesAndTools = [...technologies, ...tools];
-
-    const imageGallery = useMemo(() => {
-        if (imageGalleryKeys && imageGalleryKeys.length > 0) {
-            return imageGalleryKeys.map((key) => getGallery(t)[key]).filter((obj) => obj !== undefined);
-        }
-        return [];
-    }, [imageGalleryKeys, getGallery]);
+    const { role, label, goal, team, completedObjectives, technologies, tools } = project;
+    const images = getProjectImages(project.imageGalleryKeys);
 
     return (
-        <div className="portfolio-project" role="tabpanel">
-            <div className="portfolio-project__name">{label}</div>
+        <div role="tabpanel" aria-label={label} className="border-t-2 border-primary pt-4 text-sm leading-normal">
+            <div className="text-md font-medium">{label}</div>
 
-            <div className="text-subheading">{t('portfolio.project.role')}</div>
+            <Subheading>{t('portfolio.project.role')}</Subheading>
             <p>{role}</p>
 
-            <div className="text-subheading">{t('portfolio.project.goal')}</div>
+            <Subheading>{t('portfolio.project.goal')}</Subheading>
             <p>{goal}</p>
 
-            <div className="text-subheading">{t('portfolio.project.team')}</div>
+            <Subheading>{t('portfolio.project.team')}</Subheading>
             <p>{team}</p>
 
-            <div className="text-subheading">{t('portfolio.project.completed-objectives')}</div>
-            <ol className="portfolio-project__completed-objectives">
-                {completedObjectives.map((completedObjective, index) => <li key={index}>{completedObjective}</li>)}
+            <Subheading>{t('portfolio.project.completed-objectives')}</Subheading>
+            <ol className="list-decimal pl-5">
+                {completedObjectives.map((objective) => (
+                    <li key={objective}>{objective}</li>
+                ))}
             </ol>
 
-            <div className="text-subheading">{t('portfolio.project.technologiesAndTools')}</div>
-            <ul>
-                {technologiesAndTools.map((item, index) => <li key={index}>{item}</li>)}
-            </ul>
+            <Subheading>{t('portfolio.project.technologiesAndTools')}</Subheading>
+            <p>{[...technologies, ...tools].join(', ')}</p>
 
-            {imageGallery && imageGallery.length > 0 && (
+            {images.length > 0 && (
                 <>
-                    <div className="text-subheading">{t('portfolio.project.gallery')}</div>
-                    <div className="portfolio-project__gallery">
-                        <GalleryWrapper data={imageGallery} />
+                    <Subheading>{t('portfolio.project.gallery')}</Subheading>
+                    <div className="grid grid-cols-[repeat(3,30%)] items-start gap-x-[5%] gap-y-10">
+                        <GalleryWrapper images={images} />
                     </div>
                 </>
             )}
         </div>
-    )
+    );
 };

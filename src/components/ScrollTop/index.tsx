@@ -1,59 +1,37 @@
-import React, { useEffect, useState, useCallback } from 'react';
-import classNames from 'classnames';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faArrowUp } from '@fortawesome/free-solid-svg-icons/faArrowUp';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import classNames from 'classnames';
+import { useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
-// import { CircularProgressBar } from '../../components/CircularProgressBar';
-import { scrollTo } from '../../utils';
-
-import './index.scss';
-
-export const ScrollTop: React.FC = () => {
-    // const [percentage, setPercentage] = useState<number>(0);
-    const [isActive, setIsActive] = useState<boolean>(false);
-
-    const getTop = useCallback(() => window.scrollY || document.documentElement.scrollTop, []);
-
-    // const updateDashoffset = useCallback(() => {
-    //     const height = document.documentElement.scrollHeight - window.innerHeight;
-    //     const percentage = (getTop() / height) * 100;
-
-    //     setPercentage(percentage);
-    // }, [getTop]);
-
-    const handleScroll = useCallback(() => {
-        const shouldBeActive = getTop() > window.innerHeight;
-        if (isActive !== shouldBeActive) {
-            setIsActive(shouldBeActive);
-        }
-        // window.requestAnimationFrame(updateDashoffset);
-    // }, [getTop, updateDashoffset, isActive]);
-    }, [getTop, isActive]);
-
-    const handleClick = useCallback(() => scrollTo('section-hero'), []);
+export const ScrollTop = () => {
+    const { t } = useTranslation();
+    const [isVisible, setIsVisible] = useState(false);
 
     useEffect(() => {
-        window.addEventListener('scroll', handleScroll);
-        window.addEventListener('resize', handleScroll);
+        const update = () => setIsVisible(window.scrollY > window.innerHeight);
+
+        update();
+        window.addEventListener('scroll', update, { passive: true });
+        window.addEventListener('resize', update);
 
         return () => {
-            window.removeEventListener('scroll', handleScroll);
-            window.removeEventListener('resize', handleScroll);
+            window.removeEventListener('scroll', update);
+            window.removeEventListener('resize', update);
         };
-    }, [handleScroll]);
+    }, []);
 
     return (
-        <div
-            className={classNames('scroll-top', { 'scroll-top_status-active': isActive })}
-            onClick={handleClick}
+        <button
+            type="button"
+            aria-label={t('a11y.scrollToTop')}
+            onClick={() => window.scrollTo({ top: 0 })}
+            className={classNames(
+                'fixed right-10 bottom-10 z-7 flex size-[50px] items-center justify-center rounded-full border-2 border-primary bg-button text-md text-white transition-all hover:text-primary',
+                { 'invisible translate-y-[25px] opacity-0': !isVisible },
+            )}
         >
-            <FontAwesomeIcon icon={faArrowUp} className="scroll-top__arrow" />
-
-            {/* <CircularProgressBar
-                percentage={percentage}
-                squareSize={50}
-                strokeWidth={4}
-            /> */}
-        </div>
+            <FontAwesomeIcon icon={faArrowUp} />
+        </button>
     );
 };

@@ -1,43 +1,38 @@
-import React, { Fragment } from 'react';
-import { useTranslation, Trans } from 'react-i18next';
+import { useTranslation } from 'react-i18next';
 
-import { YouTubeVideo } from '../../components/YouTubeVideo';
 import { GalleryWrapper } from '../../components/GalleryWrapper';
-import { TPortfolioItem } from '../../models';
+import { RichText } from '../../components/RichText';
+import { YouTubeVideo } from '../../components/YouTubeVideo';
+import type { TPortfolioItem } from '../../models';
 
-import './index.scss';
-
-type TProps = {
-    item: TPortfolioItem;
-};
-
-export const PortfolioContent: React.FC<TProps> = ({ item }) => {
+export const PortfolioContent = ({ item }: { item: TPortfolioItem }) => {
     const { t } = useTranslation();
-    const { content, image, videoGallery, video, type } = item;
+    const { label, content, image, videoGallery, video } = item;
 
     return (
-        <div className="portfolio-content" role="tabpanel">
-            {image && <GalleryWrapper data={[image]} itemClassName="portfolio-content__image" />}
-            {video && <YouTubeVideo video={video} className="portfolio-content__video" />}
+        <div role="tabpanel" aria-label={label} className="border-t-2 border-primary pt-4 text-sm leading-normal">
+            {image && <GalleryWrapper images={[image]} itemClassName="float-right mb-5 ml-5" />}
+            {video && <YouTubeVideo video={video} />}
 
             {content && (
-                <div className="portfolio-content__text">
-                    {content.map((contentItem, contentItemIndex) => (
-                        <Fragment key={`${type}-container-${contentItemIndex}`}>
-                            <div className="text-subheading">{contentItem.label}</div>
-
-                            {contentItem.text.map((text, textIndex) => <p key={`${type}-text-${textIndex}`}><Trans i18nKey={text} /></p>)}
-                        </Fragment>
-                    ))}
+                <div>
+                    <RichText content={content} />
                 </div>
             )}
 
             {videoGallery && (
-                <div className="portfolio-content__video-gallery">
-                    {videoGallery.map((video, index) => (
-                        <div key={`${type}-video-${index}`} className="portfolio-content__video-item">
-                            <video width={video.width} height={video.height} controls>
-                                <source src={`${video.id}#t=0.001`} type="video/mp4" />
+                <div className="mt-5 grid grid-cols-[repeat(3,30%)] gap-x-[5%] gap-y-5">
+                    {videoGallery.map(({ id, width, height }) => (
+                        <div key={id} className="border-2 border-text bg-primary">
+                            {/* biome-ignore lint/a11y/useMediaCaption: short clips without captions */}
+                            <video
+                                width={width}
+                                height={height}
+                                controls
+                                preload="metadata"
+                                className="size-full object-cover"
+                            >
+                                <source src={`${id}#t=0.001`} type="video/mp4" />
                                 {t('systemInformation.videoSupport')}
                             </video>
                         </div>
@@ -45,5 +40,5 @@ export const PortfolioContent: React.FC<TProps> = ({ item }) => {
                 </div>
             )}
         </div>
-    )
+    );
 };

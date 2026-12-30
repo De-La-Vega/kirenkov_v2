@@ -1,19 +1,18 @@
-import React from 'react';
 import { useTranslation } from 'react-i18next';
 
-import './index.scss';
+const EMAIL = 'kirenkov.vitaliy@gmail.com';
 
-export const WriteToMe: React.FC = () => {
+export const WriteToMe = () => {
     const { t } = useTranslation();
 
     return (
-        <div className="write-to-me">
-            <div className="write-to-me__label">
-                {t('systemInformation.writeToMe')}
-            </div>
-            <div className="write-to-me__email">
-                <a href="mailto:kirenkov.vitaliy@gmail.com">kirenkov.vitaliy@gmail.com</a>
+        <div>
+            <div className="mb-2 text-xs font-medium uppercase">{t('systemInformation.writeToMe')}</div>
+            <div className="text-sm">
+                <a href={`mailto:${EMAIL}`} className="link-underline [--underline:var(--color-primary)]">
+                    {EMAIL}
+                </a>
             </div>
         </div>
-    )
+    );
 };

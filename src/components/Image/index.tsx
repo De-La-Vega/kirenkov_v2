@@ -1,42 +1,25 @@
-import React, { forwardRef } from 'react';
 import classNames from 'classnames';
 
-import { TImageModel } from '../../models';
-
-import './index.scss';
+import type { TImage } from '../../models';
 
 type TProps = {
-    className?: string;
-    imageObj: TImageModel;
-    onClick?: (event: React.MouseEvent<HTMLDivElement>) => void;
-}
+    image: TImage;
+    /** Fill the parent and crop the picture instead of keeping its aspect ratio */
+    cover?: boolean;
+};
 
-const Image = forwardRef<HTMLDivElement, TProps>(({ imageObj, className, onClick }, ref) => {
-    const { alt, preview, previewRetina } = imageObj;
-
-    const handleClick = (event: React.MouseEvent<HTMLDivElement>) => onClick && onClick(event);
-
-    return (
-        <div
-            ref={ref}
-            className={classNames('image', className)}
-            onClick={handleClick}
-        >
-            <picture>
-                <source type="image/webp" srcSet={`${previewRetina.sources.webp} 2x, ${preview.sources.webp} 1x`} />
-                <source type="image/jpeg" srcSet={`${previewRetina.sources.jpg} 2x, ${preview.sources.jpg} 1x`} />
-                <img
-                    src={preview.sources.jpg}
-                    alt={alt || ''}
-                    width={preview.width}
-                    height={preview.height}
-                    loading="lazy"
-                />
-            </picture>
-        </div>
-    );
-});
-
-Image.displayName = 'Image';
-
-export default React.memo(Image);
+/** Preview picture. The parent must have the `group` class to zoom it on hover. */
+export const Image = ({ image: { alt, preview, previewRetina }, cover = false }: TProps) => (
+    <img
+        src={preview.src}
+        srcSet={`${preview.src} 1x, ${previewRetina.src} 2x`}
+        alt={alt}
+        width={preview.width}
+        height={preview.height}
+        loading="lazy"
+        className={classNames(
+            'transition-transform ease-out group-hover:scale-110',
+            cover ? 'size-full object-cover object-left' : 'h-auto max-w-full',
+        )}
+    />
+);

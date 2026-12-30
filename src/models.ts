@@ -1,28 +1,30 @@
-import { IconDefinition } from '@fortawesome/free-solid-svg-icons';
+import type { IconDefinition } from '@fortawesome/free-solid-svg-icons';
 
-import { TIMELINE_ITEM_POSITION, SKILLS_TYPE, TIMELINE_INFORMATION_TYPE } from './enums';
+import type { SKILLS_TYPE, TIMELINE_KIND, TIMELINE_SIDE } from './enums';
 
 export type TVideo = {
     id: string;
     thumbnail?: string;
     width: number;
     height: number;
-}
+};
 
 export type TTimelineItem = {
     id: string;
-    dateRange: [number, number];
-    content: {
-        heading?: string;
-        subheading?: string;
-        description: string;
-    };
-    position: TIMELINE_ITEM_POSITION;
-    level?: 0 | 1 | 2;
-    image?: TImageModel;
-    video?: TVideo;
-    informationType?: TIMELINE_INFORMATION_TYPE;
+    from: number;
+    to: number | 'now';
+    side: TIMELINE_SIDE;
+    level?: 1 | 2;
+    kind?: TIMELINE_KIND;
     icon?: IconDefinition;
+    hasImage?: boolean;
+    video?: TVideo;
+};
+
+export type TTimelineContent = {
+    heading?: string;
+    subheading?: string;
+    description: string;
 };
 
 export type TProject = {
@@ -36,24 +38,24 @@ export type TProject = {
     tools: string[];
     imageGalleryKeys?: string[];
     classification: string[];
-}
+};
 
 type TItemCommon = {
     id: string;
     type: SKILLS_TYPE;
     label: string;
-    image?: TImageModel;
+    image?: TImage;
     icon: IconDefinition;
-}
+};
 
 export type TContentItem = {
     label: string;
     text: string[];
-}
+};
 
 export type TSkillsItem = {
     content: TContentItem[];
-    imageGallery?: TImageModel[];
+    imageGallery?: TImage[];
 } & TItemCommon;
 
 export type TPortfolioItem = {
@@ -63,38 +65,26 @@ export type TPortfolioItem = {
     video?: TVideo;
 } & TItemCommon;
 
-export type TNavigationItem = {
-    label: string;
-    className: string;
-};
-
 export type TViewsAndIdeasItem = {
     id: string;
     link: string;
-    image: TImageModel;
+    image: TImage;
     label: string;
-    tags: string[]
+    tags: string[];
 };
 
-type TImageSizes = {
+type TImageFile = {
+    src: string;
     width: number;
     height: number;
-}
+};
 
-type TImageSources = {
-    webp: string;
-    jpg: string;
-}
-  
-type ImageVersion = {
-    sources: TImageSources;
-} & TImageSizes
-
-export type TImageModel = {
-    id: string; // Уникальный идентификатор изображения
-    alt: string; // Название или описание изображения
-    preview: ImageVersion; // Превью версия для обычных экранов
-    previewRetina: ImageVersion; // Превью версия для Retina экранов
-    original: ImageVersion; // Увеличенная версия для обычных экранов
-    originalRetina: ImageVersion; // Увеличенная версия для Retina экранов
-}
+export type TImage = {
+    id: string;
+    alt: string;
+    preview: TImageFile;
+    previewRetina: TImageFile;
+    /** Full-size version opened in the lightbox */
+    original: TImageFile;
+    originalRetina: TImageFile;
+};

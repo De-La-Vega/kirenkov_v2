@@ -1,65 +1,40 @@
-import React, { useState, useContext, createContext, useEffect } from 'react';
+import { createContext, type ReactNode, useContext, useEffect, useMemo } from 'react';
 
 import { COLOR_THEME, LOCAL_STORAGE_KEY } from '../../enums';
+import { useStoredState } from '../../hooks/useStoredState';
 
 type TThemeContext = {
     theme: COLOR_THEME;
-    toggleTheme: () => void;
-}
+    setTheme: (theme: COLOR_THEME) => void;
+};
 
-type TProps = {
-    children: React.ReactNode;
-}
+const BROWSER_BAR_COLOR = {
+    [COLOR_THEME.LIGHT]: '#F9F9F9',
+    [COLOR_THEME.DARK]: '#1C1D20',
+};
 
 const ThemeContext = createContext<TThemeContext | undefined>(undefined);
 
-const getInitialTheme = (): COLOR_THEME => {
-    const storedTheme = localStorage.getItem(LOCAL_STORAGE_KEY.APP_THEME);
+const getSystemTheme = () =>
+    window.matchMedia('(prefers-color-scheme: dark)').matches ? COLOR_THEME.DARK : COLOR_THEME.LIGHT;
 
-    if (storedTheme === COLOR_THEME.LIGHT || storedTheme === COLOR_THEME.DARK) {
-        return storedTheme;
-    }
-
-    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        return COLOR_THEME.DARK;
-    }
-
-    return COLOR_THEME.LIGHT;
-};
-
-export const ThemeProvider: React.FC<TProps> = ({ children }) => {
-    const [theme, setTheme] = useState<COLOR_THEME>(getInitialTheme());
+// index.html applies the same theme before the first paint to avoid a flash.
+export const ThemeProvider = ({ children }: { children: ReactNode }) => {
+    const [theme, setTheme] = useStoredState(LOCAL_STORAGE_KEY.APP_THEME, getSystemTheme(), Object.values(COLOR_THEME));
 
     useEffect(() => {
-        document.documentElement.setAttribute('data-theme', theme);
-        localStorage.setItem(LOCAL_STORAGE_KEY.APP_THEME, theme);
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('meta[name="theme-color"]')?.setAttribute('content', BROWSER_BAR_COLOR[theme]);
     }, [theme]);
 
-    const toggleTheme = () => {
-        const newTheme = theme === COLOR_THEME.LIGHT ? COLOR_THEME.DARK : COLOR_THEME.LIGHT;
-        setTheme(newTheme);
-        document.documentElement.setAttribute('data-theme', newTheme);
+    const value = useMemo(() => ({ theme, setTheme }), [theme, setTheme]);
 
-        // Обновление метатега theme-color
-        const themeColorMeta = document.querySelector('meta[name="theme-color"]');
-        if (themeColorMeta) {
-            themeColorMeta.setAttribute('content', newTheme === COLOR_THEME.DARK ? '#1C1D20' : '#F9F9F9');
-        }
-    };
-
-    return (
-        <ThemeContext.Provider value={{ theme, toggleTheme }}>
-            {children}
-        </ThemeContext.Provider>
-    );
+    return <ThemeContext value={value}>{children}</ThemeContext>;
 };
 
 export const useTheme = () => {
     const context = useContext(ThemeContext);
-
-    if (context === undefined) {
-        throw new Error('useTheme must be used within a ThemeProvider');
-    }
+    if (!context) throw new Error('useTheme must be used within a ThemeProvider');
 
     return context;
 };
