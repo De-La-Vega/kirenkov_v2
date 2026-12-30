@@ -111,7 +111,7 @@ content:
     path: src/content/timeline
     format: json
     subfolders: false
-    filename: { template: '{from}-{title.en}.json', field: create }
+    filename: '{from}-{title.en}.json'
     view:
       fields: [from, to, title.ru, text.ru, kind]
       primary: title.ru
@@ -202,7 +202,7 @@ content:
     path: src/content/projects
     format: json
     subfolders: false
-    filename: { template: '{title.en}.json', field: create }
+    filename: '{title.en}.json'
     view:
       fields: [order, title.ru, area]
       primary: title.ru
@@ -232,7 +232,7 @@ content:
     path: src/content/views-and-ideas
     format: json
     subfolders: false
-    filename: { template: '{title.en}.json', field: create }
+    filename: '{title.en}.json'
     view:
       fields: [order, title.ru, link]
       primary: title.ru
