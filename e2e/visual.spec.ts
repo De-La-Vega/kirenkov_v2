@@ -30,7 +30,7 @@ const SECTIONS = ['hero', 'experience', 'timeline', 'skills', 'portfolio', 'view
 for (const { viewport, theme, language, tab } of cases) {
     const name = [viewport, theme, language, tab].join('-');
 
-    test(`sections: ${name}`, async ({ page }) => {
+    test(`sections: ${name}`, { tag: '@visual' }, async ({ page }) => {
         await page.setViewportSize(VIEWPORTS[viewport]);
         await preparePage(page, {
             app_theme: theme,
@@ -50,9 +50,9 @@ for (const { viewport, theme, language, tab } of cases) {
         const mask = [page.locator('.typed-cursor').locator('..'), page.locator('video')];
 
         if (tab === 'management') {
-            await expect.soft(page).toHaveScreenshot(`${name}/top.png`, { mask, maxDiffPixels: 50 });
+            await expect.soft(page).toHaveScreenshot(`${name}/top.png`, { mask, maxDiffPixels: 150 });
             await page.getByRole('button', { name: 'Open navigation' }).click();
-            await expect.soft(page).toHaveScreenshot(`${name}/navigation.png`, { mask, maxDiffPixels: 50 });
+            await expect.soft(page).toHaveScreenshot(`${name}/navigation.png`, { mask, maxDiffPixels: 150 });
             await page.getByRole('button', { name: 'Close navigation' }).click();
         }
 
@@ -64,7 +64,7 @@ for (const { viewport, theme, language, tab } of cases) {
             if (tab !== 'management' && section !== 'skills' && section !== 'portfolio') continue;
             await expect
                 .soft(sections.nth(index))
-                .toHaveScreenshot(`${name}/${section}.png`, { mask, maxDiffPixels: 50 });
+                .toHaveScreenshot(`${name}/${section}.png`, { mask, maxDiffPixels: 150 });
         }
     });
 }

@@ -6,6 +6,7 @@ import { faWheelchair } from '@fortawesome/free-solid-svg-icons/faWheelchair';
 
 import { TTimelineItem } from '../models';
 import { TIMELINE_INFORMATION_TYPE, TIMELINE_ITEM_POSITION } from '../enums';
+import { translateObject } from '../utils';
 import { TIMELINE } from './ids';
 
 import yt_thumbnail from '../assets/timeline-photos/thumbnail-defa.jpeg';
@@ -16,7 +17,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id1,
         dateRange: [1988, 1994],
-        content: t(`timeline.list.${TIMELINE.Id1}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id1}`),
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 0,
         image: getGallery(t)[TIMELINE.Id1],
@@ -24,7 +25,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id2,
         dateRange: [1994, 2005],
-        content: t(`timeline.list.${TIMELINE.Id2}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id2}`),
         informationType: TIMELINE_INFORMATION_TYPE.EDUCATION,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 0,
@@ -33,7 +34,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id3,
         dateRange: [2005, 2010],
-        content: t(`timeline.list.${TIMELINE.Id3}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id3}`),
         informationType: TIMELINE_INFORMATION_TYPE.EDUCATION,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 0,
@@ -42,7 +43,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id4,
         dateRange: [2007, 2015],
-        content: t(`timeline.list.${TIMELINE.Id4}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id4}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 1,
@@ -50,7 +51,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id5,
         dateRange: [2010, 2015],
-        content: t(`timeline.list.${TIMELINE.Id5}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id5}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 0,
@@ -58,7 +59,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id6,
         dateRange: [2015, 2024],
-        content: t(`timeline.list.${TIMELINE.Id6}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id6}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 0,
@@ -67,7 +68,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id7,
         dateRange: [2017, 2018],
-        content: t(`timeline.list.${TIMELINE.Id7}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id7}`),
         informationType: TIMELINE_INFORMATION_TYPE.EDUCATION,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 1,
@@ -76,7 +77,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id8,
         dateRange: [2018, 2021],
-        content: t(`timeline.list.${TIMELINE.Id8}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id8}`),
         informationType: TIMELINE_INFORMATION_TYPE.HOBBY,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 1,
@@ -85,14 +86,14 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id12,
         dateRange: [1988, 1994],
-        content: t(`timeline.list.${TIMELINE.Id12}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id12}`),
         position: TIMELINE_ITEM_POSITION.RIGHT,
         image: getGallery(t)[TIMELINE.Id12],
     },
     {
         id: TIMELINE.Id13,
         dateRange: [1994, 1998],
-        content: t(`timeline.list.${TIMELINE.Id13}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id13}`),
         informationType: TIMELINE_INFORMATION_TYPE.EDUCATION,
         position: TIMELINE_ITEM_POSITION.RIGHT,
         image: getGallery(t)[TIMELINE.Id13],
@@ -100,7 +101,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id14,
         dateRange: [1998, 2003],
-        content: t(`timeline.list.${TIMELINE.Id14}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id14}`),
         informationType: TIMELINE_INFORMATION_TYPE.EDUCATION,
         position: TIMELINE_ITEM_POSITION.RIGHT,
         image: getGallery(t)[TIMELINE.Id14],
@@ -108,7 +109,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id15,
         dateRange: [2003, 2005],
-        content: t(`timeline.list.${TIMELINE.Id15}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id15}`),
         informationType: TIMELINE_INFORMATION_TYPE.EDUCATION,
         position: TIMELINE_ITEM_POSITION.RIGHT,
         image: getGallery(t)['timeline-id-15'],
@@ -116,20 +117,20 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id16,
         dateRange: [2005, 2007],
-        content: t(`timeline.list.${TIMELINE.Id16}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id16}`),
         position: TIMELINE_ITEM_POSITION.RIGHT,
     },
     {
         id: TIMELINE.Id17,
         dateRange: [2007, 2007],
-        content: t(`timeline.list.${TIMELINE.Id17}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id17}`),
         position: TIMELINE_ITEM_POSITION.RIGHT,
         icon: faUserFriends,
     },
     {
         id: TIMELINE.Id18,
         dateRange: [2007, 2010],
-        content: t(`timeline.list.${TIMELINE.Id18}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id18}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
         image: getGallery(t)[TIMELINE.Id18],
@@ -138,14 +139,14 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id19,
         dateRange: [2010, 2011],
-        content: t(`timeline.list.${TIMELINE.Id19}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id19}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
     },
     {
         id: TIMELINE.Id20,
         dateRange: [2011, 2013],
-        content: t(`timeline.list.${TIMELINE.Id20}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id20}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
         video: { id: 'IeStuiaomis', width: 250, height: 200, thumbnail: yt_thumbnail },
@@ -153,14 +154,14 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id21,
         dateRange: [2013, 2014],
-        content: t(`timeline.list.${TIMELINE.Id21}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id21}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
     },
     {
         id: TIMELINE.Id22,
         dateRange: [2014, 2015],
-        content: t(`timeline.list.${TIMELINE.Id22}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id22}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
         image: getGallery(t)[TIMELINE.Id22],
@@ -168,14 +169,14 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id23,
         dateRange: [2015, 2015],
-        content: t(`timeline.list.${TIMELINE.Id23}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id23}`),
         position: TIMELINE_ITEM_POSITION.RIGHT,
         icon: faRoute,
     },
     {
         id: TIMELINE.Id24,
         dateRange: [2015, 2018],
-        content: t(`timeline.list.${TIMELINE.Id24}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id24}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
         image: getGallery(t)[TIMELINE.Id24],
@@ -183,14 +184,14 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id25,
         dateRange: [2018, 2018],
-        content: t(`timeline.list.${TIMELINE.Id25}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id25}`),
         position: TIMELINE_ITEM_POSITION.RIGHT,
         icon: faRoute,
     },
     {
         id: TIMELINE.Id26,
         dateRange: [2018, 2019],
-        content: t(`timeline.list.${TIMELINE.Id26}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id26}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
         image: getGallery(t)[TIMELINE.Id26],
@@ -198,14 +199,14 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id27,
         dateRange: [2019, 2019],
-        content: t(`timeline.list.${TIMELINE.Id27}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id27}`),
         position: TIMELINE_ITEM_POSITION.RIGHT,
         icon: faRoute,
     },
     {
         id: TIMELINE.Id28,
         dateRange: [2019, 2021],
-        content: t(`timeline.list.${TIMELINE.Id28}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id28}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
         image: getGallery(t)[TIMELINE.Id28],
@@ -213,14 +214,14 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id29,
         dateRange: [2021, 2021],
-        content: t(`timeline.list.${TIMELINE.Id29}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id29}`),
         position: TIMELINE_ITEM_POSITION.RIGHT,
         icon: faUmbrellaBeach,
     },
     {
         id: TIMELINE.Id30,
         dateRange: [2021, 2024],
-        content: t(`timeline.list.${TIMELINE.Id30}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id30}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
         image: getGallery(t)[TIMELINE.Id30],
@@ -228,28 +229,28 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id31,
         dateRange: [2024, 2026],
-        content: t(`timeline.list.${TIMELINE.Id31}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id31}`),
         informationType: TIMELINE_INFORMATION_TYPE.WORK,
         position: TIMELINE_ITEM_POSITION.RIGHT,
     },
     {
         id: TIMELINE.Id32,
         dateRange: [2010, 2010],
-        content: t(`timeline.list.${TIMELINE.Id32}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id32}`),
         position: TIMELINE_ITEM_POSITION.RIGHT,
         icon: faRoute,
     },
     {
         id: TIMELINE.Id33,
         dateRange: [2014, 2014],
-        content: t(`timeline.list.${TIMELINE.Id33}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id33}`),
         position: TIMELINE_ITEM_POSITION.RIGHT,
         icon: faWheelchair,
     },
     {
         id: TIMELINE.Id34,
         dateRange: [2011, 2012],
-        content: t(`timeline.list.${TIMELINE.Id34}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id34}`),
         informationType: TIMELINE_INFORMATION_TYPE.HOBBY,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 2,
@@ -257,7 +258,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id35,
         dateRange: [2019, 2023],
-        content: t(`timeline.list.${TIMELINE.Id35}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id35}`),
         informationType: TIMELINE_INFORMATION_TYPE.HOBBY,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 2,
@@ -265,7 +266,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id9,
         dateRange: [2021, 2022],
-        content: t(`timeline.list.${TIMELINE.Id9}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id9}`),
         informationType: TIMELINE_INFORMATION_TYPE.HOBBY,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 1,
@@ -274,7 +275,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id10,
         dateRange: [2022, 2024],
-        content: t(`timeline.list.${TIMELINE.Id10}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id10}`),
         informationType: TIMELINE_INFORMATION_TYPE.HOBBY,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 1,
@@ -283,7 +284,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id11,
         dateRange: [2023, 2024],
-        content: t(`timeline.list.${TIMELINE.Id11}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id11}`),
         informationType: TIMELINE_INFORMATION_TYPE.EDUCATION,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 2,
@@ -291,7 +292,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id36,
         dateRange: [1998, 2000],
-        content: t(`timeline.list.${TIMELINE.Id36}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id36}`),
         informationType: TIMELINE_INFORMATION_TYPE.HOBBY,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 1,
@@ -300,7 +301,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id37,
         dateRange: [2002, 2004],
-        content: t(`timeline.list.${TIMELINE.Id37}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id37}`),
         informationType: TIMELINE_INFORMATION_TYPE.HOBBY,
         position: TIMELINE_ITEM_POSITION.LEFT,
         level: 1,
@@ -309,7 +310,7 @@ export const getTimelineData = (t: TFunction): TTimelineItem[] => [
     {
         id: TIMELINE.Id38,
         dateRange: [2024, 2024],
-        content: t(`timeline.list.${TIMELINE.Id38}`, { returnObjects: true }),
+        content: translateObject<TTimelineItem['content']>(t, `timeline.list.${TIMELINE.Id38}`),
         position: TIMELINE_ITEM_POSITION.RIGHT,
         icon: faRoute,
     },

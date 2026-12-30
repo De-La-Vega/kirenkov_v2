@@ -1,3 +1,4 @@
+import type { TFunction } from 'i18next';
 import scrollToElement from 'scroll-to-element';
 
 /**
@@ -12,3 +13,6 @@ export function scrollTo (className: string): void {
         offset: 0,
     });
 }
+
+/** Reads a nested object or array from the translation files. */
+export const translateObject = <T>(t: TFunction, key: string): T => t(key, { returnObjects: true }) as T;
