@@ -8,6 +8,9 @@
 }
 
 body {
+    // Font Awesome 7 renders fixed-width icons by default
+    --fa-width: auto;
+
     margin: 0;
     font-family: $font-family-base;
     -webkit-font-smoothing: antialiased;
