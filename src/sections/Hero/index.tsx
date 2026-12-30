@@ -1,14 +1,12 @@
 import { useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import Typed from 'typed.js';
-import portrait from '../../assets/hero_preview_800x1000.webp';
-import portraitRetina from '../../assets/hero_previewRetina_1600x2000.webp';
-import portraitMobile from '../../assets/hero-mobile_preview_400x500.webp';
 import { Container } from '../../components/Container';
 import { FollowMe } from '../../components/FollowMe';
 import { WriteToMe } from '../../components/WriteToMe';
 import { SECTION } from '../../enums';
 import { translateObject } from '../../utils/translateObject';
+import { HeroPortrait } from './HeroPortrait';
 
 export const Hero = () => {
     const { t } = useTranslation();
@@ -43,18 +41,7 @@ export const Hero = () => {
                 </div>
 
                 <div className="max-md:relative max-md:flex-1 md:absolute md:top-0 md:right-0 md:h-full md:w-1/2">
-                    <picture>
-                        <source media="(min-width: 768px)" srcSet={`${portrait} 1x, ${portraitRetina} 2x`} />
-                        <img
-                            src={portrait}
-                            srcSet={`${portraitMobile} 1x, ${portrait} 2x`}
-                            alt={t('hero.alt')}
-                            width="800"
-                            height="1000"
-                            fetchPriority="high"
-                            className="absolute -right-[20px] bottom-0 h-auto max-h-screen w-auto max-w-[270px] sm:max-w-[450px] md:max-w-[500px] lg:max-w-[800px]"
-                        />
-                    </picture>
+                    <HeroPortrait />
 
                     <div className="flex h-full">
                         <div className="mt-[20vh] flex-1 bg-primary" />

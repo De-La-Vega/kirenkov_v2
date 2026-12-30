@@ -21,11 +21,8 @@
         <title>Vitaliy Kirenkov</title>
         <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 
-        <!-- The hero is rendered by the script, these let the browser fetch its assets right away -->
         <link rel="preload" as="font" type="font/woff2" href="/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2" crossorigin>
         <link rel="preload" as="font" type="font/woff2" href="/node_modules/@fontsource-variable/roboto/files/roboto-latin-wght-normal.woff2" crossorigin>
-        <link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(max-width: 767.98px)" href="/src/assets/hero_preview_800x1000.webp" imagesrcset="/src/assets/hero-mobile_preview_400x500.webp 1x, /src/assets/hero_preview_800x1000.webp 2x">
-        <link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(min-width: 768px)" href="/src/assets/hero_preview_800x1000.webp" imagesrcset="/src/assets/hero_preview_800x1000.webp 1x, /src/assets/hero_previewRetina_1600x2000.webp 2x">
         <script>
             const savedTheme = localStorage.getItem('app_theme') || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
             document.documentElement.setAttribute('data-theme', savedTheme);
@@ -46,7 +43,26 @@
     <body>
         <noscript><div><img src="https://mc.yandex.ru/watch/44566677" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
         <noscript>You need to enable JavaScript to run this app.</noscript>
-        <div id="root"></div>
+        <!-- Shown until React replaces it, so the portrait does not wait for the script. Keep in sync with src/sections/Hero -->
+        <div id="root">
+            <header class="relative h-screen min-h-[500px] overflow-hidden" data-hero-shell>
+                <div class="relative mx-auto h-full w-full px-[12px] max-md:flex max-md:flex-col sm:w-[540px] md:w-[720px] lg:w-[960px] xl:w-[1140px] 2xl:w-[1320px]">
+                    <div class="h-[32.2rem] shrink-0 md:hidden"></div>
+                    <div class="max-md:relative max-md:flex-1 md:absolute md:top-0 md:right-0 md:h-full md:w-1/2">
+                        <picture>
+                            <source media="(min-width: 768px)" type="image/avif" srcset="/src/assets/hero_preview_800x1000.avif 1x, /src/assets/hero_previewRetina_1600x2000.avif 2x">
+                            <source media="(min-width: 768px)" srcset="/src/assets/hero_preview_800x1000.webp 1x, /src/assets/hero_previewRetina_1600x2000.webp 2x">
+                            <source type="image/avif" srcset="/src/assets/hero-mobile_preview_400x500.avif 1x, /src/assets/hero_preview_800x1000.avif 2x">
+                            <img src="/src/assets/hero_preview_800x1000.webp" srcset="/src/assets/hero-mobile_preview_400x500.webp 1x, /src/assets/hero_preview_800x1000.webp 2x" alt="Vitaliy Kirenkov" width="800" height="1000" fetchpriority="high" class="absolute -right-[20px] bottom-0 h-auto max-h-screen w-auto max-w-[270px] sm:max-w-[450px] md:max-w-[500px] lg:max-w-[800px]">
+                        </picture>
+                        <div class="flex h-full">
+                            <div class="mt-[20vh] flex-1 bg-primary"></div>
+                            <div class="flex-1 bg-indigo"></div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+        </div>
         <script type="module" src="/src/index.tsx"></script>
     </body>
 </html>
