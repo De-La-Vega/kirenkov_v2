@@ -56,7 +56,14 @@ export const Card = ({
                     {label}
                 </span>
                 {isExternal && (
-                    <FontAwesomeIcon icon={faArrowUpRightFromSquare} className="ml-2 text-2xs text-text-secondary" />
+                    <>
+                        {'\u00a0'}
+                        {/* Centered on the capital letters of the title */}
+                        <FontAwesomeIcon
+                            icon={faArrowUpRightFromSquare}
+                            className="align-[0.23em]! text-2xs text-text-secondary"
+                        />
+                    </>
                 )}
             </Heading>
             {children}

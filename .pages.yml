@@ -227,7 +227,7 @@ content:
       - { name: gallery, component: captionedImages, label: Галерея }
 
   - name: publications
-    label: Интервью и публикации
+    label: В медиа
     type: collection
     path: src/content/publications
     format: json

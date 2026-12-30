@@ -14,7 +14,7 @@ export const Publications = () => {
     const items = useMemo(() => getPublicationsData(language), [language]);
 
     return (
-        <Section id={SECTION.PUBLICATIONS} title={t('publications.title')}>
+        <Section id={SECTION.PUBLICATIONS} title={t('publications.title')} kicker={t('kickers.publications')}>
             <ul className={CARD_GRID}>
                 {items.map(({ link, image, label, tags }) => (
                     <li key={link}>

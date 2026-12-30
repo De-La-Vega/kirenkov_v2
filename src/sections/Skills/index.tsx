@@ -22,7 +22,12 @@ export const Skills = () => {
     const activeItem = skills.find((item) => item.type === activeType);
 
     return (
-        <Section id={SECTION.SKILLS} title={t('navigation.skills')} className="bg-surface-1">
+        <Section
+            id={SECTION.SKILLS}
+            title={t('navigation.skills')}
+            kicker={t('kickers.skills')}
+            className="bg-surface-1"
+        >
             <div className="flex gap-[20px]" role="tablist">
                 {skills.map((item) => (
                     <SkillsTab

@@ -4,6 +4,13 @@
         "skills": "Skills",
         "portfolio": "Portfolio"
     },
+    "kickers": {
+        "timeline": "Work, education and hobbies",
+        "skills": "From code to leading teams",
+        "portfolio": "What it looks like in practice",
+        "articles": "Notes on work and people",
+        "publications": "Interviews and guest pieces"
+    },
     "hero": {
         "name": "Vitaliy \nKirenkov",
         "alt": "Vitaliy Kirenkov"
@@ -40,7 +47,7 @@
         }
     },
     "publications": {
-        "title": "Interviews and Publications",
+        "title": "In the media",
         "semanticDescriptions": {
             "link": "read more about this topic",
             "tags": "Tags related to the content"

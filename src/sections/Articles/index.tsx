@@ -15,7 +15,12 @@ export const Articles = () => {
     const articles = useMemo(() => getArticlesData(language).slice(0, LATEST_ARTICLES), [language]);
 
     return (
-        <Section id={SECTION.ARTICLES} title={t('articles.title')} className="bg-surface-1">
+        <Section
+            id={SECTION.ARTICLES}
+            title={t('articles.title')}
+            kicker={t('kickers.articles')}
+            className="bg-surface-1"
+        >
             <ul className={CARD_GRID}>
                 {articles.map(({ slug, link, image, label, tags, lang }) => (
                     <li key={slug}>
