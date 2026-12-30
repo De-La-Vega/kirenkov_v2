@@ -64,4 +64,6 @@ export const TIMELINE: TTimelineItem[] = [
     { id: 'timeline-id-30', from: 2021, to: 2024, side: SIDE.RIGHT, kind: KIND.WORK, hasImage: true },
     { id: 'timeline-id-38', from: 2024, to: 2024, side: SIDE.RIGHT, icon: faRoute },
     { id: 'timeline-id-31', from: 2024, to: 2026, side: SIDE.RIGHT, kind: KIND.WORK },
+    { id: 'timeline-id-39', from: 2026, to: 2026, side: SIDE.RIGHT, icon: faRoute },
+    { id: 'timeline-id-40', from: 2026, to: 'now', side: SIDE.RIGHT, kind: KIND.WORK, hasImage: true },
 ];
