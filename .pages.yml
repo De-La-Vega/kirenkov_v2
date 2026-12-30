@@ -48,6 +48,7 @@ components:
   video:
     label: Видео с YouTube
     type: object
+    collapsible: { collapsed: true, summary: 'Видео с YouTube {youtubeId}' }
     fields:
       - name: youtubeId
         label: ID видео

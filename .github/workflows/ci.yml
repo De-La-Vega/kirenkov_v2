@@ -20,3 +20,40 @@ jobs:
             - run: npm run build
             - run: npx playwright install --with-deps chromium
             - run: npm run test:e2e
+            - if: github.event_name == 'push'
+              uses: actions/upload-artifact@v7
+              with:
+                  name: build
+                  path: build
+                  retention-days: 1
+
+    # Publishes every change of main, including the ones saved in Pages CMS
+    deploy:
+        if: github.event_name == 'push'
+        needs: check
+        runs-on: ubuntu-latest
+        concurrency: deploy
+        permissions:
+            contents: write
+            pages: write
+        env:
+            GH_TOKEN: ${{ github.token }}
+        steps:
+            - uses: actions/download-artifact@v8
+              with:
+                  name: build
+                  path: build
+            - name: Push the build to gh-pages
+              run: |
+                  git clone --quiet --depth 1 --branch gh-pages "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" pages
+                  find pages -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+                  cp -R build/. pages/
+                  cd pages
+                  git add --all
+                  if git diff --cached --quiet; then echo "Nothing to publish"; exit 0; fi
+                  git config user.name "github-actions[bot]"
+                  git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+                  git commit --quiet --message "Deploy $GITHUB_SHA"
+                  git push --quiet
+                  # Pushes made with the workflow token may not start a Pages build on their own
+                  gh api --silent --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

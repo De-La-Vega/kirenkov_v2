@@ -1,7 +1,17 @@
 {
-    "positions": {
-        "en": ["Engineering Manager", "Technical Leader", "Youtuber", "Consultant"],
-        "ru": ["Руководитель Проектов", "Технический Руководитель", "Ютубер", "Консультант"]
-    },
-    "careerStart": 2007
+  "positions": {
+    "en": [
+      "Engineering Manager",
+      "Technical Leader",
+      "Youtuber",
+      "Consultant"
+    ],
+    "ru": [
+      "Руководитель Проектов",
+      "Технический Руководитель",
+      "Ютубер",
+      "Консультант"
+    ]
+  },
+  "careerStart": 2007
 }

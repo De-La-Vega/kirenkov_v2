@@ -43,7 +43,7 @@ changing styles, then build again and run `npm run test:visual`.
 ### Editing the content
 
 Use the admin panel at https://app.pagescms.org (sign in with GitHub), it is described in `.pages.yml`.
-Keep that file and `src/content/schema.ts` in step. The files can also be edited by hand:
+Keep that file and `src/content/schema.ts` in step. Every change of `main` is published after the checks pass. The files can also be edited by hand:
 
 All texts, dates and links live in `src/content/*.json`, both languages side by side:
 `{ "en": "Work", "ru": "Работа" }`. Interface labels stay in `src/locales`.

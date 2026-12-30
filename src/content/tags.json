@@ -1,198 +1,198 @@
 [
-    {
-        "id": "oil-gas",
-        "title": {
-            "en": "Oil & Gas",
-            "ru": "Нефтегаз"
-        }
-    },
-    {
-        "id": "geology",
-        "title": {
-            "en": "Geology",
-            "ru": "Геология"
-        }
-    },
-    {
-        "id": "ai",
-        "title": {
-            "en": "AI",
-            "ru": "ИИ"
-        }
-    },
-    {
-        "id": "optimization",
-        "title": {
-            "en": "Optimization",
-            "ru": "Оптимизация"
-        }
-    },
-    {
-        "id": "risk",
-        "title": {
-            "en": "Risk",
-            "ru": "Риск"
-        }
-    },
-    {
-        "id": "real-estate",
-        "title": {
-            "en": "Real Estate",
-            "ru": "Недвижимость"
-        }
-    },
-    {
-        "id": "analysis",
-        "title": {
-            "en": "Analysis",
-            "ru": "Анализ"
-        }
-    },
-    {
-        "id": "fashion",
-        "title": {
-            "en": "Fashion",
-            "ru": "Мода"
-        }
-    },
-    {
-        "id": "it",
-        "title": {
-            "en": "IT",
-            "ru": "IT"
-        }
-    },
-    {
-        "id": "strategy",
-        "title": {
-            "en": "Strategy",
-            "ru": "Стратегия"
-        }
-    },
-    {
-        "id": "banking",
-        "title": {
-            "en": "Banking",
-            "ru": "Банки"
-        }
-    },
-    {
-        "id": "transformation",
-        "title": {
-            "en": "Transformation",
-            "ru": "Цифровизация"
-        }
-    },
-    {
-        "id": "analytics",
-        "title": {
-            "en": "Analytics",
-            "ru": "Аналитика"
-        }
-    },
-    {
-        "id": "library",
-        "title": {
-            "en": "Library",
-            "ru": "Библиотека"
-        }
-    },
-    {
-        "id": "prototyping",
-        "title": {
-            "en": "Prototyping",
-            "ru": "Прототипирование"
-        }
-    },
-    {
-        "id": "smes",
-        "title": {
-            "en": "SMEs",
-            "ru": "SMEs"
-        }
-    },
-    {
-        "id": "digitalization",
-        "title": {
-            "en": "Digitalization",
-            "ru": "Цифровизация"
-        }
-    },
-    {
-        "id": "freelance",
-        "title": {
-            "en": "Freelance",
-            "ru": "Фриланс"
-        }
-    },
-    {
-        "id": "web-development",
-        "title": {
-            "en": "Web Development",
-            "ru": "Веб-разработка"
-        }
-    },
-    {
-        "id": "management",
-        "title": {
-            "en": "Management",
-            "ru": "Менеджмент"
-        }
-    },
-    {
-        "id": "productivity",
-        "title": {
-            "en": "Productivity",
-            "ru": "Продуктивность"
-        }
-    },
-    {
-        "id": "publication",
-        "title": {
-            "en": "Publication",
-            "ru": "Публикация"
-        }
-    },
-    {
-        "id": "development",
-        "title": {
-            "en": "Development",
-            "ru": "Разработка"
-        }
-    },
-    {
-        "id": "ui",
-        "title": {
-            "en": "UI",
-            "ru": "UI"
-        }
-    },
-    {
-        "id": "article",
-        "title": {
-            "en": "Article",
-            "ru": "Статья"
-        }
-    },
-    {
-        "id": "consulting",
-        "title": {
-            "en": "Consulting",
-            "ru": "Консалтинг"
-        }
-    },
-    {
-        "id": "interview",
-        "title": {
-            "en": "Interview",
-            "ru": "Интервью"
-        }
-    },
-    {
-        "id": "blogging",
-        "title": {
-            "en": "Blogging",
-            "ru": "Блоггинг"
-        }
+  {
+    "id": "oil-gas",
+    "title": {
+      "en": "Oil & Gas",
+      "ru": "Нефтегаз"
     }
+  },
+  {
+    "id": "geology",
+    "title": {
+      "en": "Geology",
+      "ru": "Геология"
+    }
+  },
+  {
+    "id": "ai",
+    "title": {
+      "en": "AI",
+      "ru": "ИИ"
+    }
+  },
+  {
+    "id": "optimization",
+    "title": {
+      "en": "Optimization",
+      "ru": "Оптимизация"
+    }
+  },
+  {
+    "id": "risk",
+    "title": {
+      "en": "Risk",
+      "ru": "Риск"
+    }
+  },
+  {
+    "id": "real-estate",
+    "title": {
+      "en": "Real Estate",
+      "ru": "Недвижимость"
+    }
+  },
+  {
+    "id": "analysis",
+    "title": {
+      "en": "Analysis",
+      "ru": "Анализ"
+    }
+  },
+  {
+    "id": "fashion",
+    "title": {
+      "en": "Fashion",
+      "ru": "Мода"
+    }
+  },
+  {
+    "id": "it",
+    "title": {
+      "en": "IT",
+      "ru": "IT"
+    }
+  },
+  {
+    "id": "strategy",
+    "title": {
+      "en": "Strategy",
+      "ru": "Стратегия"
+    }
+  },
+  {
+    "id": "banking",
+    "title": {
+      "en": "Banking",
+      "ru": "Банки"
+    }
+  },
+  {
+    "id": "transformation",
+    "title": {
+      "en": "Transformation",
+      "ru": "Цифровизация"
+    }
+  },
+  {
+    "id": "analytics",
+    "title": {
+      "en": "Analytics",
+      "ru": "Аналитика"
+    }
+  },
+  {
+    "id": "library",
+    "title": {
+      "en": "Library",
+      "ru": "Библиотека"
+    }
+  },
+  {
+    "id": "prototyping",
+    "title": {
+      "en": "Prototyping",
+      "ru": "Прототипирование"
+    }
+  },
+  {
+    "id": "smes",
+    "title": {
+      "en": "SMEs",
+      "ru": "SMEs"
+    }
+  },
+  {
+    "id": "digitalization",
+    "title": {
+      "en": "Digitalization",
+      "ru": "Цифровизация"
+    }
+  },
+  {
+    "id": "freelance",
+    "title": {
+      "en": "Freelance",
+      "ru": "Фриланс"
+    }
+  },
+  {
+    "id": "web-development",
+    "title": {
+      "en": "Web Development",
+      "ru": "Веб-разработка"
+    }
+  },
+  {
+    "id": "management",
+    "title": {
+      "en": "Management",
+      "ru": "Менеджмент"
+    }
+  },
+  {
+    "id": "productivity",
+    "title": {
+      "en": "Productivity",
+      "ru": "Продуктивность"
+    }
+  },
+  {
+    "id": "publication",
+    "title": {
+      "en": "Publication",
+      "ru": "Публикация"
+    }
+  },
+  {
+    "id": "development",
+    "title": {
+      "en": "Development",
+      "ru": "Разработка"
+    }
+  },
+  {
+    "id": "ui",
+    "title": {
+      "en": "UI",
+      "ru": "UI"
+    }
+  },
+  {
+    "id": "article",
+    "title": {
+      "en": "Article",
+      "ru": "Статья"
+    }
+  },
+  {
+    "id": "consulting",
+    "title": {
+      "en": "Consulting",
+      "ru": "Консалтинг"
+    }
+  },
+  {
+    "id": "interview",
+    "title": {
+      "en": "Interview",
+      "ru": "Интервью"
+    }
+  },
+  {
+    "id": "blogging",
+    "title": {
+      "en": "Blogging",
+      "ru": "Блоггинг"
+    }
+  }
 ]
