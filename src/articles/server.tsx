@@ -14,6 +14,7 @@ import { ArticlePage } from './ArticlePage';
 import { createRss, createSitemap } from './feeds';
 import { Layout } from './Layout';
 import { renderMarkdown } from './markdown';
+import { Translated } from './Translated';
 
 export type TPage = { path: string; lang: string; head: string; body: string };
 
@@ -33,12 +34,14 @@ const previews = import.meta.glob<string>('../media/articles/*.{webp,jpg,jpeg,pn
 });
 
 const russian = createI18n(LANGUAGE.RU);
-/** Picks the language of the list before the first paint, see src/i18n.ts */
+/** Picks the language of the visitor before the first paint, see src/i18n.ts */
 const APPLY_LANGUAGE = `
-if (/^ru\\b/i.test(localStorage.getItem('${LOCAL_STORAGE_KEY.APP_LANGUAGE}') || navigator.language)) {
-    document.documentElement.lang = 'ru';
+document.documentElement.lang =
+    /^ru\\b/i.test(localStorage.getItem('${LOCAL_STORAGE_KEY.APP_LANGUAGE}') || navigator.language) ? 'ru' : 'en';
+`;
+const APPLY_LIST_TITLE = `
+if (document.documentElement.lang === 'ru')
     document.title = '${russian.t('articles.title')} | ${russian.t('hero.alt')}';
-}
 `;
 
 const toAbsolute = (path: string) => new URL(path, SITE_URL).href;
@@ -61,6 +64,10 @@ const Head = ({ title, description, url, image, children }: THead) => (
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
+        <script
+            // biome-ignore lint/security/noDangerouslySetInnerHtml: a constant
+            dangerouslySetInnerHTML={{ __html: APPLY_LANGUAGE }}
+        />
         {children}
     </>
 );
@@ -77,13 +84,6 @@ const getStructuredData = ({ title, description, date, lang, slug }: TArticleRec
         mainEntityOfPage: getUrl(slug),
         author: { '@type': 'Person', name: AUTHOR, url: `${SITE_URL}/` },
     }).replaceAll('<', '\\u003c');
-
-const Main = ({ children }: { children: ReactNode }) => (
-    <main>
-        {children}
-        <Footer />
-    </main>
-);
 
 const getArticlePage = (record: TArticleRecord): TPage => {
     const { slug, lang, title, description, date, cover, tags } = record;
@@ -116,12 +116,16 @@ const getArticlePage = (record: TArticleRecord): TPage => {
         body: renderToStaticMarkup(
             <I18nextProvider i18n={createI18n(lang)}>
                 <Layout>
-                    <Main>
+                    <main>
                         <ArticlePage
                             article={article}
+                            tagIds={tags}
                             html={renderMarkdown(bodies[`../content/articles/${slug}.md`])}
                         />
-                    </Main>
+                        <Translated>
+                            <Footer />
+                        </Translated>
+                    </main>
                 </Layout>
             </I18nextProvider>,
         ),
@@ -144,22 +148,19 @@ const getListPage = (): TPage => {
                 <meta property="og:type" content="website" />
                 <script
                     // biome-ignore lint/security/noDangerouslySetInnerHtml: a constant
-                    dangerouslySetInnerHTML={{ __html: APPLY_LANGUAGE }}
+                    dangerouslySetInnerHTML={{ __html: APPLY_LIST_TITLE }}
                 />
             </Head>,
         ),
         body: renderToStaticMarkup(
             <I18nextProvider i18n={createI18n(LANGUAGE.EN)}>
                 <Layout>
-                    {Object.values(LANGUAGE).map((language) => (
-                        <I18nextProvider key={language} i18n={createI18n(language)}>
-                            <div lang={language} data-language={language}>
-                                <Main>
-                                    <ArticleList />
-                                </Main>
-                            </div>
-                        </I18nextProvider>
-                    ))}
+                    <main>
+                        <Translated>
+                            <ArticleList />
+                            <Footer />
+                        </Translated>
+                    </main>
                 </Layout>
             </I18nextProvider>,
         ),

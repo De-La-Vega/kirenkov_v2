@@ -7,7 +7,7 @@ import { Logo } from '../../components/Logo';
 import { SECTION } from '../../enums';
 
 export const ROUND_BUTTON =
-    'flex items-center justify-center rounded-full border-2 border-primary bg-button text-md text-white transition-all hover:text-primary';
+    'flex items-center justify-center rounded-full border-2 border-primary bg-button text-md text-white transition-colors hover:text-primary';
 
 type TProps = {
     homeUrl?: string;
@@ -33,7 +33,10 @@ export const NavigationBar = ({ homeUrl = '', isOpen = false, onOpen }: TProps) 
                 type="button"
                 aria-label={t('a11y.openNavigation')}
                 aria-expanded={isOpen}
-                className={classNames(ROUND_BUTTON, 'fixed top-10 right-10 z-10 size-[50px]')}
+                className={classNames(
+                    ROUND_BUTTON,
+                    'fixed top-10 right-[calc(--spacing(10)+var(--scrollbar-width))] z-10 size-[50px]',
+                )}
                 onClick={onOpen}
             >
                 <FontAwesomeIcon icon={faBars} />

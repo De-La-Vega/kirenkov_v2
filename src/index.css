@@ -107,6 +107,9 @@
     --accent-blogging: #d64933;
     --accent-consulting: #9f87af;
 
+    /* Width of the scrollbar while the open menu hides it */
+    --scrollbar-width: 0px;
+
     /* Font Awesome 7 renders fixed-width icons by default */
     --fa-width: auto;
 }
@@ -149,6 +152,7 @@
     }
 
     body {
+        padding-right: var(--scrollbar-width);
         color: var(--text);
         background-color: var(--surface-0);
         -webkit-font-smoothing: antialiased;

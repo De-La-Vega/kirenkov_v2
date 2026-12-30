@@ -65,7 +65,8 @@ it into a static page `/articles/<slug>/` with its own meta tags and adds it to 
 in `article.html`.
 
 - `slug` is the address and the file name. Do not change it after publishing.
-- `lang` is `en` or `ru`. An article has one language and is shown to everyone. A translation is a separate file with
+- `lang` is `en` or `ru`. An article has one language and is shown to everyone, the menu and the footer
+  around it follow the visitor. A translation is a separate file with
   `translationOf: <slug of the original>`, then visitors see the version in their language.
 - `cover` goes to `src/media/articles`, 1200 × 675. The picture for link previews is cut out of it.
 - Without `published: true` the article stays off the site, but the file is still visible in this public repository.

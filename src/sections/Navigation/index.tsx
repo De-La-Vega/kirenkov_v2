@@ -22,10 +22,9 @@ const LINKS = [
 type TProps = {
     /** Address of the page with the sections, empty on that page itself */
     homeUrl?: string;
-    hasLanguageSwitcher?: boolean;
 };
 
-export const Navigation = ({ homeUrl = '', hasLanguageSwitcher = true }: TProps) => {
+export const Navigation = ({ homeUrl = '' }: TProps) => {
     const { t } = useTranslation();
     const [isOpen, setIsOpen] = useState(false);
     const close = () => setIsOpen(false);
@@ -37,15 +36,15 @@ export const Navigation = ({ homeUrl = '', hasLanguageSwitcher = true }: TProps)
             if (event.key === 'Escape') setIsOpen(false);
         };
 
-        // Lock the page scroll and compensate for the disappeared scrollbar
-        const { style } = document.body;
-        style.paddingRight = `${window.innerWidth - document.documentElement.clientWidth}px`;
-        style.overflow = 'hidden';
+        // Lock the page scroll. The content and the fixed elements make up for the disappeared scrollbar, see index.css
+        const root = document.documentElement;
+        root.style.setProperty('--scrollbar-width', `${window.innerWidth - root.clientWidth}px`);
+        document.body.style.overflow = 'hidden';
         document.addEventListener('keydown', handleKeyDown);
 
         return () => {
-            style.paddingRight = '';
-            style.overflow = '';
+            root.style.removeProperty('--scrollbar-width');
+            document.body.style.overflow = '';
             document.removeEventListener('keydown', handleKeyDown);
         };
     }, [isOpen]);
@@ -54,7 +53,10 @@ export const Navigation = ({ homeUrl = '', hasLanguageSwitcher = true }: TProps)
         <>
             <NavigationBar homeUrl={homeUrl} isOpen={isOpen} onOpen={() => setIsOpen(true)} />
 
+            {/* For the mouse and touch only, the keyboard has Escape and the close button */}
             <div
+                aria-hidden="true"
+                onClick={close}
                 className={classNames(
                     'fixed inset-0 z-10 bg-ink transition-[opacity,visibility]',
                     isOpen ? 'opacity-70' : 'invisible opacity-0',
@@ -101,7 +103,7 @@ export const Navigation = ({ homeUrl = '', hasLanguageSwitcher = true }: TProps)
                 </ul>
 
                 <div className="mt-auto flex justify-between gap-4">
-                    {hasLanguageSwitcher && <LanguageSwitcher />}
+                    <LanguageSwitcher />
                     <ThemeSwitcher />
                 </div>
             </nav>

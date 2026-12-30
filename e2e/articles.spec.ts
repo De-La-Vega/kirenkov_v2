@@ -65,15 +65,21 @@ test('opens an article from the home page and returns to a section', async ({ pa
     await expect(page.getByRole('heading', { name: 'Portfolio', level: 2 })).toBeInViewport();
 });
 
-test('shows the list in the language of the visitor and an article in its own', async ({ page }) => {
+test('shows the pages in the language of the visitor and the text of an article in its own', async ({ page }) => {
     await preparePage(page, { app_language: 'ru' });
     await page.goto('/articles/');
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Статьи');
     await expect(page).toHaveTitle('Статьи | Виталий Киренков');
 
     await page.getByRole('link', { name: TITLE }).click();
-    await expect(page.getByRole('button', { name: 'Open navigation' })).toBeVisible();
-    await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveAttribute('lang', 'en');
+    await expect(page.getByRole('link', { name: 'Все статьи' })).toBeVisible();
+
+    await page.getByRole('button', { name: 'Открыть меню' }).click();
+    await page.getByRole('button', { name: 'EN' }).click();
+    await expect(page.getByRole('link', { name: 'All articles' })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Все статьи' })).toBeHidden();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(TITLE);
 });
 
 test('the list has the language of the visitor before the script loads and can be switched', async ({ page }) => {

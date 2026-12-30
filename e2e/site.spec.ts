@@ -26,6 +26,14 @@ test('closes the navigation with Escape', async ({ page }) => {
     await expect(page.getByRole('navigation')).not.toBeInViewport();
 });
 
+test('closes the navigation with a click outside of it', async ({ page }) => {
+    await page.getByRole('button', { name: 'Open navigation' }).click();
+    await expect(page.getByRole('navigation')).toBeInViewport({ ratio: 1 });
+
+    await page.mouse.click(20, 400);
+    await expect(page.getByRole('navigation')).not.toBeInViewport();
+});
+
 test('switches and remembers the language and the theme', async ({ page }) => {
     const html = page.locator('html');
     await page.getByRole('button', { name: 'Open navigation' }).click();
