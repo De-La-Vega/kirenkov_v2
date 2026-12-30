@@ -16,6 +16,8 @@ This spring, an epiphany struck: I wasn’t purely an engineer anymore. Certific
 
 Several organizations, including ScrumAlliance, Scrum.org, PMI, and Axelos, offer varied certifications. While designations like Team Lead, Project Lead, and Scrum Master often intertwine, they can differ by location, organization, and methodology. I've categorized them into Leadership, Scrum Master, Agile, and Coach to mirror the distinctions made by these certifying bodies.
 
+The full map, with a link to almost every certification: [Leadership Certifications (PDF)](/files/leadership-certifications.pdf).
+
 Beyond traditional leadership roles, understanding overarching business processes and service management is vital. Six Sigma, emphasizing near-perfect quality and business process enhancement, provides a structured approach to excellence. Meanwhile, ITIL 4 offers an adaptable framework to manage services in our digital era, optimizing technologies to co-create value and drive digital transformation.
 
 In wrapping up, I'd say you don't need to bag every certification out there. But they are invaluable learning milestones. Plus, who doesn't like flaunting those cool badges?
