@@ -39,11 +39,7 @@ export const Card = ({
     const { t } = useTranslation();
 
     return (
-        <a
-            href={link}
-            {...(isExternal && { target: '_blank', rel: 'noreferrer' })}
-            className="block transition-all hover:text-text-secondary"
-        >
+        <a href={link} {...(isExternal && { target: '_blank', rel: 'noreferrer' })} className="group/card block">
             <div
                 className={classNames(
                     'group mb-2 overflow-hidden rounded-[4px] bg-surface-2 shadow-[0_0_20px_0_#0000ff10]',
@@ -54,7 +50,9 @@ export const Card = ({
             </div>
             <Badges list={lang ? [lang, ...tags] : tags} />
             <Heading lang={lang} className="mt-4 text-md leading-normal font-semibold">
-                {label}
+                <span className="decoration-primary decoration-2 underline-offset-4 group-hover/card:underline">
+                    {label}
+                </span>
             </Heading>
             {children}
             <span className="sr-only">{t('viewsAndIdeas.semanticDescriptions.link')}</span>

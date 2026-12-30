@@ -7,9 +7,8 @@ tags: ["product", "backlog"]
 description: "Some decisions cost more in the backlog than they would cost to test."
 cover: /media/articles/a-parked-idea-in-the-backlog-isnt-free.jpg
 published: true
-original:
-  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7531281081359228928/
 crossposts:
+  linkedin: { url: https://www.linkedin.com/feed/update/urn:li:activity:7531281081359228928/ }
   devto: { url: https://dev.to/vitaliy_kirenkov/a-parked-idea-in-the-backlog-isnt-free-1kan, publishes: 2027-01-13 }
   medium: { url: https://vitaliy-kirenkov.medium.com/87be3abfd648, publishes: 2027-01-13 }
 ---

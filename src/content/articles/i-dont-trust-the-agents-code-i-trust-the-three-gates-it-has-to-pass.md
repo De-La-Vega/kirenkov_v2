@@ -7,9 +7,8 @@ tags: ["ai-agents", "code-quality", "ci"]
 description: "People ask me how I can trust code that an agent wrote. I don't. I trust the gates it has to pass."
 cover: /media/articles/i-dont-trust-the-agents-code-i-trust-the-three-gates-it-has-to-pass.jpg
 published: true
-original:
-  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7513704745002483713/
 crossposts:
+  linkedin: { url: https://www.linkedin.com/feed/update/urn:li:activity:7513704745002483713/ }
   devto: { url: https://dev.to/vitaliy_kirenkov/i-dont-trust-the-agents-code-i-trust-the-three-gates-it-has-to-pass-4k2c, publishes: 2026-12-28 }
   medium: { url: https://vitaliy-kirenkov.medium.com/4ad52c4d0f06, publishes: 2026-12-28 }
 ---

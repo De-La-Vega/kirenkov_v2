@@ -7,9 +7,8 @@ tags: ["ai-agents", "prototyping"]
 description: "AI made prototypes cheap. It did not make products cheap."
 cover: /media/articles/ai-built-the-prototype-ai-rebuilt-it-i-held-the-plan.jpg
 published: true
-original:
-  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7526208172412551169/
 crossposts:
+  linkedin: { url: https://www.linkedin.com/feed/update/urn:li:activity:7526208172412551169/ }
   devto: { url: https://dev.to/vitaliy_kirenkov/ai-built-the-prototype-ai-rebuilt-it-i-held-the-plan-36cc, publishes: 2027-01-08 }
   medium: { url: https://vitaliy-kirenkov.medium.com/b29f57cfd9a3, publishes: 2027-01-08 }
 ---

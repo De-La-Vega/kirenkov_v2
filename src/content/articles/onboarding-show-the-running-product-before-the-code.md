@@ -7,9 +7,8 @@ tags: ["onboarding", "leadership"]
 description: "Before a new engineer sees any code, I think they need to understand the product: why it exists, what is already built and where it is heading."
 cover: /media/articles/onboarding-show-the-running-product-before-the-code.jpg
 published: true
-original:
-  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7528743819173928960/
 crossposts:
+  linkedin: { url: https://www.linkedin.com/feed/update/urn:li:activity:7528743819173928960/ }
   devto: { url: https://dev.to/vitaliy_kirenkov/onboarding-show-the-running-product-before-the-code-j1f, publishes: 2027-01-11 }
   medium: { url: https://vitaliy-kirenkov.medium.com/740b766bdcb5, publishes: 2027-01-11 }
 ---

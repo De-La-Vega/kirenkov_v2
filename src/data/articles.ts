@@ -38,7 +38,6 @@ export const getArticle = (record: TArticleRecord, language: LANGUAGE): TArticle
     description: record.description,
     image: getImage(record.cover, record.title),
     tags: getTags(record.tags, language),
-    linkedin: record.original?.linkedin || undefined,
 });
 
 export const getArticlesData = (language: LANGUAGE): TArticle[] =>

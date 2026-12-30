@@ -7,9 +7,8 @@ tags: ["management", "leadership"]
 description: "For two years I was a project manager, a team lead and a developer at the same time. People assume those roles must have collided every week."
 cover: /media/articles/the-manager-who-writes-code-one-rule-that-kept-the-roles-from-colliding.jpg
 published: true
-original:
-  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7523670542462255106/
 crossposts:
+  linkedin: { url: https://www.linkedin.com/feed/update/urn:li:activity:7523670542462255106/ }
   devto: { url: https://dev.to/vitaliy_kirenkov/the-manager-who-writes-code-one-rule-that-kept-the-roles-from-colliding-4op8, publishes: 2027-01-06 }
   medium: { url: https://vitaliy-kirenkov.medium.com/7d36c49b9979, publishes: 2027-01-06 }
 ---

@@ -47,8 +47,10 @@ export const articles = (): Plugin[] => {
                 if (!ARTICLE.test(path)) return;
 
                 const { meta, body } = parseArticle(await readFile(path, 'utf8'));
-                // Keep the drafts out of the published scripts
-                const isHidden = config.command === 'build' && !meta.published;
+                const isBuild = config.command === 'build';
+                // Keep the drafts and the links to the copies out of the published scripts
+                const isHidden = isBuild && !meta.published;
+                if (isBuild) delete meta.crossposts;
                 const value = isHidden ? null : query?.split('&').includes('body') ? body : meta;
 
                 return { code: `export default ${JSON.stringify(value)};`, moduleType: 'js' };

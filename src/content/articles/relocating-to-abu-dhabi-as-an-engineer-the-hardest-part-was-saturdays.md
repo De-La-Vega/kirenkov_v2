@@ -7,9 +7,8 @@ tags: ["relocation", "career"]
 description: "Nobody told me the hardest part of relocating would be Saturdays."
 cover: /media/articles/relocating-to-abu-dhabi-as-an-engineer-the-hardest-part-was-saturdays.jpg
 published: true
-original:
-  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7521134522432651265/
 crossposts:
+  linkedin: { url: https://www.linkedin.com/feed/update/urn:li:activity:7521134522432651265/ }
   devto: { url: https://dev.to/vitaliy_kirenkov/relocating-to-abu-dhabi-as-an-engineer-the-hardest-part-was-saturdays-3l23, publishes: 2027-01-04 }
   medium: { url: https://vitaliy-kirenkov.medium.com/d536cbb28986, publishes: 2027-01-04 }
 ---

@@ -7,9 +7,8 @@ tags: ["estimation", "project-management"]
 description: "When tickets close in hours and the board keeps moving, story points start to look like a waste of time. It is tempting to think estimation is dead."
 cover: /media/articles/estimates-lie-at-first-keep-them-anyway.jpg
 published: true
-original:
-  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7516060670711230465/
 crossposts:
+  linkedin: { url: https://www.linkedin.com/feed/update/urn:li:activity:7516060670711230465/ }
   devto: { url: https://dev.to/vitaliy_kirenkov/estimates-lie-at-first-keep-them-anyway-d57, publishes: 2026-12-30 }
   medium: { url: https://vitaliy-kirenkov.medium.com/8521873c2bad, publishes: 2026-12-30 }
 ---

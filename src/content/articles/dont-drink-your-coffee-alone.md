@@ -7,9 +7,8 @@ tags: ["teams", "culture"]
 description: "When I moved to Abu Dhabi, I expected to work with people from all over the world. The first colleague I met turned out to be from my own city."
 cover: /media/articles/dont-drink-your-coffee-alone.jpg
 published: true
-original:
-  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7538890817315246080/
 crossposts:
+  linkedin: { url: https://www.linkedin.com/feed/update/urn:li:activity:7538890817315246080/ }
   devto: { url: https://dev.to/vitaliy_kirenkov/dont-drink-your-coffee-alone-16ce, publishes: 2027-01-20 }
   medium: { url: https://vitaliy-kirenkov.medium.com/3cb29a6e81ee, publishes: 2027-01-20 }
 ---

@@ -7,9 +7,8 @@ tags: ["communication", "career"]
 description: "Some years ago I spent my evenings cutting the word \"um\" out of my own voice."
 cover: /media/articles/83-videos-taught-me-to-speak.jpg
 published: true
-original:
-  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7536354059172249600/
 crossposts:
+  linkedin: { url: https://www.linkedin.com/feed/update/urn:li:activity:7536354059172249600/ }
   devto: { url: https://dev.to/vitaliy_kirenkov/83-videos-taught-me-to-speak-5834, publishes: 2027-01-18 }
   medium: { url: https://vitaliy-kirenkov.medium.com/a8223e5ef2b8, publishes: 2027-01-18 }
 ---

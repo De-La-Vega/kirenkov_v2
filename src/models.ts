@@ -81,7 +81,6 @@ export type TArticle = {
     description: string;
     image: TImage;
     tags: string[];
-    linkedin?: string;
 };
 
 export type TImageFile = {

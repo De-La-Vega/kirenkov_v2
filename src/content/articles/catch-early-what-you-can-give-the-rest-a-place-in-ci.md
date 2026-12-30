@@ -7,9 +7,8 @@ tags: ["ci", "code-quality", "testing"]
 description: "I stopped asking whether a piece of code is good. I ask what kinds of mistakes can get through, and what stops each one."
 cover: /media/articles/catch-early-what-you-can-give-the-rest-a-place-in-ci.jpg
 published: true
-original:
-  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7518597482478600193/
 crossposts:
+  linkedin: { url: https://www.linkedin.com/feed/update/urn:li:activity:7518597482478600193/ }
   devto: { url: https://dev.to/vitaliy_kirenkov/catch-early-what-you-can-give-the-rest-a-place-in-ci-225d, publishes: 2027-01-01 }
   medium: { url: https://vitaliy-kirenkov.medium.com/06eeea1785c3, publishes: 2027-01-01 }
 ---

@@ -7,9 +7,8 @@ tags: ["mentorship", "management"]
 description: "My move from engineering into management came at a difficult time. In 2020, a couple of months into the pandemic, I was assigned to my first project purely as a project manager."
 cover: /media/articles/a-mentor-who-asked-instead-of-answering.jpg
 published: true
-original:
-  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7543964255092654080/
 crossposts:
+  linkedin: { url: https://www.linkedin.com/feed/update/urn:li:activity:7543964255092654080/ }
   devto: { url: https://dev.to/vitaliy_kirenkov/a-mentor-who-asked-instead-of-answering-100a, publishes: 2027-01-25 }
   medium: { url: https://vitaliy-kirenkov.medium.com/97c594b96cc2, publishes: 2027-01-25 }
 ---

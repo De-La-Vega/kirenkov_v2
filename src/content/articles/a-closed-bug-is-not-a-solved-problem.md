@@ -7,9 +7,8 @@ tags: ["qa", "bugs", "process"]
 description: "Every bug ticket gets closed eventually. A fair share of them come back."
 cover: /media/articles/a-closed-bug-is-not-a-solved-problem.jpg
 published: true
-original:
-  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7541427389453692929/
 crossposts:
+  linkedin: { url: https://www.linkedin.com/feed/update/urn:li:activity:7541427389453692929/ }
   devto: { url: https://dev.to/vitaliy_kirenkov/a-closed-bug-is-not-a-solved-problem-2673, publishes: 2027-01-22 }
   medium: { url: https://vitaliy-kirenkov.medium.com/9a2a35e915b2, publishes: 2027-01-22 }
 ---

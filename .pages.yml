@@ -314,11 +314,6 @@ content:
         description: Заполни только у перевода, выбери исходную статью
         type: reference
         options: { collection: articles, value: '{fields.slug}', label: '{fields.title}', search: 'fields.title,fields.slug' }
-      - name: original
-        label: Первая публикация
-        type: object
-        fields:
-          - { name: linkedin, label: Ссылка на пост в LinkedIn, type: string }
 
   - name: tags
     label: Теги

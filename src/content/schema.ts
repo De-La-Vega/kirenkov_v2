@@ -112,9 +112,10 @@ export const articleSchema = z.strictObject({
     published: z.boolean().nullish(),
     /** Slug of the same article in the other language */
     translationOf: z.string().nullish(),
-    original: z.strictObject({ linkedin: z.url().or(z.literal('')).nullish() }).nullish(),
-    /** Copies on other platforms, not shown on the site */
-    crossposts: z.strictObject({ devto: crosspost.nullish(), medium: crosspost.nullish() }).nullish(),
+    /** Copies on other platforms, not shown on the site: the site is the original */
+    crossposts: z
+        .strictObject({ linkedin: crosspost.nullish(), devto: crosspost.nullish(), medium: crosspost.nullish() })
+        .nullish(),
 });
 
 export type TArticleRecord = z.infer<typeof articleSchema>;

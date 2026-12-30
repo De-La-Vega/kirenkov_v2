@@ -91,7 +91,7 @@ export const Navigation = ({ homeUrl = '', hasLanguageSwitcher = true }: TProps)
                             <a
                                 href={`${homeUrl}#${section}`}
                                 onClick={close}
-                                className="block p-4 text-md transition-all hover:bg-surface-0"
+                                className="block p-4 text-md transition-all hover:bg-primary hover:text-ink"
                             >
                                 {t(labelKey)}
                             </a>

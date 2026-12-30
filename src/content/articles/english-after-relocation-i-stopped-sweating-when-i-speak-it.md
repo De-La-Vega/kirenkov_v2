@@ -7,9 +7,8 @@ tags: ["career", "english"]
 description: "I moved to Abu Dhabi with two expectations about my English: that it would improve by itself, and that it might not be enough."
 cover: /media/articles/english-after-relocation-i-stopped-sweating-when-i-speak-it.jpg
 published: true
-original:
-  linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7533817466460946434/
 crossposts:
+  linkedin: { url: https://www.linkedin.com/feed/update/urn:li:activity:7533817466460946434/ }
   devto: { url: https://dev.to/vitaliy_kirenkov/english-after-relocation-i-stopped-sweating-when-i-speak-it-a17, publishes: 2027-01-15 }
   medium: { url: https://vitaliy-kirenkov.medium.com/ac6012a666d5, publishes: 2027-01-15 }
 ---

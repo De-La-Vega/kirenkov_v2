@@ -9,12 +9,13 @@ import type { TArticle } from '../models';
 /** Content of /articles/<slug>/, only rendered to static HTML. */
 export const ArticlePage = ({ article, html }: { article: TArticle; html: string }) => {
     const { t } = useTranslation();
-    const { label, date, lang, tags, image, linkedin } = article;
+    const { label, date, lang, tags, image } = article;
 
     return (
-        <article className="pt-35 pb-15">
+        <article className="pt-30 pb-15">
             <Container>
-                <div className="mx-auto max-w-[46rem]">
+                {/* A solid sheet above the noise of the page, long texts are hard to read through it */}
+                <div className="relative z-9 mx-auto max-w-[56rem] rounded-[4px] bg-sheet px-5 py-8 max-sm:-mx-[12px] md:px-20 md:py-14">
                     <p className="mb-8 text-sm">
                         <a href={ARTICLES_URL} className="link-underline">
                             {t('articles.all')}
@@ -39,14 +40,6 @@ export const ArticlePage = ({ article, html }: { article: TArticle; html: string
 
                     {/* biome-ignore lint/security/noDangerouslySetInnerHtml: the text comes from this repository */}
                     <div className="article-body" dangerouslySetInnerHTML={{ __html: html }} />
-
-                    {linkedin && (
-                        <p className="mt-10 border-t border-primary pt-5 text-sm">
-                            <a href={linkedin} target="_blank" rel="noreferrer" className="link-underline">
-                                {t('articles.original')}
-                            </a>
-                        </p>
-                    )}
                 </div>
             </Container>
         </article>
