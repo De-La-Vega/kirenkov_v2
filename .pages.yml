@@ -324,7 +324,7 @@ content:
     fields:
       - name: id
         label: ID
-        description: Уникальный, латиницей. На него ссылаются проекты и идеи
+        description: Уникальный, латиницей. На него ссылаются проекты, статьи и материалы в медиа
         type: string
         required: true
         pattern: { regex: '^[a-z0-9-]+$', message: 'Только латиница в нижнем регистре, цифры и дефис' }
