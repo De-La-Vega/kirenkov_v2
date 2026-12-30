@@ -11,7 +11,7 @@ type TProps = {
     sizes?: string;
 };
 
-/** Preview picture. The parent must have the `group` class to zoom it on hover. */
+/** Preview picture. The `group` class on the parent zooms it on hover, use it only when a click opens the full size. */
 export const Image = ({ image, cover = false, sizes }: TProps) => (
     <img
         src={image.preview.src}

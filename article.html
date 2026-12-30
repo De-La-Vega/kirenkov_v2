@@ -16,6 +16,10 @@
         <link rel="preload" as="font" type="font/woff2" href="/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2" crossorigin>
         <link rel="preload" as="font" type="font/woff2" href="/node_modules/@fontsource-variable/roboto/files/roboto-latin-wght-normal.woff2" crossorigin>
         <link rel="stylesheet" href="/src/index.css">
+        <style>
+            /* Static parts that a page has in both languages, only the current one is shown */
+            html:lang(ru) [data-language='en'], html:not(:lang(ru)) [data-language='ru'] { display: none; }
+        </style>
         <script>
             const savedTheme = localStorage.getItem('app_theme') || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
             document.documentElement.setAttribute('data-theme', savedTheme);

@@ -6,7 +6,7 @@ import { NavigationBar } from '../Navigation/NavigationBar';
 import { Hero } from '.';
 
 /**
- * Static first screen of the home page. `index.html` has it in every language and `index.css` shows the right one,
+ * Static first screen of the home page. `index.html` has it in every language and shows the right one,
  * so that the page looks complete before React replaces it.
  */
 export const HeroShell = ({ language }: { language: LANGUAGE }) => (

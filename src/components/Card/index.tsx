@@ -42,7 +42,7 @@ export const Card = ({
         <a href={link} {...(isExternal && { target: '_blank', rel: 'noreferrer' })} className="group/card block">
             <div
                 className={classNames(
-                    'group mb-2 overflow-hidden rounded-[4px] bg-surface-2 shadow-[0_0_20px_0_#0000ff10]',
+                    'mb-2 overflow-hidden rounded-[4px] bg-surface-2 shadow-[0_0_20px_0_#0000ff10]',
                     isWide ? 'aspect-video' : 'h-50',
                 )}
             >

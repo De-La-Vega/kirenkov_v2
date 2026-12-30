@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, type Locator, test } from '@playwright/test';
 
 import { preparePage } from './helpers';
 
@@ -139,3 +139,20 @@ for (const width of [375, 800, 1440]) {
         expect(await getLayout()).toEqual(staticLayout);
     });
 }
+
+test('zooms on hover only the pictures that open in full size', async ({ page }) => {
+    const getScale = (image: Locator) => image.evaluate((element) => getComputedStyle(element).scale);
+
+    const photo = page.locator('#timeline').getByRole('button', { name: 'PwC' }).locator('img');
+    await photo.hover();
+    await expect.poll(() => getScale(photo)).toBe('1.1');
+
+    for (const cover of [
+        page.locator('#views-and-ideas a[href^="/articles/"] img').first(),
+        page.locator('#views-and-ideas a[target="_blank"] img').first(),
+    ]) {
+        await cover.hover();
+        await page.waitForTimeout(300);
+        expect(await getScale(cover)).toBe('none');
+    }
+});
