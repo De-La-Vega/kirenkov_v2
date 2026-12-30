@@ -1,6 +1,6 @@
 {
   "title": {
-    "ru": "Инновационный помощник геолога и унифицированная база данных тест",
+    "ru": "Инновационный помощник геолога и унифицированная база данных",
     "en": "Innovative Geologist's Assistant and Unified Database"
   },
   "area": "management",
@@ -63,6 +63,5 @@
   "tags": [
     "oil-gas",
     "geology"
-  ],
-  "gallery": []
+  ]
 }
